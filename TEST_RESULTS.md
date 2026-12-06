@@ -1,5 +1,8 @@
 # Local release evidence
 
+## Precision link scope — 2026-12-06
+Lint, 39 unit tests, production TypeScript/build and production-route/layout E2E passed. Focused browser check clicked “Compare muon g−2 & W-boson mass” and confirmed the precision destination contains W-mass evidence at 1440/1920/390. Inspected artifacts/screenshots/precision-link-{1440,1920,390}.png; link fits. Confirmed the refreshed in-app briefing. No new full-suite, Axe or Lighthouse run for this label-only change; earlier results below remain historical. Existing bundle warning unchanged.
+
 ## Telescope records and PTA derivation — 2026-12-06
 - ESLint, client TypeScript/production build and provenance checks passed: 167 source IDs, all facility fact references resolve, 35 unreviewed facility stages remain outside this pass, 11 previously recorded transport failures retained.
 - 39 unit tests passed. New tests independently integrate tensor antenna responses over the full sky at six separations and match the HD formula to four decimal places; verify auto/cross limits, 90 degrees, analytic minimum and valid angle input; render all displayed equations with strict KaTeX; validate per-fact references and achieved-versus-future dates.

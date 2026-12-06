@@ -381,7 +381,7 @@ export default function App() {
                     discrepancy.
                   </p>
                   <a href="#/precision">
-                    Compare muon measurements & theory <span>→</span>
+                    Compare muon g−2 & W-boson mass <span>→</span>
                   </a>
                 </div>
               </section>

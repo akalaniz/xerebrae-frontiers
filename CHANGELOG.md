@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.5 — 2026-12-06
+- Named W-boson mass alongside muon g−2 in the landing precision-card link; verified desktop/mobile fit and destination.
+
 ## 0.1.4 — 2026-12-06
 - Reviewed all 28 telescope records and the PTA facility against primary sources. Added cited instrument specifications and distinct launch, first-light, operational and planned milestones; reflected Rubin operations, Swift retirement and revised future mission schedules.
 - Replaced generic facility placeholders with instrument-specific facts; corrected space/ground filtering.
