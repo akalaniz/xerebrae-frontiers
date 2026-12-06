@@ -1,4 +1,10 @@
 # Changelog
+
+## 0.1.1 — 2026-12-06
+- Replaced the generic precision-card headline with the measured observable: muon anomalous magnetic moment.
+- Distinguished 127 ppb experimental precision from the 0.60σ world-average/theory difference; labeled experiment/theory rows and centered the plot on WP2025.
+- Verified the build, unit tests and responsive production layout; refreshed the local demonstration.
+
 ## 0.1.0 — 2026-12-05
 Built the dedicated local Xerebrae dashboard from the governing specification; Kurzweil was not modified.
 - Precision physics leads a compact four-panel briefing with six hash-addressable pages.

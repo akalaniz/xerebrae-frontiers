@@ -2,9 +2,9 @@ import { curated, type CosmicEvent } from './data';
 export function MuonPlot({ compact = false }: { compact?: boolean }) {
   const step = compact ? 22 : 43,
     row = compact ? 13 : 31;
-  const offset = 116591800,
-    min = -60,
-    max = 370,
+  const offset = 116592033,
+    min = -310,
+    max = 170,
     x = (v: number) => 180 + ((v - offset - min) / (max - min)) * 440;
   return (
     <figure className="plot" tabIndex={0}>
@@ -13,7 +13,7 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
         role="img"
         aria-label="Muon anomalous moment comparison. Experiment and WP2025 overlap within uncertainty; the historical WP2020 is lower. All bars are one standard deviation."
       >
-        {[0, 100, 200, 300].map((v) => (
+        {[-300, -200, -100, 0, 100].map((v) => (
           <g key={v}>
             <line
               x1={x(v + offset)}
@@ -41,7 +41,14 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
             }}
           >
             <text x="2" y={row + 4 + i * step} className="rowlabel">
-              {m.label}
+              {
+                {
+                  fnal: 'Fermilab measurement',
+                  world: 'FNAL + BNL average',
+                  wp25: 'SM theory · 2025',
+                  wp20: 'SM theory · 2020',
+                }[m.id as 'fnal' | 'world' | 'wp25' | 'wp20']
+              }
             </text>
             <line
               x1={x(m.value - m.uncertainty)}
@@ -67,19 +74,20 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
             />
             <circle cx={x(m.value)} cy={row + i * step} r="4.5" fill="currentColor" />
             <text x="684" y={row + 4 + i * step} textAnchor="end">
+              {m.value > offset ? '+' : ''}
               {(m.value - offset).toFixed(1)}
             </text>
           </g>
         ))}
         {!compact && (
           <text x="400" y="231" textAnchor="middle">
-            aμ × 10¹¹ − 116591800 · 1σ intervals
+            aμ × 10¹¹ − 116592033 · 1σ intervals
           </text>
         )}
       </svg>
       <figcaption>
         {compact
-          ? 'aμ × 10¹¹ − 116591800 · bars: 1σ'
+          ? 'aμ relative to 2025 SM central value [10⁻¹¹] · individual 1σ bars'
           : 'Offset axis; no zero-origin magnitude comparison. FNAL and world average are correlated; theory evaluations are not combined.'}
       </figcaption>
     </figure>

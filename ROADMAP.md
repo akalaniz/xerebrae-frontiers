@@ -1,4 +1,7 @@
 # Roadmap
+
+- [x] 2026-12-06 usability correction: name the muon observable on the landing card; distinguish experimental precision from theory disagreement.
+
 - [x] Stage 1: specification inspection, reusable skills, design system, routed scientific shell.
 - [x] Stage 2: all four scientific sections, nine precision dossiers, real Auger catalogue, 67 seeded facilities, explicit unknowns, quantitative plots.
 - [x] Stage 3: shared real adapters, local worker, collector, caching, validation, last-good recovery and review queue.

@@ -348,26 +348,27 @@ export default function App() {
                 </div>
                 <div className="panel-title">
                   <h2>
-                    The Standard Model,
+                    Muon anomalous
                     <br />
-                    under precision scrutiny.
+                    magnetic moment
                   </h2>
                   <div className="kpi green">
-                    0.60<span>σ · aμ / WP2025</span>
+                    127<span>ppb · FNAL precision</span>
                   </div>
                 </div>
                 <div className="tags">
-                  <span>Updated theory</span>
-                  <span>No significant aμ tension</span>
+                  <span>aμ = (gμ − 2)/2</span>
+                  <span>Measurement vs Standard Model</span>
                 </div>
                 <MuonPlot compact />
                 <div className="panel-bottom">
                   <p>
-                    <strong>Interpretation changed.</strong> The final muon result agrees with the
-                    2025 lattice-HVP prediction. W-mass measurements remain in disagreement.
+                    <strong>Measured aμ:</strong> (116592070.5 ± 14.8) × 10⁻¹¹. World average vs
+                    2025 SM prediction: <strong>0.60σ difference</strong> — no significant
+                    discrepancy.
                   </p>
                   <a href="#/precision">
-                    Inspect the evidence <span>→</span>
+                    Compare muon measurements & theory <span>→</span>
                   </a>
                 </div>
               </section>

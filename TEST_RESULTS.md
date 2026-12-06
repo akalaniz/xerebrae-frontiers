@@ -1,5 +1,8 @@
 # Local release evidence
 
+## Muon-card correction — 2026-12-06
+ESLint, all 33 unit tests, production build and the production routes/links/keyboard/viewport E2E test passed after the correction. Visually inspected `artifacts/screenshots/muon-clarified-{1440,1920,390}.png` and the refreshed in-app browser. Desktop card text and links fit; mobile retains the labeled horizontally scrollable figure. Scientific values/review dates are unchanged. Previous full-suite, accessibility and Lighthouse results below are baseline results, not reruns for this copy/plot-label correction.
+
 Validated 2026-12-05–06 America/Denver. The final checks ran on 2026-12-06. Scientific baseline review remains dated 2026-12-05; opening the app does not advance it.
 
 ## Production and engineering
