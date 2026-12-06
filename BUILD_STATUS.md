@@ -16,7 +16,7 @@ Four skill frontmatter/procedural checks passed. Built-in Python skill validator
 ## Running local demonstration
 Production dashboard: http://127.0.0.1:4173/xerebrae-frontiers/
 Refresh worker: http://127.0.0.1:8787 (requests require an allowed Origin).
-Open Xerebrae.cmd / Stop Xerebrae.cmd manage only recorded project processes. PIDs, creation times and logs are in ignored .runtime. Temporary development server 5173 was stopped. Leave the handed-off preview and worker running.
+Open Xerebrae.cmd / Stop Xerebrae.cmd use scripts/local-launcher.mjs and manage only recorded project processes. No Windows execution-policy changes. PIDs, creation times and logs are in ignored .runtime. Temporary development server 5173 was stopped. Leave the handed-off preview and worker running.
 Use npm run dev plus npm run worker:dev for development. Do not stop unrelated Node, Adobe or Codex processes.
 
 ## Stage 5 — ready for authorization, not published

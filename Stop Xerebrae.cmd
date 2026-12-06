@@ -1,3 +1,3 @@
 @echo off
-powershell.exe -NoProfile -File "%~dp0scripts\stop-local.ps1"
+node "%~dp0scripts\local-launcher.mjs" stop
 if errorlevel 1 pause

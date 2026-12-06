@@ -3,7 +3,7 @@
 A local, working scientific intelligence dashboard for professional physicists. Read [BUILD_STATUS.md](BUILD_STATUS.md) for the current checkpoint and [Xerebrae_Frontiers_Codex.md](Xerebrae_Frontiers_Codex.md) for the governing specification.
 
 ## Open locally
-Double-click **Open Xerebrae.cmd**. The production dashboard opens at http://127.0.0.1:4173/xerebrae-frontiers/ with the refresh worker at 127.0.0.1:8787. Use **Stop Xerebrae.cmd** to stop only launcher-owned services. Node 24 and npm are required. No account is needed locally.
+Double-click **Open Xerebrae.cmd**. The production dashboard opens at http://127.0.0.1:4173/xerebrae-frontiers/ with the refresh worker at 127.0.0.1:8787. Use **Stop Xerebrae.cmd** to stop only launcher-owned services. Node 24 and npm are required. No account is needed locally. The shortcuts use a Node launcher; Windows execution policy is not changed.
 
 Development and validation:
 ```powershell

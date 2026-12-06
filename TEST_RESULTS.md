@@ -12,7 +12,7 @@ Validated 2026-12-05–06 America/Denver. The final checks ran on 2026-12-06. Sc
 - npm audit: zero known vulnerabilities (including high/critical). Recognizable token/private-key scan found no matches in dist; it does not prove absence of every secret format.
 - Runtime dependency/font license notices and manifest included. One package omitted its MIT file from npm; its upstream repository notice was retrieved and committed, with provenance.
 - Four project skills pass explicit frontmatter/procedural checks. The bundled Python quick_validate could not run because PyYAML is absent; its success is not claimed.
-- Launcher stop/start verified against recorded process IDs, creation times and command lines. A PowerShell JSON datetime comparison issue was corrected. npm ci initially encountered a locked QA binary; stopping this project's process trees resolved it. No unrelated process was stopped.
+- Launcher stop/start verified against recorded process IDs, creation times and command lines. A PowerShell JSON datetime comparison issue was corrected. npm ci initially encountered a locked QA binary; stopping this project's process trees resolved it. No unrelated process was stopped. Windows PowerShell script-file policy blocked the original shortcut; it was replaced with a Node launcher, without changing execution policy. The final Node stop/start cycle was exercised.
 
 ## Scientific and live-source checks
 All 104 source references resolve internally; 93 registered URLs have successful retrieval evidence and 11 failures remain visible. A retrieved page is not a reviewed claim. The initial 87-URL transport log is historical; the final registry and source-check summary reflect subsequent repairs/additions.
