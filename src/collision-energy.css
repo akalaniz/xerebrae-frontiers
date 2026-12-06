@@ -1,0 +1,147 @@
+.collision-plot {
+  margin: 7px 0 4px;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 108px;
+}
+.collision-row {
+  display: grid;
+  grid-template-columns: 133px minmax(0, 1fr) 38px;
+  gap: 9px;
+  align-items: center;
+  min-height: 19px;
+  font:
+    10px 'IBM Plex Mono',
+    monospace;
+  color: var(--cyan);
+}
+.collision-row.achieved {
+  color: var(--green);
+}
+.collision-row.proposed {
+  color: var(--amber);
+}
+.collision-value {
+  text-align: right;
+}
+.collision-track {
+  display: block;
+  position: relative;
+  height: 7px;
+  background: #27384d70;
+}
+.collision-track > span {
+  display: block;
+  height: 100%;
+  background: currentColor;
+}
+.proposed .collision-track > span {
+  background: transparent;
+  border: 1px dashed currentColor;
+}
+.collision-axis {
+  margin: 0 47px 3px 142px;
+  display: flex;
+  justify-content: space-between;
+  font:
+    9px 'IBM Plex Mono',
+    monospace;
+  color: #a3b5cc;
+}
+.collision-axis span {
+  width: 0;
+  white-space: nowrap;
+}
+.collision-axis span:last-child {
+  text-align: right;
+}
+.collision-plot figcaption {
+  margin-top: 5px;
+  font-size: 10px;
+  line-height: 1.3;
+  color: #a3b5cc;
+}
+.collision-guide {
+  margin: 0 0 24px;
+}
+.collision-guide h3 {
+  margin-top: 28px;
+}
+.collision-guide p {
+  max-width: 110ch;
+}
+.collision-equation,
+.collision-table-scroll {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+.collision-equation .formula {
+  width: max-content;
+  min-width: 100%;
+  overflow: visible;
+}
+.collision-table-scroll table {
+  min-width: 680px;
+  width: 100%;
+}
+.collision-table-scroll caption {
+  text-align: left;
+  margin-bottom: 12px;
+  color: #a3b5cc;
+}
+.collision-errors {
+  padding-left: 24px;
+  color: #aab9ca;
+  line-height: 1.8;
+}
+.collision-errors li {
+  margin: 8px 0;
+}
+@media (min-width: 1700px) {
+  .collision-row {
+    font-size: 12px;
+    min-height: 23px;
+    grid-template-columns: 158px minmax(0, 1fr) 44px;
+  }
+  .collision-axis {
+    margin-left: 167px;
+    margin-right: 53px;
+    font-size: 10px;
+  }
+  .collision-plot figcaption {
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  .collision-plot {
+    flex: none;
+    margin-top: 16px;
+    margin-bottom: 12px;
+  }
+  .collision-row {
+    grid-template-columns: 126px minmax(0, 1fr) 32px;
+    gap: 6px;
+    min-height: 24px;
+  }
+  .collision-axis {
+    margin-left: 132px;
+    margin-right: 38px;
+    font-size: 8px;
+  }
+  .collision-equation::before {
+    content: 'Scroll equation horizontally →';
+    display: block;
+    color: #a3b5cc;
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+  .collision-table-scroll::before {
+    content: 'Scroll comparison horizontally →';
+    display: block;
+    color: #a3b5cc;
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+}

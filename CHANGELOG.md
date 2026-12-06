@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 — 2026-12-06
+- Added landing COM comparison against achieved LHC and proposed 85 TeV FCC-hh, with explicit proton-primary assumption and 2070s scenario.
+- Added sourced fixed-target conversion, collider ratios, composition alternatives and separate transformed energy uncertainties at the top of Cosmic Messengers.
+- Verified 44 unit tests, 8 browser tests, source references, accessibility and desktop/mobile rendering; retained original lab-energy records.
+
 ## 0.1.5 — 2026-12-06
 - Named W-boson mass alongside muon g−2 in the landing precision-card link; verified desktop/mobile fit and destination.
 

@@ -1,5 +1,9 @@
 # Xerebrae build status
 
+## 2026-12-06 — cosmic-ray COM comparison complete
+Replaced the landing lab-energy plot with a linear centre-of-mass comparison: achieved LHC 13.6 TeV, proposed FCC-hh 85 TeV / early-to-mid-2070s scenario, and proton-equivalent Amaterasu 677 TeV / Oh-My-God 775 TeV. The latter are about 50–57 times LHC energy, not 750 times. Linked cosmic-page explanation now leads with fixed-target kinematics, quantitative ratios, A=56 composition alternatives, separately transformed statistical/systematic bounds, proposal uncertainty and collider/parton limitations. Original event measurements preserved. Four primary references reviewed; registry 171, existing 11 transport failures unchanged.
+Lint, 44 unit tests, source validation and production TypeScript/build passed. All 8 browser tests passed; after final axis/scroll-hint and section-order refinements, both COM and production-route E2E tests passed again. Axe A/AA: zero violations on the new guide. Inspected panel/guide screenshots at 1440/1920/390; corrected mobile axis overlap and made screenshot checks wait for KaTeX rendering. Artifacts: artifacts/screenshots/com-{panel,guide}-{1440,1920,390}.png. In-app briefing refreshed; loopback services remain running. Existing bundle-size warning remains (642 kB entry / 154 kB gzip); Lighthouse not rerun. Nothing published.
+
 ## 2026-12-06 — W-mass coverage visible on the briefing
 Renamed the precision-card footer link to “Compare muon g−2 & W-boson mass” so its broader destination is explicit. Lint, 39 unit tests, production typecheck/build and production-route/layout E2E passed. A focused browser check verified the link and destination at 1440/1920/390; inspected precision-link screenshots at all three sizes. Refreshed the local browser to the briefing. Scientific data and review dates unchanged; previous full-suite/audit results remain dated evidence. Local services remain running; nothing published.
 

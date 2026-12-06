@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 2026-12-06: cosmic-ray COM comparison with LHC/FCC-hh, sourced 85 TeV/2070s baseline, composition dependence and propagated uncertainties; local validation complete.
+
 - [x] 2026-12-06: precision-card link explicitly advertises both muon g−2 and W-boson mass coverage.
 
 - [x] 2026-12-06: all 28 telescope records and PTA stage reviewed; source-cited instrument facts; PTA explanation, interactive HD curve and full tested derivation. 35 other facility stages remain to review.

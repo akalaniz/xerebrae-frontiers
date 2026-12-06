@@ -1,5 +1,12 @@
 # Local release evidence
 
+## Cosmic-ray COM comparison — 2026-12-06
+- Lint, 44 unit tests, data check and production TypeScript/build passed. Source registry 171; prior 11 transport failures remain separately recorded.
+- Five new physics tests cover an independent four-momentum invariant, EeV/TeV conversion and LHC ratios, iron-primary scaling, asymmetric bounds and invalid input. Initial Windows module-name collision fixed by renaming the UI module CosmicCollision.tsx.
+- Full 8-test production browser suite passed. After final axis-label/mobile-scroll-hint and section-order edits, the COM and production-route tests passed again (2/2). New test verifies reference links, quantities, three viewports and rendered KaTeX. Axe WCAG A/AA on the new guide: zero violations.
+- Inspected com-panel and com-guide screenshots at 1440/1920/390 in artifacts/screenshots. Corrected axis-label crowding; wide equation/table have keyboard-focusable horizontal scrolling on mobile. Live in-app briefing refreshed to show the comparison.
+- Existing bundle-size warning: entry 641.72 kB / 153.65 kB gzip. Lighthouse and a fresh network-transport audit were not rerun. Local preview/worker remain running; no publication.
+
 ## Precision link scope — 2026-12-06
 Lint, 39 unit tests, production TypeScript/build and production-route/layout E2E passed. Focused browser check clicked “Compare muon g−2 & W-boson mass” and confirmed the precision destination contains W-mass evidence at 1440/1920/390. Inspected artifacts/screenshots/precision-link-{1440,1920,390}.png; link fits. Confirmed the refreshed in-app briefing. No new full-suite, Axe or Lighthouse run for this label-only change; earlier results below remain historical. Existing bundle warning unchanged.
 

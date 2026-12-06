@@ -4,7 +4,9 @@ import initial from '../public/data/snapshot.json';
 import augerData from '../public/data/auger.json';
 import { Refresh, Snapshot, mergeReports, topics, isStale, type Topic } from '../shared/schema';
 import { curated, sources, facilities, Auger, prettyDate } from './data';
-import { MuonPlot, EnergyPlot, FrequencyPlot, AperturePlot } from './Charts';
+import { MuonPlot, FrequencyPlot, AperturePlot } from './Charts';
+import { CollisionEnergyPlot, CollisionEnergyGuide, amaterasuCom } from './CosmicCollision';
+import { lhcComTeV, fccComTeV } from './collisionEnergy';
 import { InspiralFrequency, FrequencyGuide } from './FrequencyGuide';
 import PtaGuide, { PtaClue } from './PtaGuide';
 import {
@@ -394,30 +396,27 @@ export default function App() {
                 </div>
                 <div className="panel-title">
                   <h2>
-                    Extreme energy.
+                    Cosmic rays vs colliders:
                     <br />
-                    Unresolved origins.
+                    centre-of-mass energy
                   </h2>
                   <div className="kpi cyan">
-                    244<span>EeV · Amaterasu</span>
+                    {Math.round(amaterasuCom / lhcComTeV)}×<span>LHC · Amaterasu (p)</span>
                   </div>
                 </div>
                 <div className="tags">
-                  <span>Source unknown</span>
-                  <span>Astrophysical frontier</span>
+                  <span>Proton-primary assumption</span>
+                  <span>FCC-hh · 2070s scenario</span>
                 </div>
-                <EnergyPlot events={curated.events} compact />
+                <CollisionEnergyPlot />
                 <div className="panel-bottom">
                   <p>
-                    <strong>
-                      {augerData.events.filter((e) => e.energy >= 100).length} of{' '}
-                      {augerData.events.length}
-                    </strong>{' '}
-                    imported Auger catalog entries meet ≥100 EeV. KM3-230213A is a separate 0.22 EeV
-                    neutrino estimate.
+                    Amaterasu: 244 EeV lab → <strong>≈{Math.round(amaterasuCom)} TeV COM</strong> if
+                    a proton. ≈{Math.round(amaterasuCom / fccComTeV)}× proposed FCC-hh; heavier
+                    nuclei reduce √s<sub>NN</sub>.
                   </p>
                   <a href="#/cosmic">
-                    Open event register <span>→</span>
+                    COM comparison, assumptions & events <span>→</span>
                   </a>
                 </div>
               </section>
@@ -547,6 +546,7 @@ export default function App() {
                 Latest papers ↓
               </button>
             </div>
+            <CollisionEnergyGuide />
             <div className="two-col">
               <section className="surface">
                 <span className="eyebrow cyan">RECONSTRUCTED PRIMARY ENERGY</span>

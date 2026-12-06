@@ -2,6 +2,20 @@
   "instructions": "Automated reports never edit reviewed measurements or facility stages. Review sources, dated revisions and contradictions; record rationale before promoting.",
   "proposals": [],
   "decisions": [
+{
+  "reviewedAt": "2026-12-06",
+  "status": "accepted COM comparison",
+  "scope": "Cosmic-ray nucleon-pair energy versus achieved LHC and proposed FCC-hh",
+  "rationale": "PDG fixed-target invariant applied to existing 244/320 EeV records; proton assumption explicit, A=56 alternative illustrative, statistical/systematic bounds transformed separately. LHC 13.6 TeV achieved; FCC-hh 85 TeV/14 T baseline and early-to-mid-2070s scenario from May 2026 study, contingent on approval. No measurement values, composition determinations or discovery significance changed.",
+  "sourceRefs": [
+    "ta-paper",
+    "fly",
+    "cern-lhc-energy",
+    "fcc-integrated-2026",
+    "cern-fcc-decision",
+    "pdg-fixed-target"
+  ]
+},
     {
       "reviewedAt": "2026-12-05",
       "status": "accepted initial baseline",
