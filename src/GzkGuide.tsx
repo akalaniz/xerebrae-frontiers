@@ -13,6 +13,19 @@ export default function GzkGuide() {
         collision energy compared above.
       </p>
 
+      <h3>What does Lorentz invariance violation (LIV) mean?</h3>
+      <p>
+        <strong>Lorentz invariance</strong> is a symmetry underlying special relativity: the laws of
+        physics have the same form for observers moving at different constant velocities, and after
+        a rotation of their spatial axes. These observers can measure different energies and times
+        while using the same physical laws.
+      </p>
+      <p>
+        <strong>LIV means Lorentz invariance violation</strong>—a departure from that symmetry. The
+        studies below test whether such a departure could change how extremely energetic particles
+        interact. The abbreviation refers to a possible violation, not to an established discovery.
+      </p>
+
       <h3>Historical test · Stecker & Scully (2009)</h3>
       <Cite ids={['stecker-scully-liv-2009']} />
       <p className="muted">
@@ -40,22 +53,23 @@ export default function GzkGuide() {
         target="_blank"
         rel="noreferrer"
       >
-        Read the paper PDF · GZK §2.2; LIV §§3–6 ↗
+        Read the paper PDF · GZK §2.2; Lorentz invariance violation §§3–6 ↗
       </a>
 
       <h3>Later tests and what would strengthen the evidence</h3>
       <p>
         <strong>Auger · 2022:</strong> joint spectrum and shower-maximum distributions probe the
         hadronic sector; photon upper limits probe the electromagnetic sector. The collaboration
-        cautions that inadequate model fits prevent interpreting a preferred LIV parameter as
-        evidence for symmetry breaking. Composition-sensitive data, including AugerPrime, can help
-        separate propagation effects from source and composition assumptions.
+        cautions that inadequate model fits prevent interpreting a preferred Lorentz-violation
+        parameter as evidence for symmetry breaking. Composition-sensitive data, including
+        AugerPrime, can help separate propagation effects from source and composition assumptions.
       </p>
       <Cite ids={['auger-liv-propagation-2022']} />
       <p>
         <strong>Auger · 2026:</strong> air-shower muon-number fluctuations provide a complementary
-        hadronic LIV constraint. This tests a different observable and parameterization; its bound
-        is not directly interchangeable with δ<sub>πp</sub> above.
+        constraint on Lorentz invariance violation in hadronic interactions. This tests a different
+        observable and parameterization; its bound is not directly interchangeable with δ
+        <sub>πp</sub> above.
       </p>
       <Cite ids={['auger-liv-muons-2026']} />
       <p>

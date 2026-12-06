@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.8 — 2026-12-06
+- Defined Lorentz invariance and LIV prominently in plain language; expanded abbreviated paper-link labels and later-test descriptions.
+
 ## 0.1.7 — 2026-12-06
 - Connected Cosmic Messengers to Stecker & Scully, arXiv:0906.1735v2, through a GZK/Lorentz-invariance shortcut, explanation and paper/PDF links.
 - Distinguished the historical model-dependent constraint from detection and linked later Auger propagation and muon-fluctuation tests.

@@ -3102,7 +3102,7 @@
 },
 {
   "id": "auger-liv-propagation-2022",
-  "name": "Auger · LIV propagation tests (2022)",
+  "name": "Auger · Lorentz invariance violation: propagation tests (2022)",
   "url": "https://auger.org/news/scientific-highlights/290-testing-effects-of-lorentz-invariance-violation-in-the-propagation-of-astroparticles-with-the-pierre-auger-observatory",
   "type": "official",
   "publishedAt": "2022-01-17",
@@ -3120,7 +3120,7 @@
 },
 {
   "id": "auger-liv-muons-2026",
-  "name": "Auger · LIV bounds from muon fluctuations (2026)",
+  "name": "Auger · Lorentz invariance violation: muon-fluctuation bounds (2026)",
   "url": "https://journals.aps.org/prl/abstract/10.1103/t5k4-2m32",
   "type": "paper",
   "publishedAt": "2026-09-08",

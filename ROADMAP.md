@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 2026-12-06: define Lorentz invariance and its possible violation (LIV), with explicit paper-link labels.
+
 - [x] 2026-12-06: connected GZK suppression and Lorentz-invariance tests to arXiv:0906.1735v2, with historical-result context and later Auger references.
 
 - [x] 2026-12-06: cosmic-ray COM comparison with LHC/FCC-hh, sourced 85 TeV/2070s baseline, composition dependence and propagated uncertainties; local validation complete.

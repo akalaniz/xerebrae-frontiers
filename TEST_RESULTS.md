@@ -1,5 +1,8 @@
 # Local release evidence
 
+## Lorentz terminology clarification — 2026-12-06
+Lint, production TypeScript/build, 44 unit tests and production-route E2E passed. Reused focused GZK QA to validate links, layout, rendered math and Axe A/AA at 1440/1920/390; all passed. Inspected refreshed gzk-guide screenshots at all three sizes; confirmed the definition in the live browser. No new tests, full-suite run or Lighthouse audit for this wording-only change. Existing bundle warning: entry 647.69 kB / 155.36 kB gzip. Scientific values and review dates unchanged.
+
 ## GZK paper connection — 2026-12-06
 Lint, production TypeScript/build, 44 unit tests, provenance (174 references) and production-route/layout E2E passed. Focused browser QA checked the GZK toolbar jump, exact arXiv v2 link, rendered equation and responsive overflow at 1440/1920/390; Axe A/AA had zero violations at all three sizes. The first standalone Axe invocation required browser.newContext(); fixed the helper and reran successfully. Inspected gzk-guide-{1440,1920,390}.png under artifacts/screenshots and confirmed the live in-app section. No full-suite or Lighthouse rerun for this scoped content/link change; prior results remain historical. Existing bundle warning: 646.80 kB entry / 155.10 kB gzip. Nothing published.
 
