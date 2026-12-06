@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 — 2026-12-06
+- Connected Cosmic Messengers to Stecker & Scully, arXiv:0906.1735v2, through a GZK/Lorentz-invariance shortcut, explanation and paper/PDF links.
+- Distinguished the historical model-dependent constraint from detection and linked later Auger propagation and muon-fluctuation tests.
+- Validated build, 44 unit tests, provenance, production navigation, desktop/mobile rendering and accessibility.
+
 ## 0.1.6 — 2026-12-06
 - Added landing COM comparison against achieved LHC and proposed 85 TeV FCC-hh, with explicit proton-primary assumption and 2070s scenario.
 - Added sourced fixed-target conversion, collider ratios, composition alternatives and separate transformed energy uncertainties at the top of Cosmic Messengers.

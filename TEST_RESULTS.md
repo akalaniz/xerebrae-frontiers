@@ -1,5 +1,8 @@
 # Local release evidence
 
+## GZK paper connection — 2026-12-06
+Lint, production TypeScript/build, 44 unit tests, provenance (174 references) and production-route/layout E2E passed. Focused browser QA checked the GZK toolbar jump, exact arXiv v2 link, rendered equation and responsive overflow at 1440/1920/390; Axe A/AA had zero violations at all three sizes. The first standalone Axe invocation required browser.newContext(); fixed the helper and reran successfully. Inspected gzk-guide-{1440,1920,390}.png under artifacts/screenshots and confirmed the live in-app section. No full-suite or Lighthouse rerun for this scoped content/link change; prior results remain historical. Existing bundle warning: 646.80 kB entry / 155.10 kB gzip. Nothing published.
+
 ## Cosmic-ray COM comparison — 2026-12-06
 - Lint, 44 unit tests, data check and production TypeScript/build passed. Source registry 171; prior 11 transport failures remain separately recorded.
 - Five new physics tests cover an independent four-momentum invariant, EeV/TeV conversion and LHC ratios, iron-primary scaling, asymmetric bounds and invalid input. Initial Windows module-name collision fixed by renaming the UI module CosmicCollision.tsx.

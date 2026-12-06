@@ -4,6 +4,17 @@
   "decisions": [
 {
   "reviewedAt": "2026-12-06",
+  "status": "accepted historical GZK/LIV context",
+  "scope": "Link user-identified arXiv:0906.1735v2 from Cosmic Messengers",
+  "rationale": "Checked arXiv metadata and v2 PDF sections 2.2, 3, 4 and 6: both Stecker and Scully are authors. GZK is propagation suppression, not an absolute energy ceiling. Quote 2009 delta_pi_p fit and upper limit with zero included, no inferred confidence level. Later Auger 2022 model-fit caveats and September 2026 muon-fluctuation bounds are linked as distinct tests, not confirmation or directly interchangeable coefficients.",
+  "sourceRefs": [
+    "stecker-scully-liv-2009",
+    "auger-liv-propagation-2022",
+    "auger-liv-muons-2026"
+  ]
+},
+{
+  "reviewedAt": "2026-12-06",
   "status": "accepted COM comparison",
   "scope": "Cosmic-ray nucleon-pair energy versus achieved LHC and proposed FCC-hh",
   "rationale": "PDG fixed-target invariant applied to existing 244/320 EeV records; proton assumption explicit, A=56 alternative illustrative, statistical/systematic bounds transformed separately. LHC 13.6 TeV achieved; FCC-hh 85 TeV/14 T baseline and early-to-mid-2070s scenario from May 2026 study, contingent on approval. No measurement values, composition determinations or discovery significance changed.",

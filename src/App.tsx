@@ -9,6 +9,7 @@ import { CollisionEnergyPlot, CollisionEnergyGuide, amaterasuCom } from './Cosmi
 import { lhcComTeV, fccComTeV } from './collisionEnergy';
 import { InspiralFrequency, FrequencyGuide } from './FrequencyGuide';
 import PtaGuide, { PtaClue } from './PtaGuide';
+import GzkGuide from './GzkGuide';
 import {
   Precision,
   FacilityCards,
@@ -536,6 +537,9 @@ export default function App() {
           <>
             <div className="toolbar">
               {refreshButton('cosmic', 'Refresh cosmic messengers')}
+              <button className="secondary" onClick={() => jump('gzk-lorentz')}>
+                GZK & Lorentz invariance ↓
+              </button>
               <button className="secondary" onClick={() => jump('event-register')}>
                 Extreme-event catalog ↓
               </button>
@@ -547,6 +551,7 @@ export default function App() {
               </button>
             </div>
             <CollisionEnergyGuide />
+            <GzkGuide />
             <div className="two-col">
               <section className="surface">
                 <span className="eyebrow cyan">RECONSTRUCTED PRIMARY ENERGY</span>
