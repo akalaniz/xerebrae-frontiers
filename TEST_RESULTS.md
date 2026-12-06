@@ -1,0 +1,60 @@
+# Local release evidence
+
+Validated 2026-12-05–06 America/Denver. The final checks ran on 2026-12-06. Scientific baseline review remains dated 2026-12-05; opening the app does not advance it.
+
+## Production and engineering
+- Windows, Node 24.16.0, npm 11.13.0; lockfile installation `npm ci` passed (334 audited packages).
+- TypeScript client and worker checks, ESLint, Prettier format check, source-reference/data schema validation and production build passed.
+- 33 deterministic unit tests passed: units/thresholds, asymmetric and missing uncertainties, valid significance assumptions, source/date semantics, canonical/DOI/arXiv/event deduplication, revisions, retractions, malformed records, unsafe URLs/redirects, response bounds, HTTP 429, persisted cooldown, last-good recovery and worker route/origin/rate controls.
+- Five Playwright production E2E tests passed on `/xerebrae-frontiers/`: all routes/back-forward/keyboard/layout; scientific filters and expansions; actual all-topic refresh/cache; outage and hostile-title rendering; offline reload.
+- No page JavaScript or normal-render console errors in the final capture; no page horizontal overflow at 1440×900, 1920×1080 or 390×844.
+- Both desktop overview rows and every panel's click-through fit inside the viewport. Final panel bottoms: 893.7 px at 1440×900 and 1012.3 px at 1920×1080.
+- npm audit: zero known vulnerabilities (including high/critical). Recognizable token/private-key scan found no matches in dist; it does not prove absence of every secret format.
+- Runtime dependency/font license notices and manifest included. One package omitted its MIT file from npm; its upstream repository notice was retrieved and committed, with provenance.
+- Four project skills pass explicit frontmatter/procedural checks. The bundled Python quick_validate could not run because PyYAML is absent; its success is not claimed.
+- Launcher stop/start verified against recorded process IDs, creation times and command lines. A PowerShell JSON datetime comparison issue was corrected. npm ci initially encountered a locked QA binary; stopping this project's process trees resolved it. No unrelated process was stopped.
+
+## Scientific and live-source checks
+All 104 source references resolve internally; 93 registered URLs have successful retrieval evidence and 11 failures remain visible. A retrieved page is not a reviewed claim. The initial 87-URL transport log is historical; the final registry and source-check summary reflect subsequent repairs/additions.
+
+| Topic | Actual adapter result in final collection |
+|---|---|
+| Cosmic | IceCube RSS: 100 metadata items retrieved; research-relevant titles selected for display |
+| GW | GWOSC: 40 recent published catalog events |
+| Telescopes | NASA Goddard feed: 4 matching reports |
+| Upcoming space | NASA Goddard feed: successful query, 0 matching reports in its finite window |
+| Precision | INSPIRE: 3 matching reports; 12 retained historical reports after deduplication |
+
+Collector timestamp: 2026-12-06T06:53:46Z. Real local worker queries also passed the E2E test. These are returned record counts, not new discoveries or complete literature counts.
+
+Browser-only fallback was exercised with no configured worker: INSPIRE returned 3, NASA returned 4; cosmic correctly reloaded the static snapshot and reported that no live search was performed. Failed refresh preserves curated measurements. Automatic metadata cannot promote scientific status.
+
+Actual Auger source CSV imports 109 events, 36 with central reconstructed energy >=100 EeV. Historical Fly’s Eye and Amaterasu bring the default cosmic-ray selection to 38. The neutrino view preserves a separate 0.22 EeV estimate and conditional 90% interval, not a Gaussian cosmic-ray energy error.
+
+## Accessibility, visual and performance evidence
+Axe-core WCAG 2 A/AA and WCAG 2.1 AA scan: zero violations on all six pages. Keyboard skip-link/focus, tab navigation and reduced-motion styling are implemented; automated checks are not a comprehensive assistive-technology audit.
+
+Actual PNGs were opened and visually inspected: both desktop briefings, mobile briefing, precision comparisons, cosmic register, GW bands/roster, telescope cards and sources page. Screenshot review found clipped links and mobile grid overflow; both were fixed and regression-tested. Detail captures use fresh pages to avoid a Chromium full-page capture/compositing artifact.
+
+Lighthouse 13.7.0, official desktop and mobile presets, loopback production preview; captured 2026-12-06 06:51 UTC during release QA, before final source formatting/license packaging:
+
+| Metric | Desktop | Mobile |
+|---|---:|---:|
+| Performance | 100 | 87 |
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 100 | 100 |
+| FCP / LCP | 0.4 s / 0.4 s | 1.0 s / 1.0 s |
+| Total blocking time | 10 ms | 520 ms |
+| Cumulative layout shift | 0.006 | 0 |
+| Speed index | 0.8 s | 1.2 s |
+
+Scores are local laboratory measurements, not production field metrics. An earlier contended run used mobile throttling for the desktop label; it was discarded and rerun with the official desktop config. Mobile script blocking and Vite's >500 kB entry-chunk warning remain documented optimization opportunities; KaTeX and direct adapters are already split into separate chunks.
+
+Artifacts: `artifacts/screenshots/`, `artifacts/audits/accessibility.json`, `artifacts/audits/npm-audit.json`, `artifacts/audits/direct-fallback.json`, `artifacts/browser-errors.json`. Full Lighthouse HTML/JSON and detailed Playwright output remain local and ignored by Git; compact audit evidence and screenshots are retained in the repository.
+
+## Untested or limited
+- GitHub Actions/Pages deployment and public Cloudflare execution have not run. Public CORS, deployed CPU limits/cost, regional caching/rate behavior and actual HTTPS integration require authorized deployment checks.
+- 57 of 67 facility lifecycle stages remain explicitly unreviewed; not all instrument exposure, aperture, sensitivity or numerical precision limits are imported. No stage is inferred from a name.
+- No full transient-alert/retraction stream is ingested; official streams are linked separately.
+- Scientific coverage is a reviewed baseline plus unreviewed feed discovery, not an exhaustive current literature review.

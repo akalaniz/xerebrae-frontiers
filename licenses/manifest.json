@@ -1,0 +1,98 @@
+[
+  {
+    "package": "@fontsource/ibm-plex-mono",
+    "version": "5.3.0",
+    "license": "OFL-1.1",
+    "notice": "@fontsource-ibm-plex-mono-LICENSE.txt"
+  },
+  {
+    "package": "@fontsource/inter",
+    "version": "5.3.0",
+    "license": "OFL-1.1",
+    "notice": "@fontsource-inter-LICENSE.txt"
+  },
+  {
+    "package": "@nodable/entities",
+    "version": "3.1.0",
+    "license": "MIT",
+    "notice": "@nodable-entities-LICENSE.txt"
+  },
+  {
+    "package": "anynum",
+    "version": "1.0.1",
+    "license": "MIT",
+    "notice": "anynum-LICENSE.txt"
+  },
+  {
+    "package": "commander",
+    "version": "15.1.0",
+    "license": "MIT",
+    "notice": "commander-LICENSE.txt"
+  },
+  {
+    "package": "fast-xml-builder",
+    "version": "1.3.2",
+    "license": "MIT",
+    "notice": "fast-xml-builder-LICENSE.txt"
+  },
+  {
+    "package": "fast-xml-parser",
+    "version": "5.12.1",
+    "license": "MIT",
+    "notice": "fast-xml-parser-LICENSE.txt"
+  },
+  {
+    "package": "is-unsafe",
+    "version": "2.0.3",
+    "license": "MIT",
+    "notice": "is-unsafe-LICENSE.txt"
+  },
+  {
+    "package": "katex",
+    "version": "0.19.1",
+    "license": "MIT",
+    "notice": "katex-LICENSE.txt"
+  },
+  {
+    "package": "path-expression-matcher",
+    "version": "1.6.2",
+    "license": "MIT",
+    "notice": "path-expression-matcher-LICENSE.txt"
+  },
+  {
+    "package": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "notice": "react-LICENSE.txt"
+  },
+  {
+    "package": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "notice": "react-dom-LICENSE.txt"
+  },
+  {
+    "package": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "notice": "scheduler-LICENSE.txt"
+  },
+  {
+    "package": "strnum",
+    "version": "2.5.1",
+    "license": "MIT",
+    "notice": "strnum-LICENSE.txt"
+  },
+  {
+    "package": "xml-naming",
+    "version": "0.3.1",
+    "license": "MIT",
+    "notice": "xml-naming-LICENSE.txt"
+  },
+  {
+    "package": "zod",
+    "version": "4.6.7",
+    "license": "MIT",
+    "notice": "zod-LICENSE.txt"
+  }
+]

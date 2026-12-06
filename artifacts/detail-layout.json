@@ -1,0 +1,67 @@
+[
+  {
+    "route": "precision",
+    "brand": {
+      "x": 43.1875,
+      "y": 14,
+      "width": 209.234375,
+      "height": 43
+    },
+    "scroll": {
+      "x": 0,
+      "width": 1440
+    }
+  },
+  {
+    "route": "cosmic",
+    "brand": {
+      "x": 43.1875,
+      "y": 14,
+      "width": 209.234375,
+      "height": 43
+    },
+    "scroll": {
+      "x": 0,
+      "width": 1440
+    }
+  },
+  {
+    "route": "gw",
+    "brand": {
+      "x": 43.1875,
+      "y": 14,
+      "width": 209.234375,
+      "height": 43
+    },
+    "scroll": {
+      "x": 0,
+      "width": 1440
+    }
+  },
+  {
+    "route": "telescopes",
+    "brand": {
+      "x": 43.1875,
+      "y": 14,
+      "width": 209.234375,
+      "height": 43
+    },
+    "scroll": {
+      "x": 0,
+      "width": 1440
+    }
+  },
+  {
+    "route": "sources",
+    "brand": {
+      "x": 43.1875,
+      "y": 14,
+      "width": 209.234375,
+      "height": 43
+    },
+    "scroll": {
+      "x": 0,
+      "width": 1440
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "scores": {
+      "seo": 1,
+      "bestPractices": 1,
+      "accessibility": 1,
+      "performance": 1
+    },
+    "mode": "desktop",
+    "capturedAt": "2026-12-06T06:51:44.329Z",
+    "note": "Official presets; local lab measurements, not public field data.",
+    "version": "13.7.0",
+    "metrics": {
+      "fcp": "0.4 s",
+      "lcp": "0.4 s",
+      "tbt": "10 ms",
+      "cls": "0.006"
+    }
+  },
+  {
+    "scores": {
+      "seo": 1,
+      "bestPractices": 1,
+      "accessibility": 1,
+      "performance": 0.87
+    },
+    "mode": "mobile",
+    "capturedAt": "2026-12-06T06:51:58.612Z",
+    "note": "Official presets; local lab measurements, not public field data.",
+    "version": "13.7.0",
+    "metrics": {
+      "fcp": "1.0 s",
+      "lcp": "1.0 s",
+      "tbt": "520 ms",
+      "cls": "0"
+    }
+  }
+]

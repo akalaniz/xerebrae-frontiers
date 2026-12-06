@@ -1,0 +1,626 @@
+[
+  {
+    "id": "wp25",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2505.21476",
+    "bytes": 87444,
+    "sha256": "10126b564a7db92dcfbad6a6b863233a944a4acfca923c445edfa88b3c9b3129",
+    "retrievedAt": "2026-12-06T06:06:10.438Z"
+  },
+  {
+    "id": "wp20",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2006.04822",
+    "bytes": 69937,
+    "sha256": "27246a3cb90bb474ae3670ba9ddd5f69e858fbb8b0bde8065db8fc3f6d88f711",
+    "retrievedAt": "2026-12-06T06:06:10.482Z"
+  },
+  {
+    "id": "fnal-final",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2506.03069",
+    "bytes": 77000,
+    "sha256": "f390348a798fc5b040bd1656d7a8658e9b143ce2e833b6cd1d37153636dba547",
+    "retrievedAt": "2026-12-06T06:06:10.489Z"
+  },
+  {
+    "id": "cdf",
+    "error": "HTTP 403"
+  },
+  {
+    "id": "edm",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2212.11841",
+    "bytes": 44923,
+    "sha256": "153b3c6cfc87f7c62c87a410af2e61610b4e249c1c6a10da41eae02f58bcf954",
+    "retrievedAt": "2026-12-06T06:06:10.596Z"
+  },
+  {
+    "id": "lfu",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2212.09152",
+    "bytes": 219220,
+    "sha256": "1c6eed5448f9849bcf1809eb24db15469b3d78f1ffa07c643f981de0d8b5f43a",
+    "retrievedAt": "2026-12-06T06:06:10.621Z"
+  },
+  {
+    "id": "electron",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2209.13084",
+    "bytes": 41317,
+    "sha256": "66017744cbfdefe807f974b34e6f769f76ffd1c2ba5611955cc946f467dfe63f",
+    "retrievedAt": "2026-12-06T06:06:10.627Z"
+  },
+  {
+    "id": "cms",
+    "status": 200,
+    "url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SMP-23-002/index.html",
+    "bytes": 182979,
+    "sha256": "5da9d7dc733f2fdc4670f057e5491d902779347978c240cec53beae1b825481f",
+    "retrievedAt": "2026-12-06T06:06:11.657Z"
+  },
+  {
+    "id": "katrin-paper",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2406.13516",
+    "bytes": 67603,
+    "sha256": "91410beb919b8680f85345f5d5d6dedcf9d84f6fb88f4c85551b003130403a2f",
+    "retrievedAt": "2026-12-06T06:06:11.723Z"
+  },
+  {
+    "id": "ta-paper",
+    "status": 200,
+    "url": "https://arxiv.org/abs/2311.14231",
+    "bytes": 42104,
+    "sha256": "c8697a0a8ce15974c64296d96b17a392a66f3ddd0147b9b736d5acd34b707d12",
+    "retrievedAt": "2026-12-06T06:06:11.731Z"
+  },
+  {
+    "id": "fly",
+    "status": 200,
+    "url": "https://arxiv.org/abs/astro-ph/9410067",
+    "bytes": 41416,
+    "sha256": "5171ad4e47ee564757ff2152fcfb34f7351775aaab9070ced2b02886372fc881",
+    "retrievedAt": "2026-12-06T06:06:11.739Z"
+  },
+  {
+    "id": "pdg",
+    "status": 200,
+    "url": "https://pdg.lbl.gov/",
+    "bytes": 15931,
+    "sha256": "20c3783913a7607186af791755c5b5311a2ce071e509f7eba1e89ff32ed6a05b",
+    "retrievedAt": "2026-12-06T06:06:11.867Z"
+  },
+  {
+    "id": "ice-follow",
+    "status": 200,
+    "url": "https://icecube.wisc.edu/news/research/2026/09/icecube-search-for-the-source-of-km3nets-record-breaking-event/",
+    "bytes": 179710,
+    "sha256": "655f746900b75aba8cdd3814eaf1a88674a7be77e5b255bb8542714b4229e081",
+    "retrievedAt": "2026-12-06T06:06:12.102Z"
+  },
+  {
+    "id": "gwosc",
+    "status": 200,
+    "url": "https://gwosc.org/eventapi/html/GWTC/",
+    "bytes": 143691,
+    "sha256": "642206bdd249c009668d91f5915067d4b25808807a548911fa822402814b7ab8",
+    "retrievedAt": "2026-12-06T06:06:12.197Z"
+  },
+  {
+    "id": "km3",
+    "status": 200,
+    "url": "https://www.km3net.org/km3net-detects-the-highest-energy-neutrino-ever-observed/",
+    "bytes": 71960,
+    "sha256": "100582c2a8b9df363d1e9c0a08bfa6d5810995cf982c097f372c9781d1c2fa6f",
+    "retrievedAt": "2026-12-06T06:06:12.725Z"
+  },
+  {
+    "id": "auger-catalog",
+    "status": 200,
+    "url": "https://opendata.auger.org/catalog/",
+    "bytes": 1117806,
+    "sha256": "d7fd9c9fc74f713f2e38429634be9fcf4dc18455f7b822f6bc5bd6c33d1676ab",
+    "retrievedAt": "2026-12-06T06:06:13.530Z"
+  },
+  {
+    "id": "gw-status",
+    "status": 200,
+    "url": "https://gwosc.org/detector_status/",
+    "bytes": 7801,
+    "sha256": "0f295b24c8da7c778dca51d6ffc684a98f16dc9472a830a249a089bcb9cf6fea",
+    "retrievedAt": "2026-12-06T06:06:13.579Z"
+  },
+  {
+    "id": "roman-images",
+    "status": 200,
+    "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+    "bytes": 261234,
+    "sha256": "81cf122534d08bb817ddf23d8da5d911a330c3b6a015bea857a9bcddb471361c",
+    "retrievedAt": "2026-12-06T06:06:13.684Z"
+  },
+  {
+    "id": "o4",
+    "status": 200,
+    "url": "https://ligo.org/ligo-virgo-kagra-collaboration-successfully-wraps-up-its-fourth-observing-run/",
+    "bytes": 109013,
+    "sha256": "82e82e8640646918f67e04293592f274a41ffb835f9c605a3311cad04f33b4da",
+    "retrievedAt": "2026-12-06T06:06:13.833Z"
+  },
+  {
+    "id": "alerts",
+    "status": 200,
+    "url": "https://gcn.nasa.gov/missions/lvk",
+    "bytes": 28067,
+    "sha256": "fbb58e0136b281b6b0d9f13f353e11e274b3faf7d330b6cb88806f4138792009",
+    "retrievedAt": "2026-12-06T06:06:13.888Z"
+  },
+  {
+    "id": "flyeye",
+    "status": 200,
+    "url": "http://jws001.dyndns-home.com/cosmic-ray/",
+    "bytes": 5756,
+    "sha256": "4321e1b5e8c27f17f8d7a7948fe4ff33067098688752cf463e9e2733689746eb",
+    "retrievedAt": "2026-12-06T06:06:14.440Z"
+  },
+  {
+    "id": "auger",
+    "status": 200,
+    "url": "https://www.auger.org/observatory/augerprime",
+    "bytes": 42388,
+    "sha256": "446d695595f6e21ce11dbf4a1eeb4684a50fc48ef9029cc0ace0676b304142ee",
+    "retrievedAt": "2026-12-06T06:06:14.570Z"
+  },
+  {
+    "id": "ta",
+    "status": 200,
+    "url": "http://jws001.dyndns-home.com/",
+    "bytes": 44738,
+    "sha256": "ab774da41438418d0faa98e6d50a329ac9974dbcf79416073376f3e5450fe6d1",
+    "retrievedAt": "2026-12-06T06:06:14.593Z"
+  },
+  {
+    "id": "agasa",
+    "error": "fetch failed"
+  },
+  {
+    "id": "icecube",
+    "status": 200,
+    "url": "https://icecube.wisc.edu/science/icecube/",
+    "bytes": 169278,
+    "sha256": "c7e52a7a19354b8a1704adc32ca181e482ca828824d0517a703e26c647186620",
+    "retrievedAt": "2026-12-06T06:06:14.787Z"
+  },
+  {
+    "id": "ice-upgrade",
+    "status": 200,
+    "url": "https://icecube.wisc.edu/gallery/the-icecube-upgrade/",
+    "bytes": 211052,
+    "sha256": "f353d861c7e57d28953a0b3d65d84dc0bb58c66665ef332aa162805058e4b6b7",
+    "retrievedAt": "2026-12-06T06:06:14.886Z"
+  },
+  {
+    "id": "gen2",
+    "status": 200,
+    "url": "https://icecube.wisc.edu/science/beyond/",
+    "bytes": 161980,
+    "sha256": "df2d56f936ed5913e03fee2e5a7c53b9eb7605ac45e312fe36a3af30e7745fdd",
+    "retrievedAt": "2026-12-06T06:06:14.894Z"
+  },
+  {
+    "id": "arca",
+    "status": 200,
+    "url": "https://www.km3net.org/",
+    "bytes": 87116,
+    "sha256": "379f49a687be8dbb91d2a6d1d5fa205aba07b5004292dd53faf120008d7b479e",
+    "retrievedAt": "2026-12-06T06:06:15.220Z"
+  },
+  {
+    "id": "rnog",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "orca",
+    "status": 200,
+    "url": "https://www.km3net.org/",
+    "bytes": 87116,
+    "sha256": "379f49a687be8dbb91d2a6d1d5fa205aba07b5004292dd53faf120008d7b479e",
+    "retrievedAt": "2026-12-06T06:06:15.765Z"
+  },
+  {
+    "id": "baikal",
+    "error": "fetch failed"
+  },
+  {
+    "id": "pone",
+    "status": 200,
+    "url": "https://www.pacific-neutrino.org/",
+    "bytes": 31409,
+    "sha256": "ae876ac42c8c2a4d9f92fd6762b12e52dc98f08fdfc5d63a95ce98749e929fa4",
+    "retrievedAt": "2026-12-06T06:06:16.951Z"
+  },
+  {
+    "id": "beacon",
+    "error": "fetch failed"
+  },
+  {
+    "id": "pueo",
+    "status": 200,
+    "url": "https://pueo.uchicago.edu/",
+    "bytes": 1420,
+    "sha256": "c6cb6ce0310abf34cb15528edbc8cce4916e90ecfb8641bf0c51ac3c6f6a23f0",
+    "retrievedAt": "2026-12-06T06:06:17.402Z"
+  },
+  {
+    "id": "grand",
+    "status": 200,
+    "url": "https://grand.cnrs.fr/",
+    "bytes": 175443,
+    "sha256": "b7e91fcea645a16a3daad9d6567d06d61d3fe4c60f7ac0bf96053d9cab2d82d5",
+    "retrievedAt": "2026-12-06T06:06:19.903Z"
+  },
+  {
+    "id": "euso",
+    "error": "The operation was aborted due to timeout"
+  },
+  {
+    "id": "ligo-l",
+    "status": 200,
+    "url": "https://www.ligo.caltech.edu/LA",
+    "bytes": 21995,
+    "sha256": "7792c5033e51958342233f8834fcedda5fa087c8c6a6804579a44ef83e311290",
+    "retrievedAt": "2026-12-06T06:06:32.368Z"
+  },
+  {
+    "id": "ligo-h",
+    "status": 200,
+    "url": "https://www.ligo.caltech.edu/WA",
+    "bytes": 22450,
+    "sha256": "7ed03d6ed2d0b558855bf28f68cf776db18cf9bbd230ae932014d998c3215f9f",
+    "retrievedAt": "2026-12-06T06:06:32.427Z"
+  },
+  {
+    "id": "kagra",
+    "status": 200,
+    "url": "https://gwcenter.icrr.u-tokyo.ac.jp/en/",
+    "bytes": 31305,
+    "sha256": "a1315b3ee9f1688fb5fb3dfef069d5e6b6de2823ff65452fafb48c7c9ab133e5",
+    "retrievedAt": "2026-12-06T06:06:32.810Z"
+  },
+  {
+    "id": "virgo",
+    "status": 200,
+    "url": "https://www.virgo-gw.eu/",
+    "bytes": 184355,
+    "sha256": "bcf81cb9184f4cfdf703c3b2491611fb77088a8b9bc1f22feefc6930808a3e51",
+    "retrievedAt": "2026-12-06T06:06:33.286Z"
+  },
+  {
+    "id": "ce",
+    "status": 200,
+    "url": "https://cosmicexplorer.org/",
+    "bytes": 45650,
+    "sha256": "a5833feafda5e287420482d783351b521c2facefdf682ed0658cff23aaebc841",
+    "retrievedAt": "2026-12-06T06:06:33.760Z"
+  },
+  {
+    "id": "lisa",
+    "status": 200,
+    "url": "https://www.esa.int/articles/about-us/directorates/science/lisa/lisa-factsheet",
+    "bytes": 219013,
+    "sha256": "e6443f84b045279b8f4aae10b7c18a5dadb72f784a798fbf67cf23101ba333c9",
+    "retrievedAt": "2026-12-06T06:06:33.860Z"
+  },
+  {
+    "id": "ligo-india",
+    "status": 200,
+    "url": "https://www.ligo-india.in/",
+    "bytes": 73217,
+    "sha256": "6daf850324640c464d12270a075ebaf1d26001bbe169c6e35ad7dfbd2d69f0a5",
+    "retrievedAt": "2026-12-06T06:06:36.226Z"
+  },
+  {
+    "id": "et",
+    "error": "fetch failed"
+  },
+  {
+    "id": "hubble",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/hubble/",
+    "bytes": 432465,
+    "sha256": "e43b23ed0a40fbe2d0cb904354022ecfb2445dc1b7b2b7406bc5d052e7ef66b1",
+    "retrievedAt": "2026-12-06T06:06:44.169Z"
+  },
+  {
+    "id": "pta",
+    "status": 200,
+    "url": "https://nanograv.org/",
+    "bytes": 37715,
+    "sha256": "1d370acab49292af1f41fbf4cabb79a5ed1dd6eb0000d14371d5c7401e13b813",
+    "retrievedAt": "2026-12-06T06:06:44.228Z"
+  },
+  {
+    "id": "tianqin",
+    "status": 200,
+    "url": "https://tianqin.sysu.edu.cn/",
+    "bytes": 45375,
+    "sha256": "272d350ad2eebf83fad3eb8392a6154ef90737e6f23c72932e7f36e6b179a0b8",
+    "retrievedAt": "2026-12-06T06:06:45.286Z"
+  },
+  {
+    "id": "taiji",
+    "status": 200,
+    "url": "https://english.cas.cn/",
+    "bytes": 75353,
+    "sha256": "6173a5c7769f7ed7aebe9598685715e148c42fb3eb034c0e9a87f79a0b4aa872",
+    "retrievedAt": "2026-12-06T06:06:45.535Z"
+  },
+  {
+    "id": "webb",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/webb/",
+    "bytes": 533155,
+    "sha256": "1481dc5f9df60968f81791b1df62a2b750ed9c17d3df4191a9d4a3342006934b",
+    "retrievedAt": "2026-12-06T06:06:45.577Z"
+  },
+  {
+    "id": "roman",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+    "bytes": 320456,
+    "sha256": "f7775f473789a277777876a9e26847a61b1f7d3e49dddd4bae5d590b4d45697d",
+    "retrievedAt": "2026-12-06T06:06:45.628Z"
+  },
+  {
+    "id": "rubin",
+    "status": 200,
+    "url": "https://rubinobservatory.org/",
+    "bytes": 217453,
+    "sha256": "e39ed48d8296a2f4763ca69e7c811e246fa2e3eb0735d7f682502077dc5b2871",
+    "retrievedAt": "2026-12-06T06:06:45.824Z"
+  },
+  {
+    "id": "hwo",
+    "status": 200,
+    "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+    "bytes": 302826,
+    "sha256": "9af5c2ed8ae1866b02867bfe3527dec1ca8deeb8dbc4e71fcd793ad16d3cca6d",
+    "retrievedAt": "2026-12-06T06:06:46.263Z"
+  },
+  {
+    "id": "chandra",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/chandra/",
+    "bytes": 309147,
+    "sha256": "21bf1ddffb032fc27136643db0ff6e7b415c3b8677e374b9a4957a36e2a29f8f",
+    "retrievedAt": "2026-12-06T06:06:46.305Z"
+  },
+  {
+    "id": "spherex",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/spherex/",
+    "bytes": 281816,
+    "sha256": "4d2d190af08b782364a05445eaf39ddd39cef7c25a695d47a15c4911426ef82b",
+    "retrievedAt": "2026-12-06T06:06:46.311Z"
+  },
+  {
+    "id": "tess",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/tess/",
+    "bytes": 312597,
+    "sha256": "a583b0f59905aafa2d111cbd4b1a8aa0d8381fca1f58c70cae665a3018c2150f",
+    "retrievedAt": "2026-12-06T06:06:46.313Z"
+  },
+  {
+    "id": "euclid",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "nustar",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/nustar/",
+    "bytes": 293386,
+    "sha256": "ac25044da15780b35e6af4f7a6c0df534c5179732bfdbefe9876d1ad1802fe0e",
+    "retrievedAt": "2026-12-06T06:06:46.823Z"
+  },
+  {
+    "id": "fermi",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/fermi/",
+    "bytes": 330410,
+    "sha256": "6ca4ac0fe3dd693263cadcd50d1d271ba1eb0abee395a3d90ceb4a7238acdf70",
+    "retrievedAt": "2026-12-06T06:06:46.825Z"
+  },
+  {
+    "id": "xmm",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "swift",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/swift/",
+    "bytes": 324652,
+    "sha256": "b76485822e2181fd48d88f13c03bbbdb6e0a5060c750f6c812557853ebea902a",
+    "retrievedAt": "2026-12-06T06:06:47.617Z"
+  },
+  {
+    "id": "cheops",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "vlt",
+    "status": 200,
+    "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+    "bytes": 102160,
+    "sha256": "f09448657a931be0164f6f7c237921fa54b59f595d6b94e2312d44553e077505",
+    "retrievedAt": "2026-12-06T06:06:48.235Z"
+  },
+  {
+    "id": "xrism",
+    "status": 200,
+    "url": "https://science.nasa.gov/mission/xrism/",
+    "bytes": 329654,
+    "sha256": "7081189bc668fb57e37c00357277ea1dbfabac01779c6c31e4867a3ffaa79ffb",
+    "retrievedAt": "2026-12-06T06:06:48.328Z"
+  },
+  {
+    "id": "alma",
+    "status": 200,
+    "url": "https://www.almaobservatory.org/es/inicio/",
+    "bytes": 603966,
+    "sha256": "4a4c5cc8d41ad886f0b1ed295a310e95a56a1da67cf5f5368a1b5293202597cb",
+    "retrievedAt": "2026-12-06T06:06:48.454Z"
+  },
+  {
+    "id": "gaia",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "plato",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "keck",
+    "status": 200,
+    "url": "https://keckobservatory.org/",
+    "bytes": 214091,
+    "sha256": "3ca3b6a41d7f23ca11023511d925cc7c39b6363d08c41953b96ba09cb062d928",
+    "retrievedAt": "2026-12-06T06:06:49.506Z"
+  },
+  {
+    "id": "fast",
+    "status": 200,
+    "url": "https://fast.bao.ac.cn/",
+    "bytes": 845,
+    "sha256": "35ed399aa09997bc98b05cc20c9efe1ba17530e69d8efd065ba5ecdaa3ed66d2",
+    "retrievedAt": "2026-12-06T06:06:50.670Z"
+  },
+  {
+    "id": "ariel",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "athena",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "elt",
+    "status": 200,
+    "url": "https://elt.eso.org/",
+    "bytes": 72126,
+    "sha256": "2d77501d7b32d744ef1f772d5c311b73e850f8a0f166030845c906c80540ef19",
+    "retrievedAt": "2026-12-06T06:06:51.612Z"
+  },
+  {
+    "id": "life",
+    "status": 200,
+    "url": "https://life-space-mission.com/",
+    "bytes": 94639,
+    "sha256": "37622c01635fef09938220d5ef6af7409982b4d7ddfc7d4be7338cbf7112fb9f",
+    "retrievedAt": "2026-12-06T06:06:51.645Z"
+  },
+  {
+    "id": "tmt",
+    "status": 200,
+    "url": "https://www.tmt.org/",
+    "bytes": 64257,
+    "sha256": "f66eedbf4901b4c5586eef94ae639a727d9559ba77a4b17e4eba86ddb62128f6",
+    "retrievedAt": "2026-12-06T06:06:51.824Z"
+  },
+  {
+    "id": "gmt",
+    "status": 200,
+    "url": "https://giantmagellan.org/",
+    "bytes": 107512,
+    "sha256": "df0c5662bc13e62eb4ddc29b4fd0d6dd34cca8be2b1308a57e5d2a1fabfd08f0",
+    "retrievedAt": "2026-12-06T06:06:52.123Z"
+  },
+  {
+    "id": "jparc",
+    "status": 200,
+    "url": "https://g-2.kek.jp/",
+    "bytes": 13831,
+    "sha256": "0da79d1c2ab03fbe94513b970ff783b7897c8cbd8418a9ca997d00224d71e43d",
+    "retrievedAt": "2026-12-06T06:06:52.556Z"
+  },
+  {
+    "id": "ska",
+    "status": 200,
+    "url": "https://www.skao.int/en",
+    "bytes": 103647,
+    "sha256": "97c533219fb0b3f28716148df3212a1eca67ebbe60b3d78e3040484ebc3130ea",
+    "retrievedAt": "2026-12-06T06:06:52.701Z"
+  },
+  {
+    "id": "p2",
+    "error": "fetch failed"
+  },
+  {
+    "id": "moller",
+    "status": 200,
+    "url": "https://moller.jlab.org/",
+    "bytes": 18649,
+    "sha256": "6f44dde278e0e36455af3aacd14460e9f7032a0a6eef5da0e9173fb0f638940f",
+    "retrievedAt": "2026-12-06T06:06:53.093Z"
+  },
+  {
+    "id": "belle",
+    "status": 200,
+    "url": "https://www.belle2.org/",
+    "bytes": 26520,
+    "sha256": "7d9f86783467acf8aed650d9525f9b6038cb9c4f72b4ac8ef7d0682beb37ed20",
+    "retrievedAt": "2026-12-06T06:06:53.491Z"
+  },
+  {
+    "id": "meg",
+    "error": "HTTP 404"
+  },
+  {
+    "id": "mu2e",
+    "error": "HTTP 403"
+  },
+  {
+    "id": "dune",
+    "error": "HTTP 403"
+  },
+  {
+    "id": "comet",
+    "status": 200,
+    "url": "https://comet.kek.jp/",
+    "bytes": 8641,
+    "sha256": "f92d5793ab7bb830b911b4e361fec455f92584166b3ca02f4c81a9af1c6e4512",
+    "retrievedAt": "2026-12-06T06:06:54.793Z"
+  },
+  {
+    "id": "mu3e",
+    "status": 200,
+    "url": "https://www.psi.ch/en/mu3e",
+    "bytes": 183399,
+    "sha256": "5c46f5b1dc391ff77b1e2a48a22747b31715512e66b6655dde383a36cbcc23ff",
+    "retrievedAt": "2026-12-06T06:06:55.247Z"
+  },
+  {
+    "id": "katrin",
+    "status": 200,
+    "url": "https://www.katrin.kit.edu/",
+    "bytes": 32931,
+    "sha256": "a7d7025ae3c724243235f3dfb5ad376ec4d7a58812f65157e3316249f5b442ad",
+    "retrievedAt": "2026-12-06T06:06:56.049Z"
+  },
+  {
+    "id": "juno",
+    "status": 200,
+    "url": "https://juno.ihep.cas.cn/",
+    "bytes": 27362,
+    "sha256": "6a8760183e48e75511abd0878fe3978b138acb73dd89370ce0857a3b287cea53",
+    "retrievedAt": "2026-12-06T06:06:56.611Z"
+  },
+  {
+    "id": "hyperk",
+    "status": 200,
+    "url": "https://www-sk.icrr.u-tokyo.ac.jp/hk/",
+    "bytes": 24527,
+    "sha256": "a5108a58fcb242ba44e4dac0d0e8c4af462c7210fff818b7a8e8c6ef9eed1ea7",
+    "retrievedAt": "2026-12-06T06:06:57.166Z"
+  }
+]

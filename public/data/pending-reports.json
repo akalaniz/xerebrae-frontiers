@@ -1,0 +1,1254 @@
+{
+  "generatedAt": "2026-12-06T06:53:47.392Z",
+  "policy": "Unreviewed metadata only. Human scientific review is required before changing stages, values or significance.",
+  "reports": [
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-48-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 48 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-48-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237432",
+      "sourceId": "inspire-api",
+      "title": "Constraints on sub-GeV scalars from the lepton anomalous magnetic moment and the weak equivalence principle test",
+      "url": "https://inspirehep.net/literature/3237432",
+      "retrievedAt": "2026-12-06T06:53:46.764Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236885",
+      "sourceId": "inspire-api",
+      "title": "Probing Hadronic Interaction Models with Hybrid Muon Observables in Air Showers",
+      "url": "https://inspirehep.net/literature/3236885",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236924",
+      "sourceId": "inspire-api",
+      "title": "KSVZ Axion-Electron Coupling Revisited",
+      "url": "https://inspirehep.net/literature/3236924",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236979",
+      "sourceId": "inspire-api",
+      "title": "Simulation of atmospheric muons using the \\texttt{Daemonflux} model in the KM3NeT experiment and comparison to data",
+      "url": "https://inspirehep.net/literature/3236979",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237046",
+      "sourceId": "inspire-api",
+      "title": "The hadronic $R$ ratio and the timelike vacuum polarization factor in $e^+e^-$ annihilation",
+      "url": "https://inspirehep.net/literature/3237046",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237063",
+      "sourceId": "inspire-api",
+      "title": "Search for Axions with CUPID-0",
+      "url": "https://inspirehep.net/literature/3237063",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237341",
+      "sourceId": "inspire-api",
+      "title": "New Physics in Disguise: Standard Model Parameters at a Tera-$Z$ Factory",
+      "url": "https://inspirehep.net/literature/3237341",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237343",
+      "sourceId": "inspire-api",
+      "title": "Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae",
+      "url": "https://inspirehep.net/literature/3237343",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3237396",
+      "sourceId": "inspire-api",
+      "title": "Machine learning for polarisation tagging of hadronic boosted bosons: a community roadmap",
+      "url": "https://inspirehep.net/literature/3237396",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236335",
+      "sourceId": "inspire-api",
+      "title": "Projected Sensitivity to Lepton Flavor Violating Axions at MACE",
+      "url": "https://inspirehep.net/literature/3236335",
+      "retrievedAt": "2026-12-06T06:53:46.764Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236346",
+      "sourceId": "inspire-api",
+      "title": "Low-material-budget beam monitoring with optically read out GEMs",
+      "url": "https://inspirehep.net/literature/3236346",
+      "retrievedAt": "2026-12-06T06:07:45.594Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "3236497",
+      "sourceId": "inspire-api",
+      "title": "$O(α^2)$ ultrasoft-photon corrections to neutron and nuclear beta decays",
+      "url": "https://inspirehep.net/literature/3236497",
+      "retrievedAt": "2026-12-06T06:53:46.764Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-47-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 47 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-47-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+      "sourceId": "nasa-feed",
+      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+      "retrievedAt": "2026-12-06T06:53:46.604Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
+      "sourceId": "nasa-feed",
+      "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
+      "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
+      "retrievedAt": "2026-12-06T06:53:46.604Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+      "sourceId": "nasa-feed",
+      "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+      "retrievedAt": "2026-12-06T06:53:46.604Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-46-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 46 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-46-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/phd-theses/2026/11/phd-theses-granted-summer-2026/",
+      "sourceId": "icecube-feed",
+      "title": "PhD theses granted – Summer 2026",
+      "url": "https://icecube.wisc.edu/phd-theses/2026/11/phd-theses-granted-summer-2026/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+      "sourceId": "nasa-feed",
+      "title": "NASA Invites Media, Public to View Roman Telescope’s First Images",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+      "retrievedAt": "2026-12-06T06:53:46.604Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/outreach/2026/11/download-icecubes-2027-calendar/",
+      "sourceId": "icecube-feed",
+      "title": "Download IceCube&#8217;s 2027 calendar!",
+      "url": "https://icecube.wisc.edu/news/outreach/2026/11/download-icecubes-2027-calendar/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-45-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 45 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-45-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/collaboration/2026/11/meet-icecubes-2026-2027-winterovers-justin-and-dane/",
+      "sourceId": "icecube-feed",
+      "title": "Meet IceCube’s 2026–2027 winterovers, Justin and Dane!",
+      "url": "https://icecube.wisc.edu/news/collaboration/2026/11/meet-icecubes-2026-2027-winterovers-justin-and-dane/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/11/colton-hill/",
+      "sourceId": "icecube-feed",
+      "title": "Colton Hill",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/11/colton-hill/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/collaboration/2026/11/icecube-meets-in-madison-for-its-fall-2026-collaboration-meeting/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube meets in Madison for its fall 2026 collaboration meeting",
+      "url": "https://icecube.wisc.edu/news/collaboration/2026/11/icecube-meets-in-madison-for-its-fall-2026-collaboration-meeting/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-44-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 44 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/11/week-44-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-43-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 43 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-43-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-42-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 42 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-42-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-41-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 41 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-41-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-40-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 40 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-40-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/",
+      "sourceId": "icecube-feed",
+      "title": "Francis Halzen, IceCube principal investigator, wins 2026 Physics Nobel Prize",
+      "url": "https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/uncategorized/2026/10/halzen-nobel-2026/",
+      "sourceId": "icecube-feed",
+      "title": "Halzen, Nobel 2026",
+      "url": "https://icecube.wisc.edu/uncategorized/2026/10/halzen-nobel-2026/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-39-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 39 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/10/week-39-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/09/using-icecube-and-hawc-data-to-investigate-the-center-of-our-galaxy/",
+      "sourceId": "icecube-feed",
+      "title": "Using IceCube and HAWC data to investigate the center of our galaxy",
+      "url": "https://icecube.wisc.edu/news/research/2026/09/using-icecube-and-hawc-data-to-investigate-the-center-of-our-galaxy/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-38-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 38 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-38-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/09/icecube-search-for-the-source-of-km3nets-record-breaking-event/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube search for the source of KM3NeT’s record-breaking event",
+      "url": "https://icecube.wisc.edu/news/research/2026/09/icecube-search-for-the-source-of-km3nets-record-breaking-event/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/09/lilly-pyras/",
+      "sourceId": "icecube-feed",
+      "title": "Lilly Pyras",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/09/lilly-pyras/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-37-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 37 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-37-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/09/search-for-steady-state-neutrino-emission-using-icecube-deepcore/",
+      "sourceId": "icecube-feed",
+      "title": "Search for steady-state neutrino emission using IceCube DeepCore",
+      "url": "https://icecube.wisc.edu/news/research/2026/09/search-for-steady-state-neutrino-emission-using-icecube-deepcore/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-36-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 36 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-36-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/09/search-for-neutrino-emission-from-tidal-disruption-events/",
+      "sourceId": "icecube-feed",
+      "title": "Search for neutrino emission from tidal disruption events",
+      "url": "https://icecube.wisc.edu/news/research/2026/09/search-for-neutrino-emission-from-tidal-disruption-events/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-35-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 35 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/09/week-35-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/09/searching-for-extra-dimensions-with-icecube/",
+      "sourceId": "icecube-feed",
+      "title": "Searching for extra dimensions with IceCube",
+      "url": "https://icecube.wisc.edu/news/research/2026/09/searching-for-extra-dimensions-with-icecube/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/08/projected-sensitivities-of-the-icecube-upgrade/",
+      "sourceId": "icecube-feed",
+      "title": "Projected sensitivities of the IceCube Upgrade",
+      "url": "https://icecube.wisc.edu/news/research/2026/08/projected-sensitivities-of-the-icecube-upgrade/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-34-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 34 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-34-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/awards/2026/08/the-u-s-national-science-foundation-renews-nsf-icecube-operation-and-maintenance-contract/",
+      "sourceId": "icecube-feed",
+      "title": "The U.S. National Science Foundation renews NSF IceCube operation and maintenance contract",
+      "url": "https://icecube.wisc.edu/news/awards/2026/08/the-u-s-national-science-foundation-renews-nsf-icecube-operation-and-maintenance-contract/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-33-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 33 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-33-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/08/sarah-mancina/",
+      "sourceId": "icecube-feed",
+      "title": "Sarah Mancina",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/08/sarah-mancina/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-32-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 32 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-32-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/08/probing-the-earths-interior-using-atmospheric-neutrinos/",
+      "sourceId": "icecube-feed",
+      "title": "Probing the Earth’s interior using atmospheric neutrinos",
+      "url": "https://icecube.wisc.edu/news/research/2026/08/probing-the-earths-interior-using-atmospheric-neutrinos/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-31-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 31 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/08/week-31-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-30-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 30 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-30-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-29-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 29 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-29-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/07/giacomo-sommani/",
+      "sourceId": "icecube-feed",
+      "title": "Giacomo Sommani",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/07/giacomo-sommani/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/07/wavepid-a-tool-that-identifies-neutrinos-at-the-nanosecond-level/",
+      "sourceId": "icecube-feed",
+      "title": "WavePID: A tool that identifies neutrinos at the nanosecond level",
+      "url": "https://icecube.wisc.edu/news/research/2026/07/wavepid-a-tool-that-identifies-neutrinos-at-the-nanosecond-level/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-28-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 28 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-28-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-27-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 27 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-27-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/phd-theses/2026/07/phd-theses-granted-spring-2026/",
+      "sourceId": "icecube-feed",
+      "title": "PhD theses granted – Spring 2026",
+      "url": "https://icecube.wisc.edu/phd-theses/2026/07/phd-theses-granted-spring-2026/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/07/icecube-search-for-joint-sources-of-ligo-virgo-gravitational-waves-and-high-energy-neutrinos/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube search for joint sources of LIGO/Virgo gravitational waves and high-energy neutrinos",
+      "url": "https://icecube.wisc.edu/news/research/2026/07/icecube-search-for-joint-sources-of-ligo-virgo-gravitational-waves-and-high-energy-neutrinos/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-26-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 26 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/07/week-26-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-25-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 25 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-25-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/outreach/2026/06/thirteenth-edition-of-icecube-masterclass-connects-students-with-scientists/",
+      "sourceId": "icecube-feed",
+      "title": "Thirteenth edition of IceCube Masterclass connects students with scientists",
+      "url": "https://icecube.wisc.edu/news/outreach/2026/06/thirteenth-edition-of-icecube-masterclass-connects-students-with-scientists/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-24-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 24 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-24-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/06/icecube-real-time-search-for-high-energy-neutrino-emission-from-gravitational-waves/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube real-time search for high-energy neutrino emission from gravitational waves",
+      "url": "https://icecube.wisc.edu/news/research/2026/06/icecube-real-time-search-for-high-energy-neutrino-emission-from-gravitational-waves/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/06/shiqi-yu/",
+      "sourceId": "icecube-feed",
+      "title": "Shiqi Yu",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/06/shiqi-yu/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-23-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 23 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-23-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-21-at-the-pole-7/",
+      "sourceId": "icecube-feed",
+      "title": "Week 22 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/06/week-21-at-the-pole-7/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/collaboration/2026/06/icecube-meets-in-bochum-for-its-spring-2026-collaboration-meeting/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube meets in Bochum for its spring 2026 collaboration meeting",
+      "url": "https://icecube.wisc.edu/news/collaboration/2026/06/icecube-meets-in-bochum-for-its-spring-2026-collaboration-meeting/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/awards/2026/06/tetiana-kozynets-awarded-2025-gnn-dissertation-prize/",
+      "sourceId": "icecube-feed",
+      "title": "Tetiana Kozynets awarded 2025 GNN Dissertation Prize",
+      "url": "https://icecube.wisc.edu/news/awards/2026/06/tetiana-kozynets-awarded-2025-gnn-dissertation-prize/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/05/dark-matter-annihilation-with-the-icecube-upgrade/",
+      "sourceId": "icecube-feed",
+      "title": "Dark matter annihilation with the IceCube Upgrade",
+      "url": "https://icecube.wisc.edu/news/research/2026/05/dark-matter-annihilation-with-the-icecube-upgrade/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-21-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 21 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-21-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/05/icecubes-14-year-data-release-for-neutrino-source-searches/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube’s 14-year data release for neutrino source searches",
+      "url": "https://icecube.wisc.edu/news/research/2026/05/icecubes-14-year-data-release-for-neutrino-source-searches/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/data-releases/2026/05/icecube-second-track-data-release-icetracks-dr2-data-from-2008-2022-for-neutrino-source-searches/",
+      "sourceId": "icecube-feed",
+      "title": "IceCube Second Track Data Release IceTracks-DR2: Data from 2008-2022 for Neutrino Source Searches",
+      "url": "https://icecube.wisc.edu/data-releases/2026/05/icecube-second-track-data-release-icetracks-dr2-data-from-2008-2022-for-neutrino-source-searches/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-20-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 20 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-20-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/awards/2026/05/2026-icecube-impact-awards-announced/",
+      "sourceId": "icecube-feed",
+      "title": "2026 IceCube Impact Awards announced",
+      "url": "https://icecube.wisc.edu/news/awards/2026/05/2026-icecube-impact-awards-announced/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/05/woosik-kang/",
+      "sourceId": "icecube-feed",
+      "title": "Woosik Kang",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/05/woosik-kang/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-19-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 19 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-19-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/05/new-machine-learning-method-improves-icecubes-estimation-of-neutrino-direction/",
+      "sourceId": "icecube-feed",
+      "title": "New machine-learning method improves IceCube’s estimation of neutrino direction",
+      "url": "https://icecube.wisc.edu/news/research/2026/05/new-machine-learning-method-improves-icecubes-estimation-of-neutrino-direction/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-18-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 18 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/05/week-18-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-17-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 17 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-17-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-16-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 16 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-16-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/04/manish-khanal/",
+      "sourceId": "icecube-feed",
+      "title": "Manish Khanal",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/04/manish-khanal/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-15-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 15 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-15-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-14-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 14 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-14-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-13-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 13 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/04/week-13-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/phd-theses/2026/04/phd-theses-granted-winter-2026/",
+      "sourceId": "icecube-feed",
+      "title": "PhD theses granted – Winter 2026",
+      "url": "https://icecube.wisc.edu/phd-theses/2026/04/phd-theses-granted-winter-2026/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-12-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 12 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-12-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/research/2026/03/new-evidence-from-the-southern-hemisphere-links-neutrinos-to-x-ray-bright-active-galaxies/",
+      "sourceId": "icecube-feed",
+      "title": "New evidence from the Southern Hemisphere links neutrinos to X-ray bright active galaxies",
+      "url": "https://icecube.wisc.edu/news/research/2026/03/new-evidence-from-the-southern-hemisphere-links-neutrinos-to-x-ray-bright-active-galaxies/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-11-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 11 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-11-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/03/angela-zegarelli/",
+      "sourceId": "icecube-feed",
+      "title": "Angela Zegarelli",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/03/angela-zegarelli/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-10-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 10 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-10-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-9-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 9 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/03/week-9-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-8-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 8 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-8-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-7-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 7 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-7-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/02/kareem-farrag/",
+      "sourceId": "icecube-feed",
+      "title": "Kareem Farrag",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/02/kareem-farrag/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-6-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 6 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-6-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/gallery/the-icecube-upgrade/",
+      "sourceId": "icecube-feed",
+      "title": "The IceCube Upgrade",
+      "url": "https://icecube.wisc.edu/gallery/the-icecube-upgrade/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/press-releases/2026/02/the-icecube-neutrino-observatory-gets-a-major-upgrade-beneath-the-ice/",
+      "sourceId": "icecube-feed",
+      "title": "The IceCube Neutrino Observatory gets a major upgrade beneath the ice",
+      "url": "https://icecube.wisc.edu/news/press-releases/2026/02/the-icecube-neutrino-observatory-gets-a-major-upgrade-beneath-the-ice/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/02/upgrade-update-15/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #15",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/02/upgrade-update-15/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-5-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 5 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/02/week-5-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/02/upgrade-update-14/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #14",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/02/upgrade-update-14/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-13/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #13",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-13/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-4-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 4 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-4-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-3-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 3 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-3-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-12/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #12",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-12/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/voices-of-icecube/2026/01/sohyoun-yun-carcamo/",
+      "sourceId": "icecube-feed",
+      "title": "Sohyoun Yun Carcamo",
+      "url": "https://icecube.wisc.edu/voices-of-icecube/2026/01/sohyoun-yun-carcamo/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-2-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 2 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-2-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-11/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #11",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-11/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-1-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 1 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-1-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-10/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #10",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2026/01/upgrade-update-10/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/phd-theses/2026/01/phd-theses-granted-fall-2025/",
+      "sourceId": "icecube-feed",
+      "title": "PhD theses granted – Fall 2025",
+      "url": "https://icecube.wisc.edu/phd-theses/2026/01/phd-theses-granted-fall-2025/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/data-releases/2026/01/physics-potential-of-the-icecube-upgrade-for-atmospheric-neutrino-oscillations/",
+      "sourceId": "icecube-feed",
+      "title": "Physics potential of the IceCube Upgrade for atmospheric neutrino oscillations",
+      "url": "https://icecube.wisc.edu/data-releases/2026/01/physics-potential-of-the-icecube-upgrade-for-atmospheric-neutrino-oscillations/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-51-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 51 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2026/01/week-51-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2025/12/upgrade-update-9/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #9",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2025/12/upgrade-update-9/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/life-at-the-pole/2025/12/week-50-at-the-pole-6/",
+      "sourceId": "icecube-feed",
+      "title": "Week 50 at the Pole",
+      "url": "https://icecube.wisc.edu/news/life-at-the-pole/2025/12/week-50-at-the-pole-6/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "https://icecube.wisc.edu/news/icecube-gen2/2025/12/upgrade-update-8/",
+      "sourceId": "icecube-feed",
+      "title": "Upgrade Update #8",
+      "url": "https://icecube.wisc.edu/news/icecube-gen2/2025/12/upgrade-update-8/",
+      "retrievedAt": "2026-12-06T06:53:42.825Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250120_042414-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250120_042414 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250120_042414/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250119_190238-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250119_190238 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250119_190238/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250119_025138-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250119_025138 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250119_025138/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250118_170523-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250118_170523 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250118_170523/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250118_055802-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250118_055802 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250118_055802/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250118_023225-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250118_023225 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250118_023225/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250116_051426-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250116_051426 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250116_051426/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250116_015318-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250116_015318 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250116_015318/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250114_082203-v2",
+      "sourceId": "gwosc-api",
+      "title": "GW250114_082203 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250114_082203/v2",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250109_083206-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250109_083206 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250109_083206/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250109_074552-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250109_074552 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250109_074552/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250109_010541-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250109_010541 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250109_010541/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250108_152221-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250108_152221 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250108_152221/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250105_134047-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250105_134047 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250105_134047/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250104_015122-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250104_015122 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250104_015122/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW250101_011205-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW250101_011205 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW250101_011205/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241231_054133-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241231_054133 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241231_054133/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241230_233618-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241230_233618 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241230_233618/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241230_084504-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241230_084504 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241230_084504/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241229_155844-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241229_155844 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241229_155844/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241225_082815-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241225_082815 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241225_082815/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241225_042553-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241225_042553 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241225_042553/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241220_062146-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241220_062146 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241220_062146/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241219_222607-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241219_222607 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241219_222607/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241210_120900-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241210_120900 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241210_120900/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241210_060606-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241210_060606 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241210_060606/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241210_023335-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241210_023335 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241210_023335/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241201_142737-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241201_142737 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241201_142737/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241201_055758-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241201_055758 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241201_055758/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241130_110422-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241130_110422 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241130_110422/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241130_034908-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241130_034908 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241130_034908/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241129_140416-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241129_140416 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241129_140416/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241129_021832-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241129_021832 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241129_021832/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241127_061008-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241127_061008 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241127_061008/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241125_010116-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241125_010116 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241125_010116/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241124_024914-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241124_024914 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241124_024914/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241116_151753-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241116_151753 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241116_151753/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241114_235258-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241114_235258 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241114_235258/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241114_024711-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241114_024711 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241114_024711/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "GW241113_163507-v1",
+      "sourceId": "gwosc-api",
+      "title": "GW241113_163507 · published GWTC event",
+      "url": "https://gwosc.org/eventapi/json/GWTC-5.0/GW241113_163507/v1",
+      "retrievedAt": "2026-12-06T06:53:42.908Z",
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}

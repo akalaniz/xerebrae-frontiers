@@ -1,0 +1,10 @@
+Xerebrae_Frontiers_Codex.md
+node_modules
+dist
+artifacts
+data
+public/data
+licenses
+.runtime
+.wrangler
+package-lock.json

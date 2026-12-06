@@ -1,0 +1,9 @@
+# Changelog
+## 0.1.0 — 2026-12-05
+Built the dedicated local Xerebrae dashboard from the governing specification; Kurzweil was not modified.
+- Precision physics leads a compact four-panel briefing with six hash-addressable pages.
+- Added nine discrepancy/limit/program dossiers, muon and W error-bar comparisons, EDM and CLFV bounds, source provenance and explicit unknowns.
+- Imported the current public Auger CSV (109 records; 36 ≥100 EeV), separated neutrino event and population context, and seeded 67 facilities.
+- Added real shared source adapters, bounded local refresh worker, daily/manual collection, persistent snapshots and review reports.
+- Added offline support, keyboard/mobile layouts, local fonts, license notices, tests, measured audits and screenshot review.
+- Prepared a pinned least-privilege Pages workflow. Public deployment remains unapproved and untested.

@@ -1,0 +1,26 @@
+[
+  {
+    "route": "overview",
+    "violations": []
+  },
+  {
+    "route": "precision",
+    "violations": []
+  },
+  {
+    "route": "cosmic",
+    "violations": []
+  },
+  {
+    "route": "gw",
+    "violations": []
+  },
+  {
+    "route": "telescopes",
+    "violations": []
+  },
+  {
+    "route": "sources",
+    "violations": []
+  }
+]

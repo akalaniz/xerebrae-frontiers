@@ -1,0 +1,441 @@
+{
+  "reviewedAt": "2026-12-05",
+  "edition": "01",
+  "coverage": "Reviewed baseline; incomplete literature coverage. New reports require scientific review.",
+  "muon": [
+    {
+      "id": "fnal",
+      "label": "Fermilab · final",
+      "value": 116592070.5,
+      "uncertainty": 14.8,
+      "method": "Combined runs; 127 ppb",
+      "source": "fnal-final",
+      "type": "experiment"
+    },
+    {
+      "id": "world",
+      "label": "Experimental average",
+      "value": 116592071.5,
+      "uncertainty": 14.5,
+      "method": "FNAL + BNL; 124 ppb",
+      "source": "fnal-final",
+      "type": "experiment"
+    },
+    {
+      "id": "wp25",
+      "label": "SM · WP2025",
+      "value": 116592033,
+      "uncertainty": 62,
+      "method": "Lattice-QCD HVP",
+      "source": "wp25",
+      "type": "theory"
+    },
+    {
+      "id": "wp20",
+      "label": "SM · WP2020",
+      "value": 116591810,
+      "uncertainty": 43,
+      "method": "Historical dispersive HVP",
+      "source": "wp20",
+      "type": "historical"
+    }
+  ],
+  "wMass": [
+    {
+      "label": "CDF II · 2022",
+      "value": 80433.5,
+      "uncertainty": 9.4,
+      "source": "cdf"
+    },
+    {
+      "label": "CMS · 2026 paper",
+      "value": 80360.2,
+      "uncertainty": 9.9,
+      "source": "cms"
+    },
+    {
+      "label": "ATLAS · 2024/25",
+      "value": 80366.5,
+      "uncertainty": 15.9,
+      "source": "atlas-w"
+    },
+    {
+      "label": "LHCb · 2021/22",
+      "value": 80354,
+      "uncertainty": 31.606961258558215,
+      "source": "lhcb-w"
+    },
+    {
+      "label": "SM fit · CMS reference",
+      "value": 80353,
+      "uncertainty": 6,
+      "source": "cms"
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "muon",
+      "title": "Muon anomalous magnetic moment",
+      "symbol": "a_\\mu=(g_\\mu-2)/2",
+      "evidence": "Theory-dependent comparison",
+      "status": "Compatible with WP2025",
+      "category": "Magnetic moments",
+      "experiment": "Fermilab / BNL",
+      "publishedAt": "2025-06-03",
+      "stage": "Published result",
+      "summary": "Experimental precision has outpaced theory. The hadronic input now drives the interpretation.",
+      "measurement": "FNAL: 116592070.5 ±14.8; world average: 116592071.5 ±14.5, in 10⁻¹¹. Precision: 127 and 124 ppb respectively.",
+      "prediction": "WP2025: 116592033 ±62 ×10⁻¹¹. Historical WP2020: 116591810 ±43 ×10⁻¹¹.",
+      "experimentalUncertainty": "Quoted total errors; statistical/systematic decomposition not imported. The world average contains FNAL and is correlated with it.",
+      "theoreticalUncertainty": "WP2025 ±62 ×10⁻¹¹. Hadronic vacuum polarization (HVP) and light-by-light contributions dominate the uncertainty.",
+      "significance": "World average − WP2025 = 38.5 ×10⁻¹¹; 0.60σ assuming independent Gaussian experiment/theory errors added in quadrature.",
+      "competing": "BNL enters the average. J-PARC targets an independent experimental method.",
+      "revisions": "WP2025 uses lattice HVP; dispersive cross-section inputs remain inconsistent. WP2020 is historical and is not averaged with WP2025.",
+      "confirmation": "No independently confirmed BSM effect in this comparison.",
+      "future": "J-PARC g-2/EDM; improved lattice HVP, dispersive cross sections and light-by-light calculations.",
+      "sources": [
+        "fnal-final",
+        "wp25",
+        "wp20",
+        "jparc"
+      ]
+    },
+    {
+      "id": "w",
+      "title": "W-boson mass",
+      "symbol": "m_W",
+      "evidence": "Measurement disagreement",
+      "status": "CDF outlier unresolved",
+      "category": "Electroweak",
+      "experiment": "CDF / CMS / ATLAS / LHCb",
+      "publishedAt": "2026-04-08",
+      "stage": "Published result",
+      "summary": "A precise disagreement between experiments; the elevated CDF result lacks independent confirmation.",
+      "measurement": "CDF II: 80433.5 ±9.4 MeV. CMS: 80360.2 ±9.9 MeV.",
+      "prediction": "SM electroweak fit quoted by CMS: 80353 ±6 MeV. Fit inputs and scheme are part of this prediction.",
+      "experimentalUncertainty": "CDF ±6.4 statistical, ±6.9 systematic MeV. CMS ±9.9 MeV total; breakdown remains in the paper.",
+      "theoreticalUncertainty": "±6 MeV for this fit. PDF and recoil modeling also enter experimental extraction.",
+      "significance": "CDF reports about 7σ against its contemporary SM reference. This is not a combined global significance.",
+      "competing": "ATLAS: 80366.5 ±9.8 stat ±12.5 syst MeV (15.9 total), superseding its earlier same-data analysis. LHCb: 80354 ±23 stat ±10 experimental ±17 theory ±9 PDF MeV (2016 sample). CMS agrees with the quoted SM fit.",
+      "revisions": "CMS progressed from a 2024 announcement to a 2026 journal publication. Shared PDF/calibration correlations preclude a naive combination.",
+      "confirmation": "CMS does not confirm CDF’s high mass.",
+      "future": "Further CMS, ATLAS and LHCb analyses; improved PDF, recoil and calibration comparisons.",
+      "sources": [
+        "cdf",
+        "cms",
+        "atlas-w",
+        "lhcb-w"
+      ]
+    },
+    {
+      "id": "electron",
+      "title": "Electron g−2 & independent α",
+      "symbol": "a_e=(g_e-2)/2",
+      "evidence": "Theory-input disagreement",
+      "status": "α inputs matter",
+      "category": "Magnetic moments",
+      "experiment": "Northwestern / atom recoil",
+      "publishedAt": "2023-02-13",
+      "stage": "Published result",
+      "summary": "A precision QED test with an interpretation that depends on independent α determinations.",
+      "measurement": "g/2 = 1.00115965218059(13); 0.13 ppt relative precision on g/2.",
+      "prediction": "QED prediction depends on α; no single consensus value is assigned here.",
+      "experimentalUncertainty": "Parenthetical error is 0.00000000000013 on g/2. Decomposition not imported.",
+      "theoreticalUncertainty": "Independent α uncertainties and higher-order QED terms must be propagated.",
+      "significance": "Unknown without selecting an α input and a theory evaluation.",
+      "competing": "Cesium and rubidium atom-recoil α determinations disagree; numerical comparison awaits review.",
+      "revisions": "The 2023 publication supersedes the previous fourteen-year experimental baseline.",
+      "confirmation": "No independently confirmed BSM detection.",
+      "future": "Independent atom-recoil determinations and Penning-trap measurements.",
+      "sources": [
+        "electron"
+      ]
+    },
+    {
+      "id": "lfu",
+      "title": "Lepton universality & rare B decays",
+      "symbol": "R_K,\\ R_{K^*}",
+      "evidence": "Superseded discrepancy",
+      "status": "R(K) tension reduced",
+      "category": "Flavor",
+      "experiment": "LHCb / Belle II",
+      "publishedAt": "2023-11-07",
+      "stage": "Published result",
+      "summary": "Universality ratios and hadronic-sensitive rare-decay observables need separate interpretations.",
+      "measurement": "LHCb simultaneous R(K), R(K*) analysis: 9 fb⁻¹, 2011–2018. Numerical bin values not imported.",
+      "prediction": "The four updated ratios are compatible with SM predictions; exact values are q²-bin dependent.",
+      "experimentalUncertainty": "Statistical and systematic errors must be read separately per bin; unknown here.",
+      "theoreticalUncertainty": "Ratios suppress many hadronic errors. Rare-decay angular/branching observables have different sensitivities.",
+      "significance": "The older R(K) 3.1σ claim is superseded; no aggregate BSM significance is assigned.",
+      "competing": "Belle II offers a complementary environment. b→cτν is a separate test.",
+      "revisions": "The 2022 analysis, revised in 2023, replaces prior LHCb values in corresponding bins.",
+      "confirmation": "No confirmed muon–electron nonuniversality in the updated ratios.",
+      "future": "LHCb upgrades and Belle II; nonlocal hadronic calculations for rare decays.",
+      "sources": [
+        "lfu",
+        "belle"
+      ]
+    },
+    {
+      "id": "edm",
+      "title": "Electric dipole moments",
+      "symbol": "d_e,\\ d_n,\\ d_\\mu",
+      "evidence": "Upper limit",
+      "status": "No detection established",
+      "category": "CP violation",
+      "experiment": "JILA / neutron EDM / J-PARC",
+      "publishedAt": "2023-07-07",
+      "stage": "Published result",
+      "summary": "Null tests constrain CP violation; a projected sensitivity is not a measured EDM.",
+      "measurement": "HfF⁺: dₑ = (−1.3 ±2.0 stat ±0.6 syst) ×10⁻³⁰ e·cm; |dₑ| <4.1 ×10⁻³⁰ e·cm at 90% confidence.",
+      "prediction": "CKM-induced electron EDM is far below current experimental reach.",
+      "experimentalUncertainty": "Statistical ±2.0 and systematic ±0.6, in 10⁻³⁰ e·cm. The published confidence bound is retained rather than reconstructed as a Gaussian significance.",
+      "theoreticalUncertainty": "Molecular effective fields and electron–nucleon couplings affect interpretation.",
+      "significance": "Upper limits are not discovery significances.",
+      "competing": "Electron, neutron and muon EDMs constrain different operators.",
+      "revisions": "Preserve preprint and journal versions when importing limits.",
+      "confirmation": "No independent EDM detection claimed.",
+      "future": "Molecular experiments, neutron EDM searches, J-PARC muon EDM.",
+      "sources": [
+        "edm",
+        "jparc",
+        "edm-full"
+      ]
+    },
+    {
+      "id": "ckm",
+      "title": "CKM first-row unitarity",
+      "symbol": "|V_{ud}|^2+|V_{us}|^2+|V_{ub}|^2=1",
+      "evidence": "Theory-input disagreement",
+      "status": "Review required",
+      "category": "Flavor",
+      "experiment": "Beta / kaon decays",
+      "publishedAt": null,
+      "stage": "Review required",
+      "summary": "Correlated radiative and nuclear corrections are central to the extraction.",
+      "measurement": "Superallowed, neutron, pion and kaon inputs require a reviewed combination.",
+      "prediction": "First-row sum equals one in the three-generation SM.",
+      "experimentalUncertainty": "Lifetime, branching-ratio and correlation uncertainties depend on the extraction.",
+      "theoreticalUncertainty": "Radiative, nuclear-structure, lattice form-factor and decay-constant corrections.",
+      "significance": "Unknown: no selected input set or covariance matrix imported.",
+      "competing": "Beta and kaon determinations share theory inputs.",
+      "revisions": "Revised radiative corrections can change the inferred tension.",
+      "confirmation": "No confirmed nonunitarity asserted.",
+      "future": "Improved beta/kaon data and radiative/lattice calculations.",
+      "sources": [
+        "pdg"
+      ]
+    },
+    {
+      "id": "weak",
+      "title": "Low-Q² weak mixing angle",
+      "symbol": "\\sin^2\\theta_W(Q^2)",
+      "evidence": "Sensitivity program",
+      "status": "Future discriminant",
+      "category": "Electroweak",
+      "experiment": "MOLLER / P2",
+      "publishedAt": null,
+      "stage": "Development",
+      "summary": "Parity-violating scattering tests the running electroweak interaction.",
+      "measurement": "MOLLER and P2 tracked as programs, not new measured deviations.",
+      "prediction": "SM running must specify scheme and momentum-transfer range.",
+      "experimentalUncertainty": "Projected sensitivity differs from achieved precision; numbers not imported.",
+      "theoreticalUncertainty": "Process-dependent radiative and hadronic corrections.",
+      "significance": "Not applicable to a projected measurement.",
+      "competing": "Electron–electron and electron–proton channels are complementary.",
+      "revisions": "Schedules require individual project review.",
+      "confirmation": "No BSM result claimed.",
+      "future": "MOLLER and P2 measurements.",
+      "sources": [
+        "moller",
+        "p2"
+      ]
+    },
+    {
+      "id": "clfv",
+      "title": "Charged lepton flavor violation",
+      "symbol": "\\mu\\to e\\gamma,\\ \\mu\\to3e",
+      "evidence": "Upper limit",
+      "status": "Distinct channels",
+      "category": "Flavor",
+      "experiment": "MEG II / Mu3e / Mu2e / COMET",
+      "publishedAt": "2025-07-30",
+      "stage": "Published result",
+      "summary": "Decay and nuclear-conversion channels probe complementary operators.",
+      "measurement": "MEG II 2021–2022 sample: B(μ⁺→e⁺γ) <1.5 ×10⁻¹³ (90% C.L.); consistent with expected background.",
+      "prediction": "Neutrino-mass-induced rates are strongly suppressed.",
+      "experimentalUncertainty": "Reported search sensitivity: 2.2 ×10⁻¹³. This is distinct from the observed 1.5 ×10⁻¹³ bound; no symmetric measurement error is implied.",
+      "theoreticalUncertainty": "Conversion depends on target nucleus and operator assumptions.",
+      "significance": "Limits and projected sensitivities are not detections.",
+      "competing": "MEG II, Mu3e, Mu2e and COMET measure distinct observables.",
+      "revisions": "arXiv:2504.15711 v2, 30 July 2025; preprint version reviewed, journal status not established here.",
+      "confirmation": "No independent positive confirmation.",
+      "future": "MEG II, Mu3e, Mu2e and COMET.",
+      "sources": [
+        "meg",
+        "mu3e",
+        "mu2e",
+        "comet",
+        "meg-result"
+      ]
+    },
+    {
+      "id": "neutrino",
+      "title": "Neutrino mass, ordering & CP",
+      "symbol": "m_\\beta,\\ \\Delta m^2,\\ \\delta_{CP}",
+      "evidence": "Established minimal-SM extension",
+      "status": "Mass is established",
+      "category": "Neutrinos",
+      "experiment": "KATRIN / JUNO / DUNE / Hyper-K",
+      "publishedAt": "2025-04-10",
+      "stage": "Published result",
+      "summary": "Mass splittings are established; absolute mass and leptonic CP violation are separate questions.",
+      "measurement": "KATRIN 259-day dataset: mβ <0.45 eV at 90% CL. This is an upper limit, not a measured mass.",
+      "prediction": "Massless minimal-SM neutrinos cannot explain oscillations. Mass extensions do not fix the absolute scale.",
+      "experimentalUncertainty": "Endpoint systematics and statistical inference enter the confidence bound.",
+      "theoreticalUncertainty": "Beta-spectrum/final-state corrections differ from cosmological inference.",
+      "significance": "Oscillations established; no discovery significance assigned to the KATRIN bound.",
+      "competing": "Cosmological bounds are model-dependent and do not measure mβ.",
+      "revisions": "Use dated KATRIN results; added exposure alone is not a new limit.",
+      "confirmation": "Oscillations independently established; CP violation not asserted.",
+      "future": "DUNE, Hyper-K, JUNO and improved direct mass experiments.",
+      "sources": [
+        "katrin-paper",
+        "dune",
+        "hyperk",
+        "juno"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "fly-eye-19911015",
+      "name": "Oh-My-God",
+      "observatory": "Fly’s Eye",
+      "kind": "cosmic-ray",
+      "eventAt": "1991-10-15",
+      "publishedAt": "1994-10-20",
+      "energy": 320,
+      "statMinus": null,
+      "statPlus": null,
+      "sysMinus": null,
+      "sysPlus": null,
+      "total": 90,
+      "unit": "EeV",
+      "source": "fly",
+      "note": "Quoted total ±90 EeV; uncertainty split unavailable. Composition and source unknown."
+    },
+    {
+      "id": "ta-20210527",
+      "name": "Amaterasu",
+      "observatory": "Telescope Array",
+      "kind": "cosmic-ray",
+      "eventAt": "2021-05-27",
+      "publishedAt": "2023-11-24",
+      "energy": 244,
+      "statMinus": 29,
+      "statPlus": 29,
+      "sysMinus": 76,
+      "sysPlus": 51,
+      "total": null,
+      "unit": "EeV",
+      "source": "ta-paper",
+      "note": "Indirect shower reconstruction. Source unknown. Nominal ranks are not definitive across energy scales."
+    },
+    {
+      "id": "KM3-230213A",
+      "name": "KM3-230213A",
+      "observatory": "KM3NeT / ARCA",
+      "kind": "neutrino",
+      "eventAt": "2023-02-13",
+      "publishedAt": "2025-02-12",
+      "energy": 0.22,
+      "statMinus": null,
+      "statPlus": null,
+      "sysMinus": null,
+      "sysPlus": null,
+      "total": null,
+      "unit": "EeV",
+      "source": "km3-landscape",
+      "note": "Inferred neutrino energy ~220 PeV. Central 90% energy range 72 PeV–2.6 EeV (5th–95th percentiles, conditioned on measured muon energy and E^-2 spectrum). Not a Gaussian statistical/systematic split. Source unestablished.",
+      "conditionalRange": {
+        "low": 0.072,
+        "high": 2.6,
+        "coverage": 90,
+        "meaning": "5th–95th percentiles under E^-2 spectrum"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2020-06-08",
+      "title": "Dispersive SM baseline",
+      "detail": "WP2020 muon g−2 prediction.",
+      "source": "wp20"
+    },
+    {
+      "date": "2025-05-27",
+      "title": "Theory interpretation revised",
+      "detail": "WP2025 lattice-HVP prediction.",
+      "source": "wp25"
+    },
+    {
+      "date": "2025-06-03",
+      "title": "Fermilab final result",
+      "detail": "127 ppb; world average 124 ppb.",
+      "source": "fnal-final"
+    },
+    {
+      "date": "2025-11-18",
+      "title": "O4 completed",
+      "detail": "Completion is not a current uptime statement.",
+      "source": "o4"
+    },
+    {
+      "date": "2026-09",
+      "title": "IceCube follow-up",
+      "detail": "KM3-230213A source search.",
+      "source": "ice-follow"
+    },
+    {
+      "date": "2035 · plan",
+      "title": "LISA",
+      "detail": "ESA planning date, not a guarantee.",
+      "source": "lisa"
+    }
+  ],
+  "neutrinoContext": [
+    {
+      "title": "IceCube PeV cascades",
+      "value": "1.04 ±0.16 / 1.14 ±0.17 PeV",
+      "meaning": "Deposited energies in two contained cascades; not direct primary neutrino energies.",
+      "significance": "Atmospheric-background interpretation is evaluated in the 2013 paper; no source association is assigned here.",
+      "source": "ice-pev",
+      "date": "2013-04-19"
+    },
+    {
+      "title": "Glashow resonance candidate",
+      "value": "6.3 PeV resonance scale",
+      "meaning": "Electron-antineutrino resonance with an electron. This is the theoretical resonance energy, not a new measurement of primary energy.",
+      "significance": "A shower consistent with the resonance; an SM interaction test, not BSM evidence.",
+      "source": "glashow",
+      "date": "2021-03-10"
+    },
+    {
+      "title": "TXS 0506+056 / IceCube-170922A",
+      "value": "~290 TeV inferred neutrino",
+      "meaning": "22 September 2017 event coincident with a flaring blazar; an association rather than proof of the origin of every event.",
+      "significance": "Multi-messenger evidence. Numerical association significance not imported from the abstract.",
+      "source": "txs",
+      "date": "2018-07-23"
+    },
+    {
+      "title": "NGC 1068",
+      "value": "4.2σ reported excess",
+      "meaning": "79 +22/−20 excess neutrinos in a source-population analysis of 2011–2020 data; not one uniquely identified neutrino.",
+      "significance": "Reported source evidence; independent confirmation not asserted.",
+      "source": "ngc",
+      "date": "2022-11-17"
+    }
+  ]
+}

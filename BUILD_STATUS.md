@@ -1,0 +1,30 @@
+# Xerebrae build status
+Checkpoint: 2026-12-06 America/Denver. Scientific baseline reviewed 2026-12-05; transport timestamps use UTC. Dedicated folder: C:/Users/AlexA/OneDrive/Desktop/xerebrae-frontiers. Governing specification read in full. Kurzweil unchanged.
+
+## Local release — stages 1–4 complete
+React/TypeScript/Vite, local fonts, original quantitative SVGs, lazy KaTeX, six hash routes and four reusable project skills. Precision leads the 2×2 briefing. Nine evidence dossiers distinguish all requested dimensions. Real Auger CSV: 109 records, 36 >=100 EeV. Historical cosmic rays and neutrino energies/populations remain separate.
+67 facility records: 10 reviewed lifecycle stages, 57 explicitly Unknown. 104 source references: 93 successful retrievals, 11 visible failures. Exact muon/W/EDM/MEG II values have primary citations. Unknowns are intentional coverage limits, not fabricated values.
+Five real shared adapters, collector, bounded worker, ten-minute edge cache, retry-time handling, browser last-good persistence and offline service worker. Direct NASA/INSPIRE CORS fallback tested. Latest collector at 2026-12-06T06:53:46Z: all five succeeded; returned 100 IceCube items, 40 GWOSC events, 4 telescope reports, 0 upcoming-space matches, 3 precision matches. Zero matches is limited feed coverage.
+Daily/manual workflow restores the last published validated snapshot before collection. No public deployment exists. Review queue: data/pending-reports.json (also public/data/pending-reports.json); decisions: data/pending-review.json.
+
+## Validation
+Clean npm ci, client/worker typechecks, lint, formatting, data/provenance check, 33 unit tests, production build and 5 E2E tests passed. Six-page Axe audit: zero A/AA violations. npm audit: zero known vulnerabilities. Generated-asset secret-pattern scan: no matches. All runtime notices included.
+Screenshots visually inspected at 1440×900, 1920×1080 and 390×844 plus all detail pages. No page overflow, clipped desktop click-throughs or normal-render console errors.
+Lighthouse official presets: desktop 100/100/100/100; mobile 87/100/100/100 (performance/accessibility/best-practices/SEO). Mobile TBT 520 ms and Vite's entry-size warning remain optimization opportunities. See TEST_RESULTS.md for dates, assumptions and limits.
+Four skill frontmatter/procedural checks passed. Built-in Python skill validator was unavailable because PyYAML is absent; its success is not claimed.
+
+## Running local demonstration
+Production dashboard: http://127.0.0.1:4173/xerebrae-frontiers/
+Refresh worker: http://127.0.0.1:8787 (requests require an allowed Origin).
+Open Xerebrae.cmd / Stop Xerebrae.cmd manage only recorded project processes. PIDs, creation times and logs are in ignored .runtime. Temporary development server 5173 was stopped. Leave the handed-off preview and worker running.
+Use npm run dev plus npm run worker:dev for development. Do not stop unrelated Node, Adobe or Codex processes.
+
+## Stage 5 — ready for authorization, not published
+Local Git repository on main; release commit recorded in git log. No remote, public repository, Pages site or Cloudflare service created. Connected GitHub account: akalaniz; read-only check of akalaniz/xerebrae-frontiers returned 404. gh absent from PATH.
+Proposed destination: akalaniz/xerebrae-frontiers, GitHub Pages; owner authorization still required. Cloudflare account/authentication/cost approval and public worker verification are separate remaining gates. Never infer publication approval from local completion.
+Pinned least-privilege workflow and exact setup steps are in DEPLOYMENT.md. Public integration and scheduled CI are untested.
+
+## Resume instructions
+Read this file, AGENTS.md, the governing specification, README.md and TEST_RESULTS.md. Launch the local demonstration; inspect git status before changes. Normal review workflow is .agents/skills/scientific-source-review/SKILL.md. Automatic reports cannot edit reviewed central values or lifecycle stages.
+Scientific backlog is in ROADMAP.md: review unknown stages individually, select CKM covariance/input sets, expand remaining precision numbers and collaboration feeds, then consider a dedicated alert/retraction adapter.
+One-time implementation scripts are archived under ignored artifacts/build-notes; do not rerun them. Supported scripts remain under scripts/. Do not publish until the user expressly authorizes the concrete destination.

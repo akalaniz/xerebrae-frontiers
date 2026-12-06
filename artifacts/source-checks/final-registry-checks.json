@@ -1,0 +1,730 @@
+[
+  {
+    "id": "fnal-final",
+    "url": "https://arxiv.org/abs/2506.03069",
+    "retrievedAt": "2026-12-06T06:06:10.489Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "wp25",
+    "url": "https://arxiv.org/abs/2505.21476",
+    "retrievedAt": "2026-12-06T06:06:10.438Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "wp20",
+    "url": "https://arxiv.org/abs/2006.04822",
+    "retrievedAt": "2026-12-06T06:06:10.482Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "cdf",
+    "url": "https://lss.fnal.gov/archive/2022/pub/fermilab-pub-22-254-ppd.pdf",
+    "retrievedAt": null,
+    "reviewedAt": "2026-12-05",
+    "failure": "HTTP 403"
+  },
+  {
+    "id": "cms",
+    "url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SMP-23-002/index.html",
+    "retrievedAt": "2026-12-06T06:06:11.657Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "electron",
+    "url": "https://arxiv.org/abs/2209.13084",
+    "retrievedAt": "2026-12-06T06:06:10.627Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "lfu",
+    "url": "https://arxiv.org/abs/2212.09152",
+    "retrievedAt": "2026-12-06T06:06:10.621Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "edm",
+    "url": "https://arxiv.org/abs/2212.11841",
+    "retrievedAt": "2026-12-06T06:06:10.596Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "katrin-paper",
+    "url": "https://arxiv.org/abs/2406.13516",
+    "retrievedAt": "2026-12-06T06:06:11.723Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "pdg",
+    "url": "https://pdg.lbl.gov/",
+    "retrievedAt": "2026-12-06T06:06:11.867Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "fly",
+    "url": "https://arxiv.org/abs/astro-ph/9410067",
+    "retrievedAt": "2026-12-06T06:06:11.739Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "ta-paper",
+    "url": "https://arxiv.org/abs/2311.14231",
+    "retrievedAt": "2026-12-06T06:06:11.731Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "km3",
+    "url": "https://www.km3net.org/km3net-detects-the-highest-energy-neutrino-ever-observed/",
+    "retrievedAt": "2026-12-06T06:06:12.725Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "ice-follow",
+    "url": "https://icecube.wisc.edu/news/research/2026/09/icecube-search-for-the-source-of-km3nets-record-breaking-event/",
+    "retrievedAt": "2026-12-06T06:06:12.102Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "auger-catalog",
+    "url": "https://opendata.auger.org/catalog/",
+    "retrievedAt": "2026-12-06T06:06:13.53Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "gwosc",
+    "url": "https://gwosc.org/eventapi/html/GWTC/",
+    "retrievedAt": "2026-12-06T06:06:12.197Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "gw-status",
+    "url": "https://gwosc.org/detector_status/",
+    "retrievedAt": "2026-12-06T06:06:13.579Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "o4",
+    "url": "https://ligo.org/ligo-virgo-kagra-collaboration-successfully-wraps-up-its-fourth-observing-run/",
+    "retrievedAt": "2026-12-06T06:06:13.833Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "alerts",
+    "url": "https://gcn.nasa.gov/missions/lvk",
+    "retrievedAt": "2026-12-06T06:06:13.888Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "roman-images",
+    "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+    "retrievedAt": "2026-12-06T06:06:13.684Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "auger",
+    "url": "https://www.auger.org/observatory/augerprime",
+    "retrievedAt": "2026-12-06T06:06:14.57Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ta",
+    "url": "https://www.telescopearray.org/",
+    "retrievedAt": "2026-12-06T06:06:14.593Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "flyeye",
+    "url": "https://www.cosmic-ray.org/",
+    "retrievedAt": "2026-12-06T06:06:14.44Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "agasa",
+    "url": "https://www-akeno.icrr.u-tokyo.ac.jp/AGASA/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "fetch failed"
+  },
+  {
+    "id": "icecube",
+    "url": "https://icecube.wisc.edu/science/icecube/",
+    "retrievedAt": "2026-12-06T06:06:14.787Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ice-upgrade",
+    "url": "https://icecube.wisc.edu/gallery/the-icecube-upgrade/",
+    "retrievedAt": "2026-12-06T06:06:14.886Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "gen2",
+    "url": "https://icecube.wisc.edu/science/beyond/",
+    "retrievedAt": "2026-12-06T06:06:14.894Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "arca",
+    "url": "https://www.km3net.org/",
+    "retrievedAt": "2026-12-06T06:06:15.22Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "orca",
+    "url": "https://www.km3net.org/",
+    "retrievedAt": "2026-12-06T06:06:15.765Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "baikal",
+    "url": "https://baikalgvd.jinr.ru/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "fetch failed"
+  },
+  {
+    "id": "pone",
+    "url": "https://www.pacific-neutrino.org/",
+    "retrievedAt": "2026-12-06T06:06:16.951Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "rnog",
+    "url": "https://rno-g.org/detector.php",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "TLS hostname mismatch; retrieval blocked"
+  },
+  {
+    "id": "grand",
+    "url": "https://grand.cnrs.fr/",
+    "retrievedAt": "2026-12-06T06:06:19.903Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "beacon",
+    "url": "https://www.physics.ucla.edu/~beacon/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "fetch failed"
+  },
+  {
+    "id": "euso",
+    "url": "https://www.jemeuso.org/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "The operation was aborted due to timeout"
+  },
+  {
+    "id": "pueo",
+    "url": "https://pueo.uchicago.edu/",
+    "retrievedAt": "2026-12-06T06:06:17.402Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ligo-h",
+    "url": "https://www.ligo.caltech.edu/WA",
+    "retrievedAt": "2026-12-06T06:06:32.427Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ligo-l",
+    "url": "https://www.ligo.caltech.edu/LA",
+    "retrievedAt": "2026-12-06T06:06:32.368Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "virgo",
+    "url": "https://www.virgo-gw.eu/",
+    "retrievedAt": "2026-12-06T06:06:33.286Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "kagra",
+    "url": "https://gwcenter.icrr.u-tokyo.ac.jp/en/",
+    "retrievedAt": "2026-12-06T06:06:32.81Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ligo-india",
+    "url": "https://www.ligo-india.in/",
+    "retrievedAt": "2026-12-06T06:06:36.226Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "et",
+    "url": "https://www.et-gw.eu/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "fetch failed"
+  },
+  {
+    "id": "ce",
+    "url": "https://cosmicexplorer.org/",
+    "retrievedAt": "2026-12-06T06:06:33.76Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "lisa",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/lisa/lisa-factsheet",
+    "retrievedAt": "2026-12-06T06:06:33.86Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "tianqin",
+    "url": "https://tianqin.sysu.edu.cn/",
+    "retrievedAt": "2026-12-06T06:06:45.286Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "taiji",
+    "url": "https://english.cas.cn/",
+    "retrievedAt": "2026-12-06T06:06:45.535Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "pta",
+    "url": "https://nanograv.org/",
+    "retrievedAt": "2026-12-06T06:06:44.228Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "hubble",
+    "url": "https://science.nasa.gov/mission/hubble/",
+    "retrievedAt": "2026-12-06T06:06:44.169Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "webb",
+    "url": "https://science.nasa.gov/mission/webb/",
+    "retrievedAt": "2026-12-06T06:06:45.577Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "hwo",
+    "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+    "retrievedAt": "2026-12-06T06:06:46.263Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "roman",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+    "retrievedAt": "2026-12-06T06:06:45.628Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "rubin",
+    "url": "https://rubinobservatory.org/",
+    "retrievedAt": "2026-12-06T06:06:45.824Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "chandra",
+    "url": "https://science.nasa.gov/mission/chandra/",
+    "retrievedAt": "2026-12-06T06:06:46.305Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "euclid",
+    "url": "https://www.esa.int/missions/about-us/directorates/science/euclid",
+    "retrievedAt": "2026-12-06T06:19:14.452Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "tess",
+    "url": "https://science.nasa.gov/mission/tess/",
+    "retrievedAt": "2026-12-06T06:06:46.313Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "spherex",
+    "url": "https://science.nasa.gov/mission/spherex/",
+    "retrievedAt": "2026-12-06T06:06:46.311Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "xmm",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "HTTP 404"
+  },
+  {
+    "id": "fermi",
+    "url": "https://science.nasa.gov/mission/fermi/",
+    "retrievedAt": "2026-12-06T06:06:46.825Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "nustar",
+    "url": "https://science.nasa.gov/mission/nustar/",
+    "retrievedAt": "2026-12-06T06:06:46.823Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "swift",
+    "url": "https://science.nasa.gov/mission/swift/",
+    "retrievedAt": "2026-12-06T06:06:47.617Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "cheops",
+    "url": "https://www.esa.int/missions/about-us/directorates/science/cheops/cheops",
+    "retrievedAt": "2026-12-06T06:24:24.803Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "xrism",
+    "url": "https://science.nasa.gov/mission/xrism/",
+    "retrievedAt": "2026-12-06T06:06:48.328Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "alma",
+    "url": "https://www.almaobservatory.org/",
+    "retrievedAt": "2026-12-06T06:06:48.454Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "vlt",
+    "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+    "retrievedAt": "2026-12-06T06:06:48.235Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "keck",
+    "url": "https://www.keckobservatory.org/",
+    "retrievedAt": "2026-12-06T06:06:49.506Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "fast",
+    "url": "https://fast.bao.ac.cn/",
+    "retrievedAt": "2026-12-06T06:06:50.67Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "gaia",
+    "url": "https://www.esa.int/missions/about-us/directorates/science/gaia",
+    "retrievedAt": "2026-12-06T06:24:24.62Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "plato",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/plato-factsheet",
+    "retrievedAt": "2026-12-06T06:19:15.36Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ariel",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/ariel-factsheet",
+    "retrievedAt": "2026-12-06T06:19:15.549Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "athena",
+    "url": "https://www.the-athena-x-ray-observatory.eu/en/newathena-mission",
+    "retrievedAt": "2026-12-06T06:24:25.131Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "life",
+    "url": "https://life-space-mission.com/",
+    "retrievedAt": "2026-12-06T06:06:51.645Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "elt",
+    "url": "https://elt.eso.org/",
+    "retrievedAt": "2026-12-06T06:06:51.612Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "gmt",
+    "url": "https://giantmagellan.org/",
+    "retrievedAt": "2026-12-06T06:06:52.123Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "tmt",
+    "url": "https://www.tmt.org/",
+    "retrievedAt": "2026-12-06T06:06:51.824Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "ska",
+    "url": "https://www.skao.int/",
+    "retrievedAt": "2026-12-06T06:06:52.701Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "jparc",
+    "url": "https://g-2.kek.jp/",
+    "retrievedAt": "2026-12-06T06:06:52.556Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "belle",
+    "url": "https://www.belle2.org/",
+    "retrievedAt": "2026-12-06T06:06:53.491Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "moller",
+    "url": "https://moller.jlab.org/",
+    "retrievedAt": "2026-12-06T06:06:53.093Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "p2",
+    "url": "https://p2.uni-mainz.de/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "fetch failed"
+  },
+  {
+    "id": "meg",
+    "url": "https://meg.web.psi.ch/my.logout.php3?errorcode=19",
+    "retrievedAt": "2026-12-06T06:24:26.737Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "mu3e",
+    "url": "https://www.psi.ch/en/mu3e",
+    "retrievedAt": "2026-12-06T06:06:55.247Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "mu2e",
+    "url": "https://mu2e.fnal.gov/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "HTTP 403"
+  },
+  {
+    "id": "comet",
+    "url": "https://comet.kek.jp/",
+    "retrievedAt": "2026-12-06T06:06:54.793Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "dune",
+    "url": "https://www.dunescience.org/",
+    "retrievedAt": null,
+    "reviewedAt": null,
+    "failure": "HTTP 403"
+  },
+  {
+    "id": "hyperk",
+    "url": "https://www.hyper-k.org/en/",
+    "retrievedAt": "2026-12-06T06:06:57.166Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "juno",
+    "url": "https://juno.ihep.cas.cn/",
+    "retrievedAt": "2026-12-06T06:06:56.611Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "katrin",
+    "url": "https://www.katrin.kit.edu/",
+    "retrievedAt": "2026-12-06T06:06:56.049Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "km3-landscape",
+    "url": "https://arxiv.org/html/2502.08173v1",
+    "retrievedAt": "2026-12-06T06:28:30.952Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "ice-pev",
+    "url": "https://arxiv.org/abs/1304.5356",
+    "retrievedAt": "2026-12-06T06:28:31.042Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "txs",
+    "url": "https://arxiv.org/abs/1807.08816",
+    "retrievedAt": "2026-12-06T06:28:31.067Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "ngc",
+    "url": "https://arxiv.org/abs/2211.09972",
+    "retrievedAt": "2026-12-06T06:28:31.106Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "glashow",
+    "url": "https://www.nature.com/articles/s41586-021-03256-1",
+    "retrievedAt": "2026-12-06T06:28:31.845Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "hst-status",
+    "url": "https://hst-docs.stsci.edu/hstos",
+    "retrievedAt": "2026-12-06T06:28:32.344Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "gw-bands",
+    "url": "https://arxiv.org/abs/1408.0740",
+    "retrievedAt": "2026-12-06T06:28:32.366Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "atlas-w",
+    "url": "https://arxiv.org/abs/2403.15085",
+    "retrievedAt": "2026-12-06T06:38:06.532Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "lhcb-w",
+    "url": "https://arxiv.org/abs/2109.01113",
+    "retrievedAt": "2026-12-06T06:38:06.674Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "meg-result",
+    "url": "https://arxiv.org/abs/2504.15711",
+    "retrievedAt": "2026-12-06T06:38:06.738Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "edm-full",
+    "url": "https://arxiv.org/pdf/2212.11841",
+    "retrievedAt": "2026-12-06T06:38:06.992Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "gaia-retirement",
+    "url": "https://www.esa.int/media/the-disappearance-of-esa-s-gaia-spacecraft",
+    "retrievedAt": "2026-12-06T06:38:07.684Z",
+    "reviewedAt": "2026-12-05",
+    "failure": null
+  },
+  {
+    "id": "icecube-feed",
+    "url": "https://icecube.wisc.edu/feed/",
+    "retrievedAt": "2026-12-06T06:25:49.634Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "gwosc-api",
+    "url": "https://gwosc.org/eventapi/json/GWTC/",
+    "retrievedAt": "2026-12-06T06:25:49.724Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "nasa-feed",
+    "url": "https://www.nasa.gov/centers-and-facilities/goddard/feed/",
+    "retrievedAt": "2026-12-06T06:25:53.366Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "nasa-upcoming",
+    "url": "https://www.nasa.gov/centers-and-facilities/goddard/feed/",
+    "retrievedAt": "2026-12-06T06:25:53.367Z",
+    "reviewedAt": null,
+    "failure": null
+  },
+  {
+    "id": "inspire-api",
+    "url": "https://inspirehep.net/api/literature?q=muon%20g-2%20or%20W%20boson%20mass%20or%20lepton%20flavor%20violation&sort=mostrecent&size=12&fields=titles,dois,arxiv_eprints,earliest_date,document_type,publication_info",
+    "retrievedAt": "2026-12-06T06:25:53.507Z",
+    "reviewedAt": null,
+    "failure": null
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "instructions": "Automated reports never edit reviewed measurements or facility stages. Review sources, dated revisions and contradictions; record rationale before promoting.",
+  "proposals": [],
+  "decisions": [
+    {
+      "reviewedAt": "2026-12-05",
+      "status": "accepted initial baseline",
+      "scope": "Muon WP2025/FNAL, CDF/CMS/ATLAS/LHCb W mass, HfF+ EDM and MEG II limits",
+      "rationale": "Reviewed the cited primary values and dated revisions; experimental and theory errors remain separate. No naive global significance or average.",
+      "sourceRefs": [
+        "fnal-final",
+        "wp25",
+        "wp20",
+        "cdf",
+        "cms",
+        "atlas-w",
+        "lhcb-w",
+        "edm-full",
+        "meg-result"
+      ]
+    },
+    {
+      "reviewedAt": "2026-12-05",
+      "status": "accepted initial baseline",
+      "scope": "Roman commissioning, Gaia retirement and KM3 conditional energy interval",
+      "rationale": "Separate planned Roman milestones from completed launch; Gaia data releases do not imply spacecraft operations; neutrino interval is conditional and not a Gaussian error.",
+      "sourceRefs": [
+        "roman",
+        "roman-images",
+        "gaia-retirement",
+        "km3-landscape"
+      ]
+    },
+    {
+      "reviewedAt": "2026-12-05",
+      "status": "requires further review",
+      "scope": "Unknown facility stages, CKM input/covariance selection and remaining numerical limits",
+      "rationale": "No unsupported values or operational stages substituted."
+    }
+  ]
+}

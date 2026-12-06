@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+.env
+.env.*
+!.env.example
+artifacts/playwright/
+test-results/
+playwright-report/
+*.log
+.runtime/
+
+artifacts/build-notes/
+artifacts/audits/*.html
+artifacts/audits/lighthouse-*.json

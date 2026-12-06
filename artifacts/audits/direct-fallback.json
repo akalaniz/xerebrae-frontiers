@@ -1,0 +1,14 @@
+[
+  {
+    "route": "precision",
+    "result": "PRECISION Direct public CORS query · inspire-api: OK (3 returned). Curated scientific values unchanged."
+  },
+  {
+    "route": "telescopes",
+    "result": "PRECISION Direct public CORS query · inspire-api: OK (3 returned). Curated scientific values unchanged.\n\nTELESCOPES Direct public CORS query · nasa-feed: OK (4 returned). Curated scientific values unchanged."
+  },
+  {
+    "route": "cosmic",
+    "result": "PRECISION Direct public CORS query · inspire-api: OK (3 returned). Curated scientific values unchanged.\n\nTELESCOPES Direct public CORS query · nasa-feed: OK (4 returned). Curated scientific values unchanged.\n\nCOSMIC Snapshot mode — live search not configured. Reloaded published snapshot. No internet search performed for this topic."
+  }
+]

@@ -1,0 +1,25 @@
+name: Scientific correction
+description: Report a measurement, interpretation, source or lifecycle correction
+title: '[Correction] '
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim and page
+      description: Identify the displayed claim, its source and the page.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary evidence
+      description: Link the authoritative publication or dataset, revision, date, units and uncertainty definition.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed correction and competing evidence
+      description: Distinguish measurement, theory, interpretation and confirmation.
+    validations:
+      required: true
