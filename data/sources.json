@@ -1875,5 +1875,41 @@
     "verificationDate": "2026-12-06T06:25:53.507Z",
     "failure": null,
     "cors": "Public CORS response observed; browser fallback tested separately"
+  },
+  {
+    "id": "gw-isco",
+    "name": "GW ISCO scaling · 2025 white paper, Eq. 46",
+    "url": "https://link.springer.com/article/10.1007/s41114-025-00060-5",
+    "publishedAt": "2025-11-03",
+    "type": "paper",
+    "domain": "gw",
+    "allowedHost": "link.springer.com",
+    "endpoint": null,
+    "parser": "curated",
+    "cadence": "manual scientific review",
+    "terms": "Factual summary and link; source retains article rights.",
+    "sourceUpdatedAt": null,
+    "retrievedAt": "2026-12-06T08:46:41Z",
+    "reviewedAt": "2026-12-06",
+    "verificationDate": "2026-12-06T08:46:41Z",
+    "failure": null
+  },
+  {
+    "id": "pta-inspiral",
+    "name": "NANOGrav · slowly evolving supermassive binaries",
+    "url": "https://nanograv.org/15yr/SMBHB",
+    "publishedAt": null,
+    "type": "collaboration",
+    "domain": "gw",
+    "allowedHost": "nanograv.org",
+    "endpoint": null,
+    "parser": "curated",
+    "cadence": "manual scientific review",
+    "terms": "Factual summary and link; source retains article rights.",
+    "sourceUpdatedAt": null,
+    "retrievedAt": "2026-12-06T08:46:41Z",
+    "reviewedAt": "2026-12-06",
+    "verificationDate": "2026-12-06T08:46:41Z",
+    "failure": null
   }
 ]

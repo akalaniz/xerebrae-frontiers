@@ -5,6 +5,7 @@ import augerData from '../public/data/auger.json';
 import { Refresh, Snapshot, mergeReports, topics, isStale, type Topic } from '../shared/schema';
 import { curated, sources, facilities, Auger, prettyDate } from './data';
 import { MuonPlot, EnergyPlot, FrequencyPlot, AperturePlot } from './Charts';
+import { InspiralFrequency, FrequencyGuide } from './FrequencyGuide';
 import {
   Precision,
   FacilityCards,
@@ -418,27 +419,22 @@ export default function App() {
                   </a>
                 </div>
                 <div className="panel-title">
-                  <h2>
-                    A spectrum of
-                    <br />
-                    gravitational messengers.
-                  </h2>
-                  <div className="kpi violet">
-                    2.5<span>million km · LISA arms</span>
-                  </div>
+                  <h2>Greater mass → lower frequency</h2>
                 </div>
                 <div className="tags">
-                  <span>GR / compact objects</span>
-                  <span>Design vs observation</span>
+                  <span>GR / compact binaries</span>
+                  <span>Schwarzschild ISCO approximation</span>
                 </div>
-                <FrequencyPlot />
+                <InspiralFrequency />
+                <FrequencyPlot compact />
                 <div className="panel-bottom">
                   <p>
-                    <strong>O4 completed 18 Nov 2025.</strong> Published GWTC records and transient
-                    candidates are treated separately. LISA’s 2035 date is a plan.
+                    M = total mass; z = redshift.{' '}
+                    <strong>Nanohertz pulsar timing probes binaries long before merger.</strong> The
+                    formula estimates late inspiral.
                   </p>
                   <a href="#/gw">
-                    Explore observatories <span>→</span>
+                    Mass, frequency & observatories <span>→</span>
                   </a>
                 </div>
               </section>
@@ -615,6 +611,7 @@ export default function App() {
                 </a>
               </section>
             </div>
+            <FrequencyGuide />
             <section id="gw-detectors">
               <div className="section-title">
                 <h2>Ground, space & pulsar timing</h2>

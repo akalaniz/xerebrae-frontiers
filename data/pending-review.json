@@ -36,6 +36,16 @@
       "status": "requires further review",
       "scope": "Unknown facility stages, CKM input/covariance selection and remaining numerical limits",
       "rationale": "No unsupported values or operational stages substituted."
+    },
+    {
+      "reviewedAt": "2026-12-06",
+      "status": "accepted explanation",
+      "scope": "GW mass-frequency approximation and PTA orbital stage",
+      "rationale": "Reviewed latest 2025 white paper Eq. 46 (same 4400 Hz normalization as 2021 version), NANOGrav collaboration orbital-stage explanation, and observer redshift convention. Examples calculated at z=0; Newtonian orbital scaling is derived, not a measured event. Schwarzschild ISCO is a benchmark, not an exact comparable-mass merger frequency. No inference that the PTA background origin is uniquely established.",
+      "sourceRefs": [
+        "gw-isco",
+        "pta-inspiral"
+      ]
     }
   ]
 }

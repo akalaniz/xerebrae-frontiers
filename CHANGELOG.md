@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-06
+- Made the GW mass-frequency approximation, assumptions and inverse-mass direction explicit.
+- Added cited worked examples and the distinction between slowly evolving PTA binaries and final mergers.
+- Improved compact frequency figure readability and mobile explanation-table wrapping.
+
 ## 0.1.2 — 2026-12-06
 - Made the muon anomaly definition legible on its own line.
 - Converted muon residual-axis labels from 10⁻¹¹ to 10⁻⁹ units and explicitly defined the residual against SM 2025. Preserved physical positions and uncertainties.

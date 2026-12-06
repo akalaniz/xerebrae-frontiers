@@ -1,5 +1,9 @@
 # Local release evidence
 
+## GW mass-frequency clarification — 2026-12-06
+Lint, 33 unit tests, data-reference/schema validation (106 sources; 11 retained failures), TypeScript/production build and production routes/keyboard/viewport E2E passed. After compact figure and table refinements, build, layout E2E and lint passed again. Independently checked 4400/M: 73.333 Hz, 0.0044 Hz, 0.0000044 Hz for 60, 10⁶, 10⁹ solar masses, respectively; 2/(10 nHz) = 6.3376 years. Examples are explicitly calculated, not observations.
+Inspected six final gw-scaling/gw-explanation screenshots at 1440, 1920 and 390 px; no clipped explanation table or desktop overview link. Mobile frequency plot keeps its labeled horizontal scroll. The updated explanation was confirmed in the current in-app browser. No additional Lighthouse/Axe/full live-adapter suite rerun; earlier baseline results below remain dated evidence. Existing bundle-size warning remains.
+
 ## Muon equation and scale — 2026-12-06
 ESLint, 33 unit tests, TypeScript/production build and production routes/keyboard/viewport E2E passed. After the final spacing adjustment, build and layout E2E passed again. Inspected final muon-scale-1440.png, muon-scale-1920.png and muon-scale-390.png under artifacts/screenshots; desktop labels fit and mobile figure remains explicitly horizontally scrollable. Confirmed the updated open local browser. Existing bundle-size warning remains. Other full-suite, Axe and Lighthouse results below were not rerun for this correction.
 

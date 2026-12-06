@@ -1484,3 +1484,78 @@ footer > span {
 .precision-panel .muon-plot {
   margin-top: 4px;
 }
+
+.gw-formula {
+  display: block;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #dcc7f5;
+  margin: 6px 0;
+  flex-shrink: 0;
+}
+.gw-formula sub,
+.gw-formula sup {
+  font-size: 0.65em;
+}
+.gw-panel .plot {
+  margin-top: 4px;
+}
+.gw-panel .tags {
+  margin-top: 4px;
+}
+.frequency-guide {
+  margin: 24px 0;
+}
+.frequency-guide .gw-formula {
+  font-size: clamp(16px, 2vw, 23px);
+  margin: 20px 0;
+}
+.frequency-guide p {
+  line-height: 1.7;
+  max-width: 95ch;
+}
+.frequency-guide h3 {
+  margin-top: 26px;
+}
+.frequency-guide table {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+}
+.frequency-guide caption {
+  text-align: left;
+  font-size: 12px;
+  color: #abb9ca;
+  padding-bottom: 10px;
+}
+.frequency-guide th,
+.frequency-guide td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #2a394c;
+}
+@media (max-width: 760px) {
+  .frequency-guide th,
+  .frequency-guide td {
+    padding: 9px 5px;
+    font-size: 12px;
+  }
+  .gw-panel .gw-formula {
+    font-size: 14px;
+  }
+}
+
+.frequency-guide table {
+  table-layout: fixed;
+  min-width: 0;
+}
+.frequency-guide th,
+.frequency-guide td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  position: static;
+}
+.frequency-guide th:first-child {
+  width: 30%;
+}

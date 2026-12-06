@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 2026-12-06: explicit GW ISCO approximation, mass/separation/redshift explanation and PTA orbital-stage distinction with reviewed citations.
+
 - [x] 2026-12-06 follow-up: prominent muon definition and readable residual units/axis caption; responsive verification completed.
 
 - [x] 2026-12-06 usability correction: name the muon observable on the landing card; distinguish experimental precision from theory disagreement.

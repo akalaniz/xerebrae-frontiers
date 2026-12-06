@@ -1,5 +1,9 @@
 # Xerebrae build status
 
+## 2026-12-06 — GW mass, orbital stage and frequency
+The overview explicitly shows fGW,ISCO(obs) ≈ 4.4 kHz M☉/[(1+z)M] and labels its Schwarzschild ISCO approximation. Removed the unrelated LISA arm-length KPI from this frequency panel. Added the GW-page mass-frequency guide: fixed separation versus fixed compactness, source-frame total mass/redshift, calculated 60/10⁶/10⁹ M☉ examples, and nanohertz PTA inspirals long before coalescence. Review recorded in pending-review.json; two new references bring the registry to 106 (11 existing failures). Earlier 104-source transport audit remains historical. New explanatory sources reviewed 2026-12-06; earlier measurement review dates unchanged.
+Lint, 33 unit tests, data check, TypeScript/build and production-route/layout E2E passed. Final six screenshots inspected: artifacts/screenshots/gw-scaling-{1440,1920,390}.png and gw-explanation-{1440,1920,390}.png. Fixed compact figure sizing and mobile table wrapping. Local browser refreshed to the GW page; local preview/worker remain running.
+
 ## 2026-12-06 — readable equation and residual scale
 Promoted aμ = (gμ − 2)/2 to an 18 px definition line. Both muon plots now label residuals relative to SM 2025 in 10⁻⁹ units: ticks −3 through +1, row values +0.375, +0.385, 0.000, −2.230. This is a unit conversion, not a change to values, error bars, physical range or significance. Increased compact axis-caption size and tightened spacing. Lint, 33 unit tests, production typecheck/build and production route/layout E2E passed. Final screenshots inspected at 1440/1920/390: artifacts/screenshots/muon-scale-*.png. Refreshed the local browser; scientific review dates unchanged.
 

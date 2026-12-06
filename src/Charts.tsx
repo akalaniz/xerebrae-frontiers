@@ -222,7 +222,8 @@ export function EnergyPlot({
     </figure>
   );
 }
-export function FrequencyPlot() {
+export function FrequencyPlot({ compact = false }: { compact?: boolean }) {
+  const step = compact ? 28 : 37;
   const bands = [
     { name: 'Pulsar timing', min: 1e-9, max: 1e-7, color: '#8ea1c7' },
     { name: 'LISA · design', min: 1e-4, max: 0.1, color: '#c5a2f2' },
@@ -232,26 +233,32 @@ export function FrequencyPlot() {
   return (
     <figure className="plot" tabIndex={0}>
       <svg
-        viewBox="0 0 690 165"
+        viewBox={compact ? '0 0 690 118' : '0 0 690 165'}
         role="img"
         aria-label="Representative frequency coverage: pulsar timing nanohertz, LISA millihertz, ground detectors tens to thousands of hertz. Bands are not sensitivity curves."
       >
         {[-9, -6, -3, 0, 3].map((v) => (
           <g key={v}>
-            <line x1={x(10 ** v)} x2={x(10 ** v)} y1="5" y2="120" className="gridline" />
-            <text x={x(10 ** v)} y="147" textAnchor="middle">
+            <line
+              x1={x(10 ** v)}
+              x2={x(10 ** v)}
+              y1="5"
+              y2={compact ? 90 : 120}
+              className="gridline"
+            />
+            <text x={x(10 ** v)} y={compact ? 112 : 147} textAnchor="middle">
               10^{v}
             </text>
           </g>
         ))}
         {bands.map((b, i) => (
           <g key={b.name}>
-            <text x="0" y={28 + i * 37}>
+            <text x="0" y={28 + i * step}>
               {b.name}
             </text>
             <rect
               x={x(b.min)}
-              y={15 + i * 37}
+              y={15 + i * step}
               width={x(b.max) - x(b.min)}
               height="15"
               fill={b.color}
@@ -261,7 +268,7 @@ export function FrequencyPlot() {
         ))}
       </svg>
       <figcaption>
-        Frequency [Hz] · representative bands, not achieved strain sensitivity
+        Observed GW frequency [Hz] · detector bands, not masses or sensitivity curves
       </figcaption>
     </figure>
   );
