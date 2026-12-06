@@ -1,5 +1,8 @@
 # Local release evidence
 
+## Muon equation and scale — 2026-12-06
+ESLint, 33 unit tests, TypeScript/production build and production routes/keyboard/viewport E2E passed. After the final spacing adjustment, build and layout E2E passed again. Inspected final muon-scale-1440.png, muon-scale-1920.png and muon-scale-390.png under artifacts/screenshots; desktop labels fit and mobile figure remains explicitly horizontally scrollable. Confirmed the updated open local browser. Existing bundle-size warning remains. Other full-suite, Axe and Lighthouse results below were not rerun for this correction.
+
 ## Muon-card correction — 2026-12-06
 ESLint, all 33 unit tests, production build and the production routes/links/keyboard/viewport E2E test passed after the correction. Visually inspected `artifacts/screenshots/muon-clarified-{1440,1920,390}.png` and the refreshed in-app browser. Desktop card text and links fit; mobile retains the labeled horizontally scrollable figure. Scientific values/review dates are unchanged. Previous full-suite, accessibility and Lighthouse results below are baseline results, not reruns for this copy/plot-label correction.
 

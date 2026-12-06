@@ -7,7 +7,7 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
     max = 170,
     x = (v: number) => 180 + ((v - offset - min) / (max - min)) * 440;
   return (
-    <figure className="plot" tabIndex={0}>
+    <figure className="plot muon-plot" tabIndex={0}>
       <svg
         viewBox={'0 0 690 ' + (compact ? 118 : 238)}
         role="img"
@@ -23,7 +23,7 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
               className="gridline"
             />
             <text x={x(v + offset)} y={compact ? 113 : 202} textAnchor="middle">
-              {v}
+              {v / 100}
             </text>
           </g>
         ))}
@@ -75,19 +75,19 @@ export function MuonPlot({ compact = false }: { compact?: boolean }) {
             <circle cx={x(m.value)} cy={row + i * step} r="4.5" fill="currentColor" />
             <text x="684" y={row + 4 + i * step} textAnchor="end">
               {m.value > offset ? '+' : ''}
-              {(m.value - offset).toFixed(1)}
+              {((m.value - offset) / 100).toFixed(3)}
             </text>
           </g>
         ))}
         {!compact && (
           <text x="400" y="231" textAnchor="middle">
-            aμ × 10¹¹ − 116592033 · 1σ intervals
+            Δaμ = aμ − aμ(SM 2025) [10⁻⁹] · 1σ intervals
           </text>
         )}
       </svg>
       <figcaption>
         {compact
-          ? 'aμ relative to 2025 SM central value [10⁻¹¹] · individual 1σ bars'
+          ? 'Δaμ = aμ − aμ(SM 2025) [10⁻⁹] · bars: 1σ'
           : 'Offset axis; no zero-origin magnitude comparison. FNAL and world average are correlated; theory evaluations are not combined.'}
       </figcaption>
     </figure>

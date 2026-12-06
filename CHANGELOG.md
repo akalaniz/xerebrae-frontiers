@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-06
+- Made the muon anomaly definition legible on its own line.
+- Converted muon residual-axis labels from 10⁻¹¹ to 10⁻⁹ units and explicitly defined the residual against SM 2025. Preserved physical positions and uncertainties.
+
 ## 0.1.1 — 2026-12-06
 - Replaced the generic precision-card headline with the measured observable: muon anomalous magnetic moment.
 - Distinguished 127 ppb experimental precision from the 0.60σ world-average/theory difference; labeled experiment/theory rows and centered the plot on WP2025.

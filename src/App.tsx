@@ -356,9 +356,11 @@ export default function App() {
                     127<span>ppb · FNAL precision</span>
                   </div>
                 </div>
-                <div className="tags">
-                  <span>aμ = (gμ − 2)/2</span>
-                  <span>Measurement vs Standard Model</span>
+                <div
+                  className="muon-definition"
+                  aria-label="a mu equals g mu minus two, divided by two"
+                >
+                  a<sub>μ</sub> = (g<sub>μ</sub> − 2) / 2
                 </div>
                 <MuonPlot compact />
                 <div className="panel-bottom">

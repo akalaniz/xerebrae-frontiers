@@ -1,5 +1,8 @@
 # Xerebrae build status
 
+## 2026-12-06 — readable equation and residual scale
+Promoted aμ = (gμ − 2)/2 to an 18 px definition line. Both muon plots now label residuals relative to SM 2025 in 10⁻⁹ units: ticks −3 through +1, row values +0.375, +0.385, 0.000, −2.230. This is a unit conversion, not a change to values, error bars, physical range or significance. Increased compact axis-caption size and tightened spacing. Lint, 33 unit tests, production typecheck/build and production route/layout E2E passed. Final screenshots inspected at 1440/1920/390: artifacts/screenshots/muon-scale-*.png. Refreshed the local browser; scientific review dates unchanged.
+
 ## 2026-12-06 — muon card clarified
 The landing card explicitly names the muon anomalous magnetic moment and defines aμ. It separates Fermilab measurement precision (127 ppb) from the world-average comparison with WP2025 (0.60σ). Plot labels identify measurements versus theory; the offset is now the WP2025 central value. Underlying scientific values and review dates are unchanged. Lint, 33 unit tests, production build and the production-route/layout E2E test passed. New 1440/1920/390 screenshots inspected; current in-app browser refreshed.
 
