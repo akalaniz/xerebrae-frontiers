@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from 'react';
+import { useState, lazy, Suspense, Fragment } from 'react';
 const MathFormula = lazy(() => import('./Math'));
 import {
   curated,
@@ -170,9 +170,8 @@ export function FacilityCards({
       (!q || (f.name + ' ' + f.method + ' ' + f.site).toLowerCase().includes(q.toLowerCase())) &&
       ((filter === 'All' && !f.site.includes('historical')) ||
         (filter === 'Upcoming' && f.upcoming) ||
-        (filter === 'Ground' && f.site.includes('Ground')) ||
-        (filter === 'Space' &&
-          (f.site.includes('Space') || ['hwo', 'roman', 'webb', 'hubble'].includes(f.id))) ||
+        (filter === 'Ground' && f.environment === 'ground') ||
+        (filter === 'Space' && f.environment === 'space') ||
         (filter === 'Historical' && f.site.includes('historical')) ||
         (filter === 'Unknown' && f.stage === 'Unknown')),
   );
@@ -201,7 +200,9 @@ export function FacilityCards({
             ))}
           </select>
         </label>
-        <span className="coverage">{selected.length} facilities · unknown means not reviewed</span>
+        <span className="coverage">
+          {selected.length} facilities · {selected.filter((f) => f.reviewedAt).length} reviewed
+        </span>
       </div>
       <div className="facility-grid">
         {shown.map((f) => (
@@ -223,10 +224,13 @@ export function FacilityCards({
   );
 }
 export function FacilityCard({ facility: f }: { facility: Facility }) {
+  const refs = [...new Set([f.source, ...f.facts.map((fact) => fact.source)])];
   return (
-    <details className="facility">
+    <details className="facility" data-facility={f.id}>
       <summary>
-        <span className={'status ' + (f.stage === 'Unknown' ? 'unknown' : '')}>{f.stage}</span>
+        <span className={'status ' + (f.stage === 'Unknown' ? 'unknown' : '')}>
+          {f.stage === 'Unknown' ? 'Review pending' : f.stage}
+        </span>
         <h3>{f.name}</h3>
         <p>{f.method}</p>
         <span className="meta">
@@ -236,16 +240,57 @@ export function FacilityCard({ facility: f }: { facility: Facility }) {
       <div className="facility-detail">
         <p>{f.note}</p>
         <dl>
-          <dt>Stage as of</dt>
-          <dd>{f.stageAsOf ?? 'Unknown — review pending'}</dd>
-          <dt>Aperture</dt>
-          <dd>{f.aperture === null ? 'Not imported / not applicable' : f.aperture + ' m'}</dd>
-          <dt>Exposure / effective area</dt>
-          <dd>Not imported; instrumented size is not effective volume.</dd>
-          <dt>Launch / first light</dt>
-          <dd>{f.launchAt ?? 'Unknown in reviewed dataset'}</dd>
+          {f.facts.map((fact) => (
+            <Fragment key={fact.label}>
+              <dt>{fact.label}</dt>
+              <dd>
+                {fact.value}{' '}
+                <a
+                  className="fact-reference"
+                  href={source(fact.source)?.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={fact.label + ' source: ' + source(fact.source)?.name}
+                >
+                  [{refs.indexOf(fact.source) + 1}]
+                </a>
+              </dd>
+            </Fragment>
+          ))}
+          {!f.facts.length && f.launchAt && (
+            <>
+              <dt>Recorded milestone</dt>
+              <dd>{f.launchAt}</dd>
+            </>
+          )}
+          {!f.facts.length && f.aperture !== null && (
+            <>
+              <dt>Aperture</dt>
+              <dd>{f.aperture} m</dd>
+            </>
+          )}
         </dl>
-        <Cite ids={[f.source]} />
+        <p className="facility-review">
+          {f.stageAsOf && <>Status source dated {prettyDate(f.stageAsOf)} · </>}
+          {f.reviewedAt ? <>Reviewed {prettyDate(f.reviewedAt)}</> : 'Scientific review pending'}
+        </p>
+        {f.id === 'pta' && (
+          <a className="text-link" href="#/pta">
+            How pulsar timing detects gravitational waves →
+          </a>
+        )}
+        <ol className="facility-sources">
+          {refs.map((id) => {
+            const s = source(id);
+            return s ? (
+              <li key={id}>
+                <a href={s.url} target="_blank" rel="noreferrer">
+                  {s.name} ↗
+                </a>
+              </li>
+            ) : null;
+          })}
+        </ol>
       </div>
     </details>
   );

@@ -6,6 +6,7 @@ import { Refresh, Snapshot, mergeReports, topics, isStale, type Topic } from '..
 import { curated, sources, facilities, Auger, prettyDate } from './data';
 import { MuonPlot, EnergyPlot, FrequencyPlot, AperturePlot } from './Charts';
 import { InspiralFrequency, FrequencyGuide } from './FrequencyGuide';
+import PtaGuide, { PtaClue } from './PtaGuide';
 import {
   Precision,
   FacilityCards,
@@ -50,6 +51,11 @@ const titles: Record<string, [string, string, string]> = {
     'Telescopes',
     'Instrument capabilities, mission stages and the next observing frontier.',
   ],
+  pta: [
+    'GENERAL RELATIVITY / PULSAR TIMING',
+    'Pulsar Timing Arrays',
+    'What the detector measures, what the evidence supports, and how the Hellings–Downs curve is derived.',
+  ],
   sources: [
     'SCIENTIFIC RECORD / TRANSPARENCY',
     'Sources & Methodology',
@@ -58,7 +64,7 @@ const titles: Record<string, [string, string, string]> = {
 };
 function getRoute() {
   const r = window.location.hash.replace(/^#\/?/, '');
-  return nav.some(([id]) => id === r) ? r : 'overview';
+  return nav.some(([id]) => id === r) || r === 'pta' ? r : 'overview';
 }
 function jump(id: string) {
   document.getElementById(id)?.scrollIntoView({
@@ -282,7 +288,11 @@ export default function App() {
       </header>
       <nav aria-label="Primary navigation">
         {nav.map(([id, name], i) => (
-          <a href={'#/' + id} key={id} aria-current={route === id ? 'page' : undefined}>
+          <a
+            href={'#/' + id}
+            key={id}
+            aria-current={route === id || (route === 'pta' && id === 'gw') ? 'page' : undefined}
+          >
             <span className="nav-index" aria-hidden="true">
               {String(i).padStart(2, '0')}
             </span>
@@ -430,8 +440,13 @@ export default function App() {
                 <div className="panel-bottom">
                   <p>
                     M = total mass; z = redshift.{' '}
-                    <strong>Nanohertz pulsar timing probes binaries long before merger.</strong> The
-                    formula estimates late inspiral.
+                    <strong>
+                      <a href="#/pta" className="pta-inline-clue">
+                        Nanohertz pulsar timing ↗
+                      </a>{' '}
+                      probes binaries long before merger.
+                    </strong>{' '}
+                    The formula estimates late inspiral.
                   </p>
                   <a href="#/gw">
                     Mass, frequency & observatories <span>→</span>
@@ -575,6 +590,9 @@ export default function App() {
           <>
             <div className="toolbar">
               {refreshButton('gw', 'Refresh gravitational waves')}
+              <a className="secondary" href="#/pta">
+                What is a PTA? →
+              </a>
               <button className="secondary" onClick={() => jump('latest-reports')}>
                 Latest events ↓
               </button>
@@ -611,6 +629,7 @@ export default function App() {
                 </a>
               </section>
             </div>
+            <PtaClue />
             <FrequencyGuide />
             <section id="gw-detectors">
               <div className="section-title">
@@ -666,6 +685,7 @@ export default function App() {
             <News topic="telescopes" reports={snapshot.reports} />
           </>
         )}
+        {route === 'pta' && <PtaGuide />}
         {route === 'sources' && <Methodology />}
       </main>
       <footer>

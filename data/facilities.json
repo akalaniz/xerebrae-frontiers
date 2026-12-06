@@ -16,7 +16,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ta",
@@ -35,7 +37,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "flyeye",
@@ -54,7 +58,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "agasa",
@@ -73,7 +79,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "icecube",
@@ -92,7 +100,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ice-upgrade",
@@ -111,7 +121,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "facts": [],
+    "environment": null
   },
   {
     "id": "gen2",
@@ -130,7 +142,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "arca",
@@ -149,7 +163,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "orca",
@@ -168,7 +184,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "baikal",
@@ -187,7 +205,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "pone",
@@ -206,7 +226,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "rnog",
@@ -225,7 +247,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "grand",
@@ -244,7 +268,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "beacon",
@@ -263,7 +289,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "euso",
@@ -282,7 +310,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "pueo",
@@ -301,7 +331,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ligo-h",
@@ -320,7 +352,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ligo-l",
@@ -339,7 +373,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "virgo",
@@ -358,7 +394,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "kagra",
@@ -377,7 +415,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ligo-india",
@@ -396,7 +436,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "et",
@@ -415,7 +457,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "ce",
@@ -434,7 +478,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "lisa",
@@ -453,7 +499,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "facts": [],
+    "environment": null
   },
   {
     "id": "tianqin",
@@ -472,7 +520,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "taiji",
@@ -491,26 +541,52 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "pta",
     "name": "Pulsar timing arrays",
     "topic": "gw",
     "url": "https://nanograv.org/",
-    "source": "pta",
-    "site": "NANOGrav; EPTA/IPTA/PPTA",
+    "source": "pta-ng26",
+    "site": "Radio telescopes · pulsars across the Milky Way",
     "method": "Pulsar timing · nanohertz",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Observing",
+    "stageAsOf": "2026-06-26",
+    "note": "Active timing campaigns test a nanohertz gravitational-wave background through correlated pulse-arrival residuals. Background evidence, individual-binary candidates and merger-memory searches have different evidential status.",
     "band": "Pulsar timing · nanohertz",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "NANOGrav 15-year release",
+        "value": "68 timed pulsars; 67 used in the 2023 background search",
+        "source": "pta-timing",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Detection observable",
+        "value": "Timing residuals and their inter-pulsar angular correlations",
+        "source": "pta-ng15",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Latest reviewed NANOGrav analysis",
+        "value": "2026 chromatic-noise reanalysis of the 15-year data; not an independent data set",
+        "source": "pta-ng26",
+        "basis": "achieved",
+        "date": "2026-06-26"
+      }
+    ],
+    "environment": null
   },
   {
     "id": "hubble",
@@ -521,15 +597,39 @@
     "site": "Low Earth orbit",
     "method": "UV / optical / near-IR",
     "stage": "Limited operations",
-    "stageAsOf": "2026-12-05",
-    "note": "Reduced-gyro science operation since June 2024. Current STScI engineering page is authoritative; individual instrument health and future servicing are not guaranteed.",
+    "stageAsOf": null,
+    "note": "Science observations continue in reduced-gyro mode. Instrument availability and observing restrictions follow STScI’s technical status updates.",
     "band": "UV / optical / near-IR",
     "aperture": 2.4,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "launchAt": "1990-04-24",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror",
+        "value": "2.4 m",
+        "source": "hubble-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "24 Apr 1990",
+        "source": "hubble-timeline",
+        "basis": "achieved",
+        "date": "1990-04-24"
+      },
+      {
+        "label": "First light",
+        "value": "20 May 1990",
+        "source": "hubble-timeline",
+        "basis": "achieved",
+        "date": "1990-05-20"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "webb",
@@ -540,15 +640,46 @@
     "site": "Sun–Earth L2",
     "method": "Infrared observatory",
     "stage": "Operational",
-    "stageAsOf": "2026-12-05",
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stageAsOf": null,
+    "note": "Near- and mid-infrared imaging and spectroscopy at Sun–Earth L2. Exposure time and sensitivity depend on instrument, filter, observing mode and target.",
     "band": "Infrared observatory",
     "aperture": 6.5,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "launchAt": "2021-12-25",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror",
+        "value": "6.5 m; 18 segments",
+        "source": "webb-facts",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Clear collecting area",
+        "value": "25 m²",
+        "source": "webb-facts",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Wavelength coverage",
+        "value": "0.6–28.5 μm",
+        "source": "webb-facts",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "25 Dec 2021",
+        "source": "webb-facts",
+        "basis": "achieved",
+        "date": "2021-12-25"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "hwo",
@@ -559,15 +690,39 @@
     "site": "Orbit not finalized · future",
     "method": "UV / visible / near-IR concept",
     "stage": "Concept",
-    "stageAsOf": "2026-12-05",
-    "note": "2040s aspiration, no firm launch. Not a like-for-like IR successor to Webb.",
+    "stageAsOf": null,
+    "note": "UV, visible and near-infrared concept for direct imaging and spectroscopy of potentially habitable planets. Optical performance is a design goal, not flight capability.",
     "band": "UV / visible / near-IR concept",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror target",
+        "value": "≥6 m in the cited study; final design not baselined",
+        "source": "hwo-study",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Launch horizon",
+        "value": "2040s aspiration; no committed launch date",
+        "source": "hwo-timing",
+        "basis": "uncommitted",
+        "date": null
+      },
+      {
+        "label": "Spectral coverage",
+        "value": "UV / visible / near-infrared concept",
+        "source": "hwo-timing",
+        "basis": "planned",
+        "date": null
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "roman",
@@ -579,299 +734,704 @@
     "method": "Wide-field near-IR / coronagraph",
     "stage": "Commissioning",
     "stageAsOf": "2026-12-01",
-    "note": "NASA announcement 1 Dec 2026: first images scheduled for 7 Dec, commissioning continues beyond 8 Dec; formal science start planned for 1 Jan 2027. None of those future milestones is marked complete.",
+    "note": "NASA’s 1 Dec update says commissioning continues beyond 8 Dec. The first-image release and formal science start below are scheduled milestones, not completed events.",
     "band": "Wide-field near-IR / coronagraph",
     "aperture": 2.4,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": "2026-08-30",
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror",
+        "value": "2.4 m",
+        "source": "roman",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "30 Aug 2026",
+        "source": "roman-launch",
+        "basis": "achieved",
+        "date": "2026-08-30"
+      },
+      {
+        "label": "First-image release",
+        "value": "7 Dec 2026 · scheduled",
+        "source": "roman-images",
+        "basis": "planned",
+        "date": "2026-12-07"
+      },
+      {
+        "label": "Science operations",
+        "value": "1 Jan 2027 · planned",
+        "source": "roman-images",
+        "basis": "planned",
+        "date": "2027-01-01"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "rubin",
     "name": "Vera C. Rubin",
     "topic": "telescopes",
     "url": "https://rubinobservatory.org/",
-    "source": "rubin",
+    "source": "rubin-operations",
     "site": "Ground · Chile",
     "method": "Optical survey",
-    "stage": "Unknown",
+    "stage": "Survey operations",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "The Legacy Survey of Space and Time is underway. Physical mirror diameter and mean effective aperture are different quantities; neither alone specifies survey depth.",
     "band": "Optical survey",
-    "aperture": null,
+    "aperture": 8.4,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary / effective aperture",
+        "value": "8.4 m primary; 6.49 m mean effective aperture",
+        "source": "rubin-numbers",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Field of view",
+        "value": "9.6 deg² (3.5° diameter)",
+        "source": "rubin-numbers",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Camera",
+        "value": "3.2 Gpixels; 0.2 arcsec/pixel",
+        "source": "rubin-numbers",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "LSST survey began",
+        "value": "29 Jun 2026",
+        "source": "rubin-operations",
+        "basis": "achieved",
+        "date": "2026-06-29"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "chandra",
     "name": "Chandra",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/chandra/",
-    "source": "chandra",
-    "site": "Space",
+    "source": "chandra-mission",
+    "site": "Space · high Earth orbit",
     "method": "X-ray",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Operational",
+    "stageAsOf": "2026-04-14",
+    "note": "X-ray imaging and spectroscopy. Effective areas below refer to the mirror assembly; detector response, contamination and observing configuration also enter a sensitivity calculation.",
     "band": "X-ray",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "1999-07-23",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Mirror geometry",
+        "value": "Four nested pairs; largest outer diameter 1.23 m",
+        "source": "chandra-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Mirror effective area",
+        "value": "800 cm² at 0.25 keV; 400 cm² at 5 keV",
+        "source": "chandra-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Image resolution",
+        "value": "0.5 arcsec PSF FWHM (with detector)",
+        "source": "chandra-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "23 Jul 1999",
+        "source": "chandra-mission",
+        "basis": "achieved",
+        "date": "1999-07-23"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "euclid",
     "name": "Euclid",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid",
-    "source": "euclid",
-    "site": "Space",
+    "source": "euclid-survey",
+    "site": "Space · Sun–Earth L2",
     "method": "Optical / near-IR",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Survey operations",
+    "stageAsOf": "2024-02-14",
+    "note": "Visible imaging and near-infrared photometry/spectroscopy constrain cosmology through weak lensing and galaxy clustering. These are cosmological probes, not direct particle-physics discoveries.",
     "band": "Optical / near-IR",
-    "aperture": null,
+    "aperture": 1.2,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2023-07-01",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror",
+        "value": "1.2 m",
+        "source": "euclid-launch",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Instruments",
+        "value": "VIS imager; NISP photometer / spectrometer",
+        "source": "euclid-launch",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "1 Jul 2023",
+        "source": "euclid-launch",
+        "basis": "achieved",
+        "date": "2023-07-01"
+      },
+      {
+        "label": "Routine survey began",
+        "value": "14 Feb 2024",
+        "source": "euclid-survey",
+        "basis": "achieved",
+        "date": "2024-02-14"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "tess",
     "name": "TESS",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/tess/",
-    "source": "tess",
-    "site": "Space",
+    "source": "tess-mission",
+    "site": "Space · high Earth orbit",
     "method": "Optical photometry",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Extended mission",
+    "stageAsOf": "2026-08-13",
+    "note": "Wide-field optical photometry searches for planetary transits. The aperture belongs to each camera, not to a single combined telescope.",
     "band": "Optical photometry",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2018-04-18",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Entrance pupils",
+        "value": "Four cameras, each 10.5 cm diameter",
+        "source": "tess-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Combined field of view",
+        "value": "24° × 96°",
+        "source": "tess-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "18 Apr 2018",
+        "source": "tess-mission",
+        "basis": "achieved",
+        "date": "2018-04-18"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "spherex",
     "name": "SPHEREx",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/spherex/",
-    "source": "spherex",
+    "source": "spherex-mission",
     "site": "Space",
     "method": "Infrared spectroscopy",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Operational",
+    "stageAsOf": "2026-04-21",
+    "note": "All-sky infrared spectrophotometry. Spectral channels and instantaneous field of view describe the survey instrument; they are not a completed sky exposure map.",
     "band": "Infrared spectroscopy",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2025-03-11",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Effective aperture",
+        "value": "20 cm",
+        "source": "spherex-specs",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Spectral sampling",
+        "value": "102 wavelength bands",
+        "source": "spherex-specs",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Field of view",
+        "value": "11.3° × 3.5°",
+        "source": "spherex-specs",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "11 Mar 2025 · California local date",
+        "source": "spherex-mission",
+        "basis": "achieved",
+        "date": "2025-03-11"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "xmm",
     "name": "XMM-Newton",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton",
-    "source": "xmm",
+    "source": "xmm-operations",
     "site": "Space",
     "method": "X-ray",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Three co-aligned X-ray telescopes feed imaging and spectroscopic instruments; the Optical Monitor provides simultaneous UV/optical observations.",
     "band": "X-ray",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "1999-12-10",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "X-ray optics",
+        "value": "Three mirror modules, 58 nested shells each",
+        "source": "xmm-operations",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Optical Monitor",
+        "value": "30 cm UV / optical telescope",
+        "source": "xmm-instruments",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "10 Dec 1999",
+        "source": "xmm-operations",
+        "basis": "achieved",
+        "date": "1999-12-10"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "fermi",
     "name": "Fermi",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/fermi/",
-    "source": "fermi",
+    "source": "fermi-mission",
     "site": "Space",
     "method": "Gamma ray",
-    "stage": "Unknown",
+    "stage": "Extended mission",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Gamma-ray observations use the Large Area Telescope and Gamma-ray Burst Monitor. Energy-dependent detector response, rather than optical aperture, determines sensitivity.",
     "band": "Gamma ray",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2008-06-11",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Combined energy coverage",
+        "value": "8 keV to >300 GeV",
+        "source": "fermi-mission",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Survey cadence",
+        "value": "Whole sky approximately every 3 hours",
+        "source": "fermi-mission",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "11 Jun 2008",
+        "source": "fermi-mission",
+        "basis": "achieved",
+        "date": "2008-06-11"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "nustar",
     "name": "NuSTAR",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/nustar/",
-    "source": "nustar",
+    "source": "nustar-mission",
     "site": "Space",
     "method": "Hard X-ray",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Operational",
+    "stageAsOf": "2025-06-12",
+    "note": "Focusing hard-X-ray observatory. Its bandpass extends above the energy range of conventional soft-X-ray focusing telescopes.",
     "band": "Hard X-ray",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2012-06-13",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Energy band",
+        "value": "3–79 keV",
+        "source": "nustar-paper",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "13 Jun 2012",
+        "source": "nustar-mission",
+        "basis": "achieved",
+        "date": "2012-06-13"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "swift",
     "name": "Swift",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/swift/",
-    "source": "swift",
-    "site": "Space",
+    "source": "swift-retirement",
+    "site": "Space · historical · reentered",
     "method": "Multiwavelength transients",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Completed / retired",
+    "stageAsOf": "2026-11-04",
+    "note": "Swift’s mission has ended. Its archived gamma-ray-burst and multiwavelength observations remain scientifically useful; it is no longer an operating observatory.",
     "band": "Multiwavelength transients",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2004-11-20",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Observing bands",
+        "value": "Gamma rays, X-rays and UV / optical",
+        "source": "swift-mission",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "20 Nov 2004",
+        "source": "swift-mission",
+        "basis": "achieved",
+        "date": "2004-11-20"
+      },
+      {
+        "label": "Atmospheric reentry",
+        "value": "4 Nov 2026, 12:39 UTC",
+        "source": "swift-retirement",
+        "basis": "achieved",
+        "date": "2026-11-04"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "cheops",
     "name": "CHEOPS",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/Cheops",
-    "source": "cheops",
+    "source": "cheops-overview",
     "site": "Space",
     "method": "Optical photometry",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Precision photometry of known exoplanet transits constrains planetary radii. Effective entrance aperture is quoted, rather than the larger physical primary mirror.",
     "band": "Optical photometry",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2019-12-18",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Effective aperture",
+        "value": "300 mm",
+        "source": "cheops-overview",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Instrument",
+        "value": "Single-CCD visible / near-IR photometer",
+        "source": "cheops-overview",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "18 Dec 2019",
+        "source": "cheops-overview",
+        "basis": "achieved",
+        "date": "2019-12-18"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "xrism",
     "name": "XRISM",
     "topic": "telescopes",
     "url": "https://science.nasa.gov/mission/xrism/",
-    "source": "xrism",
+    "source": "xrism-mission",
     "site": "Space",
     "method": "X-ray spectroscopy",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "JAXA / NASA / ESA X-ray spectroscopy mission. Resolve’s response depends on its operating configuration; Xtend specifications below must not be read as Resolve performance.",
     "band": "X-ray spectroscopy",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": null
+    "launchAt": "2023-09-06",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Instruments",
+        "value": "Resolve microcalorimeter; Xtend CCD imager",
+        "source": "xrism-instruments",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Xtend field of view",
+        "value": "38 × 38 arcmin",
+        "source": "xrism-instruments",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Xtend effective area",
+        "value": "360 cm² at 6 keV",
+        "source": "xrism-instruments",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Launch",
+        "value": "7 Sep 2023, 08:42 JST (6 Sep, 23:42 UTC)",
+        "source": "xrism-instruments",
+        "basis": "achieved",
+        "date": "2023-09-06"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "alma",
     "name": "ALMA",
     "topic": "telescopes",
     "url": "https://www.almaobservatory.org/",
-    "source": "alma",
+    "source": "alma-array",
     "site": "Ground · Chile",
     "method": "Millimeter / submillimeter",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Millimetre / submillimetre interferometry on the Chajnantor plateau. Angular resolution depends on observing wavelength and antenna baselines; the dish count is not an effective collecting area.",
     "band": "Millimeter / submillimeter",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Array configuration",
+        "value": "54 × 12 m dishes + 12 × 7 m dishes",
+        "source": "alma-array",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Final antenna installed",
+        "value": "June 2014",
+        "source": "alma-array",
+        "basis": "achieved",
+        "date": "2014-06"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "vlt",
     "name": "VLT",
     "topic": "telescopes",
     "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
-    "source": "vlt",
+    "source": "vlt-optics",
     "site": "Ground · Chile",
     "method": "Optical / infrared",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Optical / infrared observations at Paranal. Unit telescopes can observe independently or feed the interferometer; baseline length is not collecting diameter.",
     "band": "Optical / infrared",
-    "aperture": null,
+    "aperture": 8.2,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Unit telescopes",
+        "value": "Four × 8.2 m primary mirrors",
+        "source": "vlt-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Auxiliary telescopes",
+        "value": "Four × 1.8 m",
+        "source": "vlt-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "UT1 first light",
+        "value": "25 May 1998",
+        "source": "eso-timeline",
+        "basis": "achieved",
+        "date": "1998-05-25"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "keck",
     "name": "Keck",
     "topic": "telescopes",
     "url": "https://www.keckobservatory.org/",
-    "source": "keck",
+    "source": "keck-optics",
     "site": "Ground · Hawaii",
     "method": "Optical / infrared",
-    "stage": "Unknown",
+    "stage": "Operational",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Twin segmented optical / infrared telescopes on Maunakea. Each telescope has its own instruments; exposure and resolving power depend on the selected configuration.",
     "band": "Optical / infrared",
-    "aperture": null,
+    "aperture": 10,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirrors",
+        "value": "Two × 10 m",
+        "source": "keck-optics",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Keck I first light",
+        "value": "24 Nov 1990",
+        "source": "keck-firstlight",
+        "basis": "achieved",
+        "date": "1990-11-24"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "fast",
     "name": "FAST",
     "topic": "telescopes",
     "url": "https://fast.bao.ac.cn/",
-    "source": "fast",
+    "source": "fast-operations",
     "site": "Ground · China",
     "method": "Radio",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Operational",
+    "stageAsOf": "2026-01-19",
+    "note": "Single-dish radio telescope with an actively shaped reflecting surface. The illuminated aperture is smaller than the full spherical reflector.",
     "band": "Radio",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Reflector / illuminated aperture",
+        "value": "500 m structure; approximately 300 m illuminated",
+        "source": "fast-aperture",
+        "basis": "specification",
+        "date": null
+      },
+      {
+        "label": "Formal operations began",
+        "value": "January 2020",
+        "source": "fast-operations",
+        "basis": "achieved",
+        "date": "2020-01"
+      },
+      {
+        "label": "International access",
+        "value": "Opened March 2021",
+        "source": "fast-operations",
+        "basis": "achieved",
+        "date": "2021-03"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "gaia",
@@ -883,166 +1443,396 @@
     "method": "Astrometry; mission and data-release dates differ",
     "stage": "Completed / retired",
     "stageAsOf": "2025-03-27",
-    "note": "Spacecraft switched off 27 March 2025. Subsequent catalog releases are data processing, not continued spacecraft observations.",
+    "note": "Spacecraft observations and operations have ended. Continued catalogue releases are analysis of previously collected data, not a restarted observing mission.",
     "band": "Astrometry; mission and data-release dates differ",
     "aperture": null,
     "upcoming": false,
     "operator": null,
     "exposure": null,
-    "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "launchAt": "2013-12-19",
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Launch",
+        "value": "19 Dec 2013",
+        "source": "gaia-mission",
+        "basis": "achieved",
+        "date": "2013-12-19"
+      },
+      {
+        "label": "Science observations ended",
+        "value": "15 Jan 2025",
+        "source": "gaia-mission",
+        "basis": "achieved",
+        "date": "2025-01-15"
+      },
+      {
+        "label": "Spacecraft retired",
+        "value": "27 Mar 2025",
+        "source": "gaia-retirement",
+        "basis": "achieved",
+        "date": "2025-03-27"
+      },
+      {
+        "label": "Data Release 4",
+        "value": "December 2026 · planned",
+        "source": "gaia-mission",
+        "basis": "planned",
+        "date": "2026-12"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "plato",
     "name": "PLATO",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/Plato",
-    "source": "plato",
+    "source": "plato-tests",
     "site": "Space · future",
     "method": "Exoplanet photometry",
     "stage": "Final testing",
-    "stageAsOf": "2026-12-05",
-    "note": "ESA factsheet: construction completed October 2025; final ESTEC testing; planned launch 2027. Source page publication date is older than these updated facts.",
+    "stageAsOf": null,
+    "note": "Spacecraft testing precedes launch. The multi-camera photometry system is designed for planet transits and stellar oscillations; the launch month is a plan.",
     "band": "Exoplanet photometry",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Instrument design",
+        "value": "26 cameras",
+        "source": "plato-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Planned destination",
+        "value": "Sun–Earth L2",
+        "source": "plato-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Planned launch",
+        "value": "April 2027",
+        "source": "plato-plan",
+        "basis": "planned",
+        "date": "2027-04"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "ariel",
     "name": "Ariel",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/Ariel",
-    "source": "ariel",
+    "source": "ariel-plan",
     "site": "Space · future",
     "method": "Exoplanet spectroscopy",
-    "stage": "Approved/planned",
-    "stageAsOf": "2026-12-05",
-    "note": "Adopted November 2020; ESA describes development with planned launch 2029. Forecast, not a guaranteed launch.",
+    "stage": "Approved / planned",
+    "stageAsOf": null,
+    "note": "Exoplanet atmospheric spectroscopy mission in development. The elliptical primary must not be represented by one circular diameter.",
     "band": "Exoplanet spectroscopy",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror design",
+        "value": "1.1 × 0.7 m elliptical",
+        "source": "ariel-optics",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Collecting area design",
+        "value": "0.64 m²",
+        "source": "ariel-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Planned launch",
+        "value": "2031",
+        "source": "ariel-plan",
+        "basis": "planned",
+        "date": "2031"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "athena",
     "name": "NewAthena",
     "topic": "telescopes",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/Athena",
-    "source": "athena",
+    "source": "newathena-plan",
     "site": "Space · future",
     "method": "X-ray",
-    "stage": "Unknown",
+    "stage": "Study phase",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "The rescoped NewAthena mission remains in study. ESA adoption would authorize the construction phase; study selection is not equivalent to completed approval.",
     "band": "X-ray",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Mission",
+        "value": "Rescoped X-ray observatory",
+        "source": "newathena-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Proposed adoption",
+        "value": "2027",
+        "source": "newathena-plan",
+        "basis": "planned",
+        "date": "2027"
+      },
+      {
+        "label": "Planned launch",
+        "value": "2039 · Ariane 6.4",
+        "source": "newathena-plan",
+        "basis": "planned",
+        "date": "2039"
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "life",
     "name": "LIFE",
     "topic": "telescopes",
     "url": "https://life-space-mission.com/",
-    "source": "life",
+    "source": "life-concept",
     "site": "Space · future",
     "method": "Infrared interferometer concept",
-    "stage": "Unknown",
+    "stage": "Concept",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "Space-based infrared nulling interferometry concept. Formation-flying and starlight suppression are technology-development goals, not operating capabilities.",
     "band": "Infrared interferometer concept",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Formation concept",
+        "value": "Four collector spacecraft + one beam combiner",
+        "source": "life-concept",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Detection method",
+        "value": "Infrared nulling interferometry",
+        "source": "life-concept",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Launch commitment",
+        "value": "No approved mission launch date in the project concept",
+        "source": "life-concept",
+        "basis": "uncommitted",
+        "date": null
+      }
+    ],
+    "environment": "space"
   },
   {
     "id": "elt",
     "name": "ELT",
     "topic": "telescopes",
     "url": "https://elt.eso.org/",
-    "source": "elt",
+    "source": "elt-timeline",
     "site": "Ground · Chile · future",
     "method": "Optical / infrared",
-    "stage": "Unknown",
+    "stage": "In construction",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "ESO’s optical / infrared telescope is under construction on Cerro Armazones. Technical first light and scientific first light are distinct future milestones.",
     "band": "Optical / infrared",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror design",
+        "value": "39 m; 798 segments",
+        "source": "elt-specs",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Collecting area design",
+        "value": "978 m²",
+        "source": "elt-specs",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Technical first light",
+        "value": "March 2029 · planned",
+        "source": "elt-timeline",
+        "basis": "planned",
+        "date": "2029-03"
+      },
+      {
+        "label": "Scientific first light",
+        "value": "December 2030 · planned",
+        "source": "elt-timeline",
+        "basis": "planned",
+        "date": "2030-12"
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "gmt",
     "name": "Giant Magellan Telescope",
     "topic": "telescopes",
     "url": "https://giantmagellan.org/",
-    "source": "gmt",
+    "source": "gmt-construction",
     "site": "Ground · Chile · future",
     "method": "Optical / infrared",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "In construction",
+    "stageAsOf": "2026-10-05",
+    "note": "Construction is underway at Las Campanas. The quoted 25.4 m is the span of the seven-mirror layout, not the diameter of an unobscured filled circular aperture.",
     "band": "Optical / infrared",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror design",
+        "value": "Seven × 8.4 m; 25.4 m overall span",
+        "source": "gmt-specs",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Construction update",
+        "value": "5 Oct 2026",
+        "source": "gmt-construction",
+        "basis": "achieved",
+        "date": "2026-10-05"
+      },
+      {
+        "label": "First-light commitment",
+        "value": "No committed date in the cited construction update",
+        "source": "gmt-construction",
+        "basis": "uncommitted",
+        "date": null
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "tmt",
     "name": "Thirty Meter Telescope",
     "topic": "telescopes",
     "url": "https://www.tmt.org/",
-    "source": "tmt",
+    "source": "tmt-design",
     "site": "Ground · future",
     "method": "Optical / infrared",
-    "stage": "Unknown",
-    "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "stage": "Final design phase",
+    "stageAsOf": "2026-12-02",
+    "note": "NSF advanced TMT to its final-design phase in December 2026. This milestone does not establish a construction completion or first-light date.",
     "band": "Optical / infrared",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "Primary mirror design",
+        "value": "30 m segmented mirror",
+        "source": "tmt-facts",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "NSF design milestone",
+        "value": "2 Dec 2026",
+        "source": "tmt-design",
+        "basis": "achieved",
+        "date": "2026-12-02"
+      },
+      {
+        "label": "First-light commitment",
+        "value": "Not established by the final-design announcement",
+        "source": "tmt-design",
+        "basis": "uncommitted",
+        "date": null
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "ska",
     "name": "SKAO",
     "topic": "telescopes",
     "url": "https://www.skao.int/",
-    "source": "ska",
+    "source": "ska-plan",
     "site": "Ground · South Africa / Australia · future",
     "method": "Radio",
-    "stage": "Unknown",
+    "stage": "In construction",
     "stageAsOf": null,
-    "note": "Operational stage, exposure, effective area and schedule require individual scientific review.",
+    "note": "SKA-Low and SKA-Mid are being built in stages. The full designs below are not the currently commissioned arrays; the present construction phase delivers subsets.",
     "band": "Radio",
     "aperture": null,
     "upcoming": true,
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": "2026-12-06",
+    "facts": [
+      {
+        "label": "SKA-Low full design",
+        "value": "131,072 antennas grouped into 512 stations",
+        "source": "ska-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "SKA-Mid full design",
+        "value": "197 dishes",
+        "source": "ska-plan",
+        "basis": "planned",
+        "date": null
+      },
+      {
+        "label": "Current phase completion",
+        "value": "Low: 2029; Mid: 2031 · planned",
+        "source": "ska-plan",
+        "basis": "planned",
+        "date": null
+      }
+    ],
+    "environment": "ground"
   },
   {
     "id": "jparc",
@@ -1061,7 +1851,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "belle",
@@ -1080,7 +1872,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "moller",
@@ -1099,7 +1893,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "facts": [],
+    "environment": null
   },
   {
     "id": "p2",
@@ -1118,7 +1914,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "meg",
@@ -1137,7 +1935,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "mu3e",
@@ -1156,7 +1956,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "mu2e",
@@ -1175,7 +1977,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "comet",
@@ -1194,7 +1998,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "dune",
@@ -1213,7 +2019,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "hyperk",
@@ -1232,7 +2040,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "juno",
@@ -1251,7 +2061,9 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   },
   {
     "id": "katrin",
@@ -1270,6 +2082,8 @@
     "operator": null,
     "exposure": null,
     "launchAt": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "facts": [],
+    "environment": null
   }
 ]

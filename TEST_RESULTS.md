@@ -1,5 +1,14 @@
 # Local release evidence
 
+## Telescope records and PTA derivation — 2026-12-06
+- ESLint, client TypeScript/production build and provenance checks passed: 167 source IDs, all facility fact references resolve, 35 unreviewed facility stages remain outside this pass, 11 previously recorded transport failures retained.
+- 39 unit tests passed. New tests independently integrate tensor antenna responses over the full sky at six separations and match the HD formula to four decimal places; verify auto/cross limits, 90 degrees, analytic minimum and valid angle input; render all displayed equations with strict KaTeX; validate per-fact references and achieved-versus-future dates.
+- All 7 production Playwright tests passed after fixes: original five regression tests plus PTA route/reload/back navigation, angle slider keyboard input, normalization changes, eight derivation steps, telescope stage filters and source-backed fields. Both desktop sizes (1440x900 and 1920x1080) and mobile 390x844 passed without page overflow.
+- Axe WCAG A/AA audits: zero violations on the new PTA page and expanded telescope roster. Fixed an ambiguous normalization label and nested mobile equation scroll region. Long equations scroll in keyboard-focusable outer regions; theoretical plots are explicitly labelled.
+- Fixed rounded minimum from 82.46 to 82.48 degrees after the analytic-value test exposed the discrepancy. Full-sky quadrature passed independently. Fixed an offscreen skip-link screenshot artifact without removing keyboard access.
+- Inspected final screenshots under artifacts/screenshots: pta-curve, pta-intro, pta-integral, pta-logarithm and telescope-facts, at 1440/1920/390. The local in-app tab was refreshed and the full derivation displayed.
+- Source review includes all 28 telescopes and the PTA facility; new sources were read through web research. This is not a rerun of the older automated transport audit. No new Lighthouse, dependency audit or deployment run is claimed. Existing entry-bundle warning remains: approximately 631 kB / 151 kB gzip.
+
 ## GW mass-frequency clarification — 2026-12-06
 Lint, 33 unit tests, data-reference/schema validation (106 sources; 11 retained failures), TypeScript/production build and production routes/keyboard/viewport E2E passed. After compact figure and table refinements, build, layout E2E and lint passed again. Independently checked 4400/M: 73.333 Hz, 0.0044 Hz, 0.0000044 Hz for 60, 10⁶, 10⁹ solar masses, respectively; 2/(10 nHz) = 6.3376 years. Examples are explicitly calculated, not observations.
 Inspected six final gw-scaling/gw-explanation screenshots at 1440, 1920 and 390 px; no clipped explanation table or desktop overview link. Mobile frequency plot keeps its labeled horizontal scroll. The updated explanation was confirmed in the current in-app browser. No additional Lighthouse/Axe/full live-adapter suite rerun; earlier baseline results below remain dated evidence. Existing bundle-size warning remains.
@@ -65,6 +74,6 @@ Artifacts: `artifacts/screenshots/`, `artifacts/audits/accessibility.json`, `art
 
 ## Untested or limited
 - GitHub Actions/Pages deployment and public Cloudflare execution have not run. Public CORS, deployed CPU limits/cost, regional caching/rate behavior and actual HTTPS integration require authorized deployment checks.
-- 57 of 67 facility lifecycle stages remain explicitly unreviewed; not all instrument exposure, aperture, sensitivity or numerical precision limits are imported. No stage is inferred from a name.
+- 35 of 67 facility lifecycle stages remain explicitly unreviewed outside the telescope/PTA pass. Telescope specifications use instrument-appropriate quantities; no universal exposure or sensitivity scalar is implied. Other numerical precision limits and detector exposures still need individual review.
 - No full transient-alert/retraction stream is ingested; official streams are linked separately.
 - Scientific coverage is a reviewed baseline plus unreviewed feed discovery, not an exhaustive current literature review.

@@ -1,0 +1,247 @@
+.pta-guide {
+  display: grid;
+  gap: 22px;
+}
+.pta-guide > * {
+  min-width: 0;
+}
+.pta-guide .surface p {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 100ch;
+}
+.pta-guide .pta-lead {
+  font-size: 17px;
+  max-width: 92ch;
+  color: #d4dfed;
+}
+.pta-guide h2 {
+  line-height: 1.25;
+}
+.pta-guide h3 {
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+.pta-guide .citations {
+  font-size: 11px;
+}
+.pta-clue {
+  display: grid;
+  gap: 10px;
+  padding: 22px 25px;
+  margin: 24px 0;
+  border: 1px solid #716082;
+  border-left: 3px solid #b897e5;
+  background: #171b2c;
+}
+.pta-clue strong {
+  font-size: 20px;
+  font-weight: 500;
+}
+.pta-clue > span:last-child {
+  color: #c2b3d8;
+  font-size: 13px;
+}
+.pta-inline-clue {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pta-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 26px 0 12px;
+}
+.pta-steps article {
+  border-left: 2px solid #635174;
+  padding: 5px 20px;
+}
+.pta-steps article .eyebrow {
+  display: block;
+  margin-bottom: 16px;
+}
+.pta-callout {
+  background: #162536;
+  padding: 18px 22px;
+  border-left: 2px solid #77cabc;
+}
+.pta-equation {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 3px 1px;
+}
+.pta-equation .formula {
+  overflow: visible;
+  width: max-content;
+  max-width: none;
+  white-space: nowrap;
+  font-size: 17px;
+  margin: 14px 0;
+  color: #d4c4ed;
+}
+.hd-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 32px;
+  margin-top: 20px;
+}
+.hd-layout > * {
+  min-width: 0;
+}
+.hd-figure {
+  margin: 0;
+}
+.hd-figure svg {
+  display: block;
+  width: 100%;
+}
+.hd-figure svg text {
+  fill: #b7c5d7;
+  font:
+    14px 'IBM Plex Mono',
+    monospace;
+}
+.hd-figure figcaption {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #9eafc6;
+  margin-top: 12px;
+}
+.angle-control {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 24px;
+  font-size: 13px;
+}
+.angle-control output {
+  color: #85e2d2;
+  font-family: 'IBM Plex Mono', monospace;
+}
+#pta-angle {
+  width: 100%;
+  accent-color: #b999ea;
+  padding: 0;
+  min-height: 44px;
+  cursor: pointer;
+}
+.normalization-control {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+}
+.normalization-control select {
+  width: 100%;
+  min-width: 0;
+  font-size: 12px;
+  min-height: 44px;
+}
+.hd-reading th,
+.hd-reading td {
+  padding: 10px 12px;
+  min-width: 0;
+  font-size: 12px;
+}
+.hd-reading td:last-child {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #cbb5ec;
+  text-align: right;
+}
+.hd-reading caption {
+  padding-left: 0;
+}
+.pta-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.pta-evidence-table {
+  min-width: 650px;
+}
+.pta-evidence-table th,
+.pta-evidence-table td {
+  white-space: normal;
+  font-size: 12px;
+  min-width: 0;
+}
+.pta-evidence-table tbody th {
+  position: static;
+  width: 18%;
+  font-weight: 500;
+  background: #121d2e;
+}
+.pta-evidence-table td {
+  width: 41%;
+}
+.derivation-step {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 18px;
+  padding: 28px 0;
+  border-top: 1px solid #2d3a50;
+}
+.derivation-step:first-of-type {
+  margin-top: 28px;
+}
+.derivation-step .step-number {
+  font:
+    18px 'IBM Plex Mono',
+    monospace;
+  color: #b99be4;
+}
+.pta-guide .derivation-step p {
+  max-width: 100ch;
+}
+.pta-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 1000px) {
+  .hd-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hd-figure {
+    max-width: 740px;
+    margin: auto;
+  }
+}
+@media (max-width: 650px) {
+  .pta-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .pta-guide .surface p {
+    font-size: 13px;
+  }
+  .pta-guide .pta-lead {
+    font-size: 15px;
+  }
+  .pta-clue strong {
+    font-size: 17px;
+  }
+  .pta-clue {
+    padding: 18px;
+  }
+  .hd-figure svg text {
+    font-size: 22px;
+  }
+  .angle-control {
+    flex-direction: column;
+    gap: 7px;
+  }
+  .normalization-control {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .derivation-step {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 22px 0;
+  }
+  .pta-equation .formula {
+    font-size: 15px;
+  }
+}

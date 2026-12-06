@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 2026-12-06: all 28 telescope records and PTA stage reviewed; source-cited instrument facts; PTA explanation, interactive HD curve and full tested derivation. 35 other facility stages remain to review.
+
 - [x] 2026-12-06: explicit GW ISCO approximation, mass/separation/redshift explanation and PTA orbital-stage distinction with reviewed citations.
 
 - [x] 2026-12-06 follow-up: prominent muon definition and readable residual units/axis caption; responsive verification completed.

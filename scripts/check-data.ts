@@ -11,7 +11,10 @@ const refs: string[] = [
   ...curated.dossiers.flatMap((d: { sources: string[] }) => d.sources),
   ...curated.events.map((e: { source: string }) => e.source),
   ...curated.neutrinoContext.map((e: { source: string }) => e.source),
-  ...facilities.map((f: { source: string }) => f.source),
+  ...facilities.flatMap((f: { source: string; facts: { source: string }[] }) => [
+    f.source,
+    ...f.facts.map((fact) => fact.source),
+  ]),
   ...(await read('data/pending-review.json')).decisions.flatMap(
     (d: { sourceRefs?: string[] }) => d.sourceRefs ?? [],
   ),

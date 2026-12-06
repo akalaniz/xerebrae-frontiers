@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4 — 2026-12-06
+- Reviewed all 28 telescope records and the PTA facility against primary sources. Added cited instrument specifications and distinct launch, first-light, operational and planned milestones; reflected Rubin operations, Swift retirement and revised future mission schedules.
+- Replaced generic facility placeholders with instrument-specific facts; corrected space/ground filtering.
+- Added the linked PTA explanation with an interactive Hellings–Downs curve, explicit normalization and pulsar-identity delta, evidence comparisons and current candidate/null-result distinctions.
+- Added the full eight-step derivation from the photon frequency shift through the sky integral, logarithmic term, autocorrelation and analytic minimum.
+- Validated 39 unit tests, 7 production browser tests, accessibility and desktop/mobile screenshots. No publication.
+
 ## 0.1.3 — 2026-12-06
 - Made the GW mass-frequency approximation, assumptions and inverse-mass direction explicit.
 - Added cited worked examples and the distinction between slowly evolving PTA binaries and final mergers.
