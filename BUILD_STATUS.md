@@ -1,5 +1,9 @@
 # Xerebrae build status
 
+## 2026-12-06 — event filters made visible and verified
+Reproduced the report: threshold filtering and descending sorting were numerically correct, but the large first-14 chart obscured the table, retained a hard-coded 100 EeV marker and could look unchanged when lowering the threshold. Added a live result summary (count, threshold, ordering and energy range), collapsed optional chart with explicit subset size, a marker following the selected threshold, energy-ascending sorting and table scroll reset on control changes. No scientific values or review dates changed.
+Lint, production TypeScript/build, 44 unit tests and all 9 production browser tests passed. New regression verifies 38 records at >=100 EeV, 110 at >=50 EeV, 111 without a primary threshold, both energy orders, date ordering, scroll reset, marker updates and separate neutrino filtering. Inspected event-filters screenshots at 1440/1920/390. Refreshed the in-app browser and left the cosmic register at >=50 EeV, descending (110 records, 50–320 EeV). Existing entry-size warning remains (649 kB / 156 kB gzip); no new Lighthouse or source-transport audit. Local preview/worker remain running; nothing published.
+
 ## 2026-12-06 — Lorentz invariance terminology clarified
 Added a prominent plain-language definition of Lorentz invariance and explicitly distinguished LIV (Lorentz invariance violation) from the symmetry itself. Expanded abbreviated paper-link labels and later-test wording. Scientific values, references and review dates unchanged. Lint, production TypeScript/build, 44 unit tests and production-route E2E passed. Focused browser checks and Axe A/AA passed at 1440/1920/390; inspected refreshed gzk-guide screenshots and confirmed the live definition in the in-app browser. Existing bundle warning remains; no full-suite/Lighthouse rerun. Local services remain running; nothing published.
 

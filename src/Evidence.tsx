@@ -307,7 +307,20 @@ export function EventRegister({ events }: { events: CosmicEvent[] }) {
         (kind === 'neutrino' || e.energy >= threshold) &&
         (e.name + ' ' + e.observatory).toLowerCase().includes(q.toLowerCase()),
     )
-    .sort((a, b) => (sort === 'energy' ? b.energy - a.energy : b.eventAt.localeCompare(a.eventAt)));
+    .sort((a, b) =>
+      sort === 'energy'
+        ? b.energy - a.energy
+        : sort === 'energy-asc'
+          ? a.energy - b.energy
+          : b.eventAt.localeCompare(a.eventAt),
+    );
+  const energies = rows.map((e) => e.energy);
+  const sortDescription =
+    sort === 'energy'
+      ? 'highest energy first'
+      : sort === 'energy-asc'
+        ? 'lowest energy first'
+        : 'newest event first';
   return (
     <section id="event-register">
       <div className="section-title">
@@ -329,6 +342,7 @@ export function EventRegister({ events }: { events: CosmicEvent[] }) {
         <label>
           Primary threshold
           <select
+            aria-label="Primary threshold"
             value={threshold}
             disabled={kind === 'neutrino'}
             onChange={(e) => setThreshold(Number(e.target.value))}
@@ -348,16 +362,46 @@ export function EventRegister({ events }: { events: CosmicEvent[] }) {
         </label>
         <label>
           Sort
-          <select value={sort} onChange={(e) => setSort(e.target.value)}>
+          <select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value)}>
             <option value="energy">Energy, descending</option>
+            <option value="energy-asc">Energy, ascending</option>
             <option value="date">Event date, newest</option>
           </select>
         </label>
       </div>
-      <div className="surface">
-        <EnergyPlot events={rows} />
-      </div>
-      <div className="table-scroll">
+      <p className="event-result-status" role="status" aria-live="polite" aria-atomic="true">
+        {rows.length} records ·{' '}
+        {kind === 'neutrino'
+          ? 'neutrinos; primary threshold not applied'
+          : threshold
+            ? 'primary energy ≥' + threshold + ' EeV'
+            : 'all primary energies'}
+        {' · '}
+        {sortDescription}
+        {rows.length > 0 && (
+          <>
+            {' '}
+            · range {Math.min(...energies)}–{Math.max(...energies)} EeV
+          </>
+        )}
+      </p>
+      <details className="event-plot">
+        <summary>
+          Energy plot · first {Math.min(14, rows.length)} of {rows.length} matching records
+        </summary>
+        <p className="muted">
+          The plot follows the selected sort order. Lowering the threshold can leave the
+          highest-energy entries unchanged; the table contains every matching record.
+        </p>
+        <EnergyPlot events={rows} threshold={kind === 'neutrino' ? null : threshold || null} />
+      </details>
+      <div
+        className="table-scroll"
+        key={kind + ':' + threshold + ':' + sort + ':' + q}
+        tabIndex={0}
+        role="region"
+        aria-label="Filtered event results"
+      >
         <table>
           <caption>UTC event dates; published central energies and uncertainties</caption>
           <thead>

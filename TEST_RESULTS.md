@@ -1,5 +1,11 @@
 # Local release evidence
 
+## Event threshold and sorting — 2026-12-06
+- Initial browser reproduction confirmed correct numerical filtering: >=100 EeV returns 38 cosmic rays; >=50 returns 110; no primary threshold returns 111, including the 46 EeV entry. Descending order starts Oh-My-God (320), Amaterasu (244), then Auger (166). The unchanged top-14 subset, hard-coded chart marker and retained table scroll made the controls misleading.
+- Added tests/e2e/event-filters.spec.ts covering inclusive thresholds, complete ascending/descending order, switching from date sort, table scroll reset, threshold-aware chart captions and neutrino isolation/disabled primary threshold.
+- Prettier, ESLint, 44 unit tests and production TypeScript/build passed. Full Playwright suite: 9 passed. Inspected artifacts/screenshots/event-filters-{1440,1920,390}.png; table follows controls and optional chart disclosure; mobile table scrolls horizontally.
+- Confirmed the refreshed local browser shows 110 records, >=50 EeV, highest energy first, range 50–320 EeV. No scientific data or review dates changed. Existing bundle warning: entry 649.00 kB / 155.77 kB gzip. No new Lighthouse, dedicated register Axe audit or source-transport audit.
+
 ## Lorentz terminology clarification — 2026-12-06
 Lint, production TypeScript/build, 44 unit tests and production-route E2E passed. Reused focused GZK QA to validate links, layout, rendered math and Axe A/AA at 1440/1920/390; all passed. Inspected refreshed gzk-guide screenshots at all three sizes; confirmed the definition in the live browser. No new tests, full-suite run or Lighthouse audit for this wording-only change. Existing bundle warning: entry 647.69 kB / 155.36 kB gzip. Scientific values and review dates unchanged.
 

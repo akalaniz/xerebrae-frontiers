@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 2026-12-06: event-register threshold/sort feedback, optional subset plot with correct threshold marker, ascending sort and table scroll reset; complete browser regression suite passed.
+
 - [x] 2026-12-06: define Lorentz invariance and its possible violation (LIV), with explicit paper-link labels.
 
 - [x] 2026-12-06: connected GZK suppression and Lorentz-invariance tests to arXiv:0906.1735v2, with historical-result context and later Auger references.

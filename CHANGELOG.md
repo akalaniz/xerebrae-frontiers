@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9 — 2026-12-06
+- Made event filtering feedback explicit: count, threshold, ordering and energy range appear directly below controls, followed by the results table.
+- Collapsed the optional first-14 chart and made its threshold marker follow the selected value.
+- Added ascending energy sort and reset table scroll after filter/sort changes; regression and responsive browser checks passed.
+
 ## 0.1.8 — 2026-12-06
 - Defined Lorentz invariance and LIV prominently in plain language; expanded abbreviated paper-link labels and later-test descriptions.
 

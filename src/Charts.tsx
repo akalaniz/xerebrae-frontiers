@@ -136,9 +136,11 @@ export function WPlot() {
 export function EnergyPlot({
   events,
   compact = false,
+  threshold = null,
 }: {
   events: CosmicEvent[];
   compact?: boolean;
+  threshold?: number | null;
 }) {
   const shown = compact
     ? events.filter((e) => e.kind === 'cosmic-ray').slice(0, 3)
@@ -154,18 +156,26 @@ export function EnergyPlot({
       >
         {[0.1, 1, 10, 100, 1000].map((v) => (
           <g key={v}>
-            <line
-              x1={x(v)}
-              x2={x(v)}
-              y1="5"
-              y2={height - 34}
-              className={v === 100 ? 'threshold' : 'gridline'}
-            />
+            <line x1={x(v)} x2={x(v)} y1="5" y2={height - 34} className="gridline" />
             <text x={x(v)} y={height - 12} textAnchor="middle">
               {v}
             </text>
           </g>
         ))}
+        {threshold !== null && threshold > 0 && (
+          <g>
+            <line
+              x1={x(threshold)}
+              x2={x(threshold)}
+              y1="5"
+              y2={height - 34}
+              className="threshold"
+            />
+            <text x={x(threshold) + 5} y="12">
+              ≥{threshold} EeV
+            </text>
+          </g>
+        )}
         {shown.map((e, i) => {
           const lo = e.statMinus ?? e.total,
             hi = e.statPlus ?? e.total;
@@ -214,9 +224,12 @@ export function EnergyPlot({
         })}
       </svg>
       <figcaption>
-        Energy [EeV], logarithmic · dashed vertical: 100 EeV
+        Energy [EeV], logarithmic
+        {threshold !== null && threshold > 0
+          ? ' · dashed vertical: selected threshold ' + threshold + ' EeV'
+          : ' · no primary threshold applied'}
         {!compact
-          ? ' · solid bars: published reconstruction/statistical or total; dashed horizontal: systematic. Dotted horizontal: conditional 90% neutrino range. Missing intervals are not zero. First 14 filtered records plotted.'
+          ? ' · solid bars: published reconstruction/statistical or total; dashed horizontal: systematic. Dotted horizontal: conditional 90% neutrino range. Missing intervals are not zero.'
           : ''}
       </figcaption>
     </figure>
