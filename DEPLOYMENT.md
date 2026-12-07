@@ -1,58 +1,33 @@
-# Deployment — prepared, not authorized or performed
+# Xerebrae publication
 
-The demonstrated local site is the reviewable release. Do not publish until the owner approves the exact GitHub account/repository and Cloudflare destination. No public URL exists yet.
+Published with the owner's authorization on 2026-12-07.
 
-## Account and destination checks
-Git is installed; `gh` was absent from PATH at inspection. No local remote existed. The connected GitHub account is akalaniz; a read-only check of akalaniz/xerebrae-frontiers returned 404. This is a proposed destination, not an existing published site. If needed the owner can install GitHub CLI using `winget install --id GitHub.cli --exact`, reopen the terminal, then run:
-```powershell
-gh auth login
-gh auth status
-git remote -v
-```
-Inspect the authenticated account and any existing remote before proceeding. Never overwrite a remote or force push. Proposed new repository name: `xerebrae-frontiers`. Reconfirm the CLI account matches akalaniz before creating that approved destination.
+- Website: https://akalaniz.github.io/xerebrae-frontiers/
+- Source: https://github.com/akalaniz/xerebrae-frontiers
+- Initial successful deployment: https://github.com/akalaniz/xerebrae-frontiers/actions/runs/47783807722
 
-Only after approval:
-```powershell
-gh repo create xerebrae-frontiers --public --source=. --remote=origin --push
-```
-Review staged files first. Publish only this dedicated project, never the Kurzweil workspace. The initial local commit contains the source and public scientific evidence; node_modules, dist, .env, runtime logs and test-run output are excluded.
+## GitHub Pages
 
-## Pages
-In the approved repository: **Settings → Pages → Build and deployment → Source → GitHub Actions**. In **Settings → Secrets and variables → Actions → Variables**, set:
-- `PUBLISH_APPROVED=true` only after authorization.
-- `REFRESH_API_BASE=https://<approved-worker-host>` after worker deployment; public endpoint only.
+The repository is public, main tracks origin/main, and Pages uses GitHub Actions. PUBLISH_APPROVED=true is set as a repository Actions variable. The base path is /xerebrae-frontiers/. The repository homepage points to the website.
 
-The workflow uses pinned official actions, Node 24, `npm ci`, collection, static/unit/E2E checks and artifact deployment. Only the deploy job has `pages:write` and `id-token:write`; default is `contents:read`. The build sets `VITE_REPOSITORY_URL` from GitHub's repository context. This enables source-correction and authenticated Actions links.
+The workflow runs on main pushes, manual dispatch and the existing daily schedule at 11:23 UTC. It restores the previous validated published snapshot, collects source reports, performs clean install/type/lint/format/provenance/unit/browser checks, audits dependencies, builds and scans assets, then deploys. The deploy job alone receives pages:write and id-token:write. VITE_REPOSITORY_URL is populated from the repository context.
 
-Owner manual refresh: repository **Actions → Scientific snapshot and Pages → Run workflow**. CLI after authentication:
-```powershell
-gh workflow run pages.yml
-gh run list --workflow pages.yml
-```
-Never put a GitHub token or workflow-dispatch secret in the browser. GitHub schedules can be delayed or disabled according to repository/account policy; displayed last-success dates remain the evidence.
+To publish subsequent authorized changes, commit and push main. To refresh source reports manually, open Actions → Scientific snapshot and Pages → Run workflow. Do not put tokens in browser code or VITE variables. Git Credential Manager handles local Git authentication; project files contain no credentials.
 
-The base path assumes repository name xerebrae-frontiers. Changing the repository name requires changing Vite base and re-running production-base-path tests. Discover the actual public URL from the deploy job output, not a presumed username.
+## Published refresh behavior
 
-## Cloudflare Worker
-No worker or paid service has been provisioned. After approval of account, cost and destination:
-```powershell
-npx wrangler login
-npx wrangler whoami
-```
-Edit `wrangler.jsonc`:
-- choose the approved worker `name`;
-- set `vars.ALLOWED_ORIGINS` to the exact Pages origin (scheme + host, no path; retain loopback origins only if desired);
-- retain the required `RATE_LIMITER` binding and choose an account-appropriate namespace ID.
-Then:
-```powershell
-npm run worker:check
-npm run worker:deploy
-```
-Use Wrangler's returned HTTPS address as REFRESH_API_BASE. Do not add secrets to VITE variables. Build-time frontend setting is `VITE_REFRESH_API_BASE`, not a token.
+The site uses its existing GitHub-only snapshot mode. All five source adapters succeeded in the initial published collector: IceCube 100, GWOSC 40, NASA telescopes 4, NASA upcoming 0, INSPIRE 3 returned. Zero matches describe limited source coverage.
 
-As checked against Cloudflare documentation on 2026-12-05, Workers Free allows 100,000 requests/day with 10 ms CPU per invocation. The paid plan has a $5/month minimum with included usage and overages. Parsing large feeds may exceed free CPU; local timing does not establish deployed CPU usage. Obtain approval before any paid plan. Rate limiting is approximate per location and is not a hard global spending cap. No guarantee of zero hosting cost is made.
+Browser refresh directly queries NASA and INSPIRE through their supported CORS endpoints. Cosmic/GW refresh reloads the most recently published snapshot; those topics receive new source data through the scheduled/manual workflow. The UI explicitly identifies snapshot mode. A visitor never needs the owner's local server.
 
-## Release gate after authorized deployment
-Verify actual HTTPS page and worker response; all assets under project base; route reload/back-forward; desktop/mobile layout; every topic's live request and source outcome; cache and 429 handling; no browser secret or CORS failure. A zero-match success is not evidence of complete topic coverage. Record CI run, deployment URL and source checks in BUILD_STATUS. The deployment is incomplete until the public worker and at least one real adapter per topic have been exercised.
+The first CI attempt encountered a GWOSC timeout; the next run passed all 9 browser tests and deployed. The refresh integration test was subsequently improved to validate actual structured source outcomes, explicit failure messages, retention of last-good records and cached responses. Source availability is logged separately from application correctness.
 
-References checked during implementation: [GitHub custom Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages), [workflow dispatch API](https://docs.github.com/en/rest/actions/workflows), [Cloudflare rate limiting binding](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/), [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/).
+## Optional Cloudflare worker
+
+No Cloudflare worker or paid service has been provisioned. A future separately authorized worker deployment can enable on-demand server-side queries for every topic. Configure wrangler.jsonc with the approved account/name, exact Pages origin and RATE_LIMITER binding, deploy with Wrangler, verify every adapter and set repository variable REFRESH_API_BASE to the returned public HTTPS origin. No token belongs in that variable.
+
+## Verification and recovery
+
+See TEST_RESULTS.md and BUILD_STATUS.md for actual test evidence and remaining limits. Public HTTPS routes, project-path assets, desktop/mobile layouts, event filters, direct refresh/snapshot fallback and offline reload were checked. Screenshots: artifacts/screenshots/public-briefing-{1440,1920,390}.png. Machine-readable verification: artifacts/audits/public-release.json.
+
+The local dashboard remains available through Open Xerebrae.cmd. Stop Xerebrae.cmd only stops launcher-owned local processes. Local and public installations have separate browser caches.

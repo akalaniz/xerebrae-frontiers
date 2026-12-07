@@ -1,6 +1,10 @@
 # Xerebrae / Frontiers of Physics
 
-A local, working scientific intelligence dashboard for professional physicists. Read [BUILD_STATUS.md](BUILD_STATUS.md) for the current checkpoint and [Xerebrae_Frontiers_Codex.md](Xerebrae_Frontiers_Codex.md) for the governing specification.
+A published scientific intelligence dashboard for professional physicists.
+
+**[Open Xerebrae](https://akalaniz.github.io/xerebrae-frontiers/)** · [GitHub source](https://github.com/akalaniz/xerebrae-frontiers)
+
+The public site works without the owner's computer. Read [BUILD_STATUS.md](BUILD_STATUS.md) for the current checkpoint and [Xerebrae_Frontiers_Codex.md](Xerebrae_Frontiers_Codex.md) for the governing specification.
 
 ## Open locally
 Double-click **Open Xerebrae.cmd**. The production dashboard opens at http://127.0.0.1:4173/xerebrae-frontiers/ with the refresh worker at 127.0.0.1:8787. Use **Stop Xerebrae.cmd** to stop only launcher-owned services. Node 24 and npm are required. No account is needed locally. The shortcuts use a Node launcher; Windows execution policy is not changed.
@@ -42,4 +46,4 @@ To review an update, use `.agents/skills/scientific-source-review/SKILL.md`, ins
 ## Evidence and release
 [TEST_RESULTS.md](TEST_RESULTS.md) records actual checks. Screenshots and audits are in `artifacts/`. Local fonts and original quantitative SVGs avoid remote visual dependencies. Third-party notices are in `licenses/`; the build generates `dist/asset-credits.json`.
 
-Nothing has been published. [DEPLOYMENT.md](DEPLOYMENT.md) describes the prepared GitHub Pages/Cloudflare workflow and approval gate. No original Kurzweil files, database or personal inputs are part of this project.
+Published on GitHub Pages with owner authorization on 2026-12-07. [DEPLOYMENT.md](DEPLOYMENT.md) describes deployment, the daily/manual collector and the current snapshot/direct-CORS refresh mode. No Cloudflare service has been provisioned. No original Kurzweil files, database or personal inputs are part of this project.

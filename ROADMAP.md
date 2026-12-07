@@ -22,6 +22,7 @@
 - [x] Stage 2: all four scientific sections, nine precision dossiers, real Auger catalogue, 67 seeded facilities, explicit unknowns, quantitative plots.
 - [x] Stage 3: shared real adapters, local worker, collector, caching, validation, last-good recovery and review queue.
 - [x] Stage 4: production browser tests, screenshots, accessibility and measured performance. See TEST_RESULTS for final evidence.
-- [ ] Stage 5 publication: owner approval, GitHub identity/repository, Pages settings, Cloudflare authentication/deployment, final live-site checks. Workflow and instructions prepared; nothing published.
+- [x] Stage 5 GitHub publication: owner authorized; public akalaniz/xerebrae-frontiers repository and Pages site deployed and verified 2026-12-07. Daily/manual collection and direct-CORS/snapshot browser refresh are active.
+- [ ] Optional Cloudflare worker: separate account/cost authorization and deployment remain; public site currently uses the tested GitHub-only mode.
 
 Scientific coverage work remains visible rather than blocking a useful reviewed baseline: select a current CKM input/covariance set; import additional alpha, beta/kaon, neutron/muon EDM and oscillation numerical results; review unknown facility stages individually; add more collaboration feeds and a validated transient-alert/retraction adapter. Do not infer stages from project names or feed activity. Future additions require primary-source review and appropriate tests.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.10 — 2026-12-07
+- Published the authorized website and source to akalaniz/xerebrae-frontiers on GitHub Pages; verified HTTPS routes, filters, desktop/mobile rendering and offline behavior.
+- Enabled the existing daily/manual scientific snapshot workflow; documented direct NASA/INSPIRE browser refresh and cosmic/GW snapshot mode.
+- Improved live integration checks to verify truthful source failure reporting and last-good retention; source-health results remain explicit.
+
 ## 0.1.9 — 2026-12-06
 - Made event filtering feedback explicit: count, threshold, ordering and energy range appear directly below controls, followed by the results table.
 - Collapsed the optional first-14 chart and made its threshold marker follow the selected value.

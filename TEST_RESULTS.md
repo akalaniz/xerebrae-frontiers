@@ -1,4 +1,9 @@
-# Local release evidence
+# Release evidence
+
+## GitHub Pages publication — 2026-12-07
+Published https://akalaniz.github.io/xerebrae-frontiers/ from akalaniz/xerebrae-frontiers, with owner authorization. Successful workflow 47783807722 performed clean npm ci, client/worker typechecks, lint, format, provenance, 44 unit tests, npm audit (zero vulnerabilities), production build, asset scan and all 9 E2E tests. First run 47783600821 failed only its external GWOSC availability assertion after timeout; the succeeding run retrieved all five adapters successfully.
+Public-site QA passed seven route/reload checks, 110 events at >=50 EeV, both energy sorts, direct NASA/INSPIRE requests, cosmic/GW snapshot reload, offline recovery and 1440/1920/390 page widths. Zero page errors, failed same-origin assets or loopback requests. Visually inspected public-briefing screenshots at all three sizes. Evidence: artifacts/audits/public-release.json. No public Cloudflare worker exists; per-topic browser behavior is explicitly recorded in that artifact. No new Lighthouse audit.
+The live integration test now checks actual structured source outcomes, explicit error text, retained last-good source records and unchanged cached checks. Its focused local rerun passed, with all five live sources available; typecheck/lint passed. This distinguishes upstream availability from application correctness without fabricating successful retrievals.
 
 ## Event threshold and sorting — 2026-12-06
 - Initial browser reproduction confirmed correct numerical filtering: >=100 EeV returns 38 cosmic rays; >=50 returns 110; no primary threshold returns 111, including the 46 EeV entry. Descending order starts Oh-My-God (320), Amaterasu (244), then Auger (166). The unchanged top-14 subset, hard-coded chart marker and retained table scroll made the controls misleading.

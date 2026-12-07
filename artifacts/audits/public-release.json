@@ -1,0 +1,55 @@
+{
+  "base": "https://akalaniz.github.io/xerebrae-frontiers/",
+  "viewports": [
+    1440,
+    1920,
+    390
+  ],
+  "refresh": "COSMIC Snapshot mode — live search not configured. Reloaded published snapshot. No internet search performed for this topic.\n\nGW Snapshot mode — live search not configured. Reloaded published snapshot. No internet search performed for this topic.\n\nTELESCOPES Direct public CORS query · nasa-feed: OK (4 returned). Curated scientific values unchanged.\n\nUPCOMING-SPACE Direct public CORS query · nasa-upcoming: OK (0 returned). Curated scientific values unchanged.\n\nPRECISION Direct public CORS query · inspire-api: OK (3 returned). Curated scientific values unchanged.",
+  "errors": [],
+  "failedAssets": [],
+  "loopback": [],
+  "offline": true,
+  "sourceChecks": [
+    {
+      "sourceId": "icecube-feed",
+      "checkedAt": "2026-12-07T08:49:30.829Z",
+      "lastSuccess": "2026-12-07T08:49:30.829Z",
+      "ok": true,
+      "error": null,
+      "count": 100
+    },
+    {
+      "sourceId": "gwosc-api",
+      "checkedAt": "2026-12-07T08:49:30.871Z",
+      "lastSuccess": "2026-12-07T08:49:30.871Z",
+      "ok": true,
+      "error": null,
+      "count": 40
+    },
+    {
+      "sourceId": "nasa-feed",
+      "checkedAt": "2026-12-07T08:49:35.108Z",
+      "lastSuccess": "2026-12-07T08:49:35.108Z",
+      "ok": true,
+      "error": null,
+      "count": 4
+    },
+    {
+      "sourceId": "nasa-upcoming",
+      "checkedAt": "2026-12-07T08:49:35.110Z",
+      "lastSuccess": "2026-12-07T08:49:35.110Z",
+      "ok": true,
+      "error": null,
+      "count": 0
+    },
+    {
+      "sourceId": "inspire-api",
+      "checkedAt": "2026-12-07T08:49:35.236Z",
+      "lastSuccess": "2026-12-07T08:49:35.236Z",
+      "ok": true,
+      "error": null,
+      "count": 3
+    }
+  ]
+}

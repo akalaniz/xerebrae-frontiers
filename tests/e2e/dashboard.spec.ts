@@ -1,4 +1,6 @@
 import { test, expect } from '@playwright/test';
+import { Refresh, Snapshot, topics } from '../../shared/schema';
+import { snapshotKey } from '../../src/cache';
 test('production routes, links, keyboard and viewport layout', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -97,16 +99,67 @@ test('scientific filters, expansions and distinct messenger energies', async ({ 
   await page.locator('#upcoming-space').getByLabel('Roster filter').selectOption('Ground');
   await expect(page.locator('#upcoming-space .facility')).toHaveCount(4);
 });
-test('real local refresh by topic and cached response', async ({ page }) => {
+test('real refresh reports source outcomes, retains evidence and caches responses', async ({
+  page,
+}, testInfo) => {
   await page.goto('./');
+  const seed = Snapshot.parse(
+    await page.evaluate((key) => JSON.parse(localStorage.getItem(key)!), snapshotKey),
+  );
+  const pending = topics.map((topic) =>
+    page.waitForResponse((r) => r.url().endsWith('/api/refresh?topic=' + topic)),
+  );
   await page.getByRole('button', { name: 'Refresh all', exact: false }).click();
+  const responses = await Promise.all(pending);
+  const results = await Promise.all(
+    responses.map(async (r) => {
+      expect(r.status()).toBe(200);
+      return Refresh.parse(await r.json());
+    }),
+  );
   await expect(page.getByRole('button', { name: 'Refresh all', exact: false })).toBeEnabled({
     timeout: 45000,
   });
-  for (const source of ['icecube-feed', 'gwosc-api', 'nasa-feed', 'nasa-upcoming', 'inspire-api'])
-    await expect(page.locator('.refresh-results')).toContainText(source + ': OK');
+  expect(results.map((r) => r.topic)).toEqual([...topics]);
+  expect(results.flatMap((r) => r.checks.map((c) => c.sourceId)).sort()).toEqual(
+    ['icecube-feed', 'gwosc-api', 'nasa-feed', 'nasa-upcoming', 'inspire-api'].sort(),
+  );
+  // Source availability is recorded independently of application correctness.
+  // Failed sources must remain explicit and cannot erase last-good evidence.
+  for (const result of results) {
+    for (const check of result.checks) {
+      if (!check.ok) expect(check.error).toBeTruthy();
+      await expect(page.locator('.refresh-results')).toContainText(
+        check.sourceId + ': ' + (check.ok ? 'OK' : check.error),
+      );
+      if (!check.ok) {
+        const retained = Snapshot.parse(
+          await page.evaluate((key) => JSON.parse(localStorage.getItem(key)!), snapshotKey),
+        );
+        for (const previous of seed.reports.filter((r) => r.sourceId === check.sourceId))
+          expect(
+            retained.reports.some((r) => r.id === previous.id && r.sourceId === previous.sourceId),
+          ).toBe(true);
+      }
+    }
+  }
+  await testInfo.attach('live-source-outcomes', {
+    body: JSON.stringify(
+      results.map((r) => ({ topic: r.topic, checks: r.checks })),
+      null,
+      2,
+    ),
+    contentType: 'application/json',
+  });
+  console.log('Live source outcomes:', JSON.stringify(results.flatMap((r) => r.checks)));
   await page.goto('./#/precision');
+  const cachedResponse = page.waitForResponse((r) =>
+    r.url().endsWith('/api/refresh?topic=precision'),
+  );
   await page.getByRole('button', { name: 'Refresh precision results' }).click();
+  const cached = Refresh.parse(await (await cachedResponse).json());
+  expect(cached.cached).toBe(true);
+  expect(cached.checks).toEqual(results.find((r) => r.topic === 'precision')!.checks);
   await expect(page.locator('.refresh-results')).toContainText('cached');
 });
 test('outage and hostile content preserve reviewed science', async ({ page }) => {
