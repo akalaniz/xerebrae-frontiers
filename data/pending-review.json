@@ -3,6 +3,17 @@
   "proposals": [],
   "decisions": [
 {
+  "reviewedAt": "2026-12-28",
+  "status": "accepted",
+  "scope": "Thorium clock comparisons",
+  "sourceRefs": [
+    "th-sr",
+    "th-yb",
+    "th-ts1"
+  ],
+  "rationale": "Reviewed v2 manuscripts. Zhang ratio at 150 K (Nature 10.1038/s41586-024-07839-6). Toscani De Col Figs 2\u20134 and Methods, run 2026-04-02/03 (10.1038/s41586-026-11084-4). Huang Fig 3, Eq 1 and Extended Data Table 1 (10.1038/s41586-026-11122-1). Other run dates unspecified here. Evaluate published instability laws at common averaging times, separate in-loop stability, systematic shifts and reproducibility. Scalar bounds conditional on nuclear sensitivities."
+},
+{
   "reviewedAt": "2026-12-06",
   "status": "accepted historical GZK/LIV context",
   "scope": "Link user-identified arXiv:0906.1735v2 from Cosmic Messengers",

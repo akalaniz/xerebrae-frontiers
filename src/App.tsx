@@ -67,6 +67,7 @@ const titles: Record<string, [string, string, string]> = {
 };
 function getRoute() {
   const r = window.location.hash.replace(/^#\/?/, '');
+  if (r === 'precision/clocks') return 'precision';
   return nav.some(([id]) => id === r) || r === 'pta' ? r : 'overview';
 }
 function jump(id: string) {
@@ -98,10 +99,20 @@ export default function App() {
       ? 'http://127.0.0.1:8787'
       : import.meta.env.VITE_REFRESH_API_BASE || '';
   useEffect(() => {
+    function focusClock() {
+      if (location.hash !== '#/precision/clocks') return false;
+      const section = document.getElementById('clocks');
+      section?.focus({ preventScroll: true });
+      section?.scrollIntoView();
+      return true;
+    }
+    focusClock();
     const change = () => {
       setRoute(getRoute());
       window.scrollTo(0, 0);
-      setTimeout(() => heading.current?.focus(), 0);
+      requestAnimationFrame(() => {
+        if (!focusClock()) heading.current?.focus();
+      });
     };
     const network = () => setOnline(navigator.onLine);
     window.addEventListener('hashchange', change);
@@ -379,12 +390,15 @@ export default function App() {
                 <MuonPlot compact />
                 <div className="panel-bottom">
                   <p>
-                    <strong>Measured aμ:</strong> (116592070.5 ± 14.8) × 10⁻¹¹. World average vs
-                    2025 SM prediction: <strong>0.60σ difference</strong> — no significant
-                    discrepancy.
+                    <strong>FNAL aμ</strong> (116592070.5 ± 14.8) × 10⁻¹¹ · World average vs SM
+                    (2025) <strong>0.60σ</strong>
+                    <a className="clock-entry" href="#/precision/clocks">
+                      New experimental frontier: thorium-229 nuclear clocks →{' '}
+                      <span>Testing for drift in fundamental constants</span>
+                    </a>
                   </p>
                   <a href="#/precision">
-                    Compare muon g−2 & W-boson mass <span>→</span>
+                    Compare muon g−2 & W-boson mass & thorium nuclear clocks <span>→</span>
                   </a>
                 </div>
               </section>
@@ -518,6 +532,9 @@ export default function App() {
               {refreshButton('precision', 'Refresh precision results')}
               <button className="secondary" onClick={() => jump('latest-reports')}>
                 Latest publications ↓
+              </button>
+              <button className="secondary" onClick={() => jump('clocks')}>
+                Nuclear clocks
               </button>
               <button className="secondary" onClick={() => jump('future-experiments')}>
                 Future experiments ↓

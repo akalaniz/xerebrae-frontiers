@@ -43,6 +43,7 @@ const labels = {
   confirmation: 'Independent confirmation',
   future: 'Experiments that can resolve it',
 };
+import { NuclearClocks } from './NuclearClocks';
 export function Precision() {
   const [query, setQuery] = useState(''),
     [kind, setKind] = useState('All evidence'),
@@ -77,6 +78,7 @@ export function Precision() {
           <Cite ids={['cdf', 'cms', 'atlas-w', 'lhcb-w']} />
         </section>
       </div>
+      <NuclearClocks />
       <div className="section-title">
         <h2>Evidence dossiers</h2>
         <span>
