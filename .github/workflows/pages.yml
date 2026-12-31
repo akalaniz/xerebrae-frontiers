@@ -2,7 +2,7 @@ name: Scientific snapshot and Pages
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 11 * * *'
+    - cron: '23 11 * * 1'
   push:
     branches: [main]
 permissions:
@@ -26,14 +26,15 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Restore previous validated published snapshot
         env:
+          REQUIRE_SNAPSHOT: ${{ github.event_name == 'push' }}
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: npm run restore-snapshot
-      - run: npm run collect
+      - if: github.event_name != 'push'
+        run: npm run collect
       - run: npm run typecheck && npm run worker:check && npm run lint && npm run format:check && npm run data:check && npm test
       - run: npm audit --audit-level=high
       - run: npm run build
         env:
-          VITE_REFRESH_API_BASE: ${{ vars.REFRESH_API_BASE }}
           VITE_REPOSITORY_URL: https://github.com/${{ github.repository }}
       - run: npm run security:check
       - run: npx playwright install --with-deps chromium

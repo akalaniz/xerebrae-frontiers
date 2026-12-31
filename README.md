@@ -39,11 +39,11 @@ The development URL uses port 5173. Install test Chromium once with `npx playwri
 ## Refresh and evidence
 `npm run collect` queries the same fixed adapters used by the worker. The committed snapshot survives failures. Browser refresh merges validated metadata without editing curated values or lifecycle stages. Browser storage retains last-good reports; production service-worker caching supports offline reload after the first successful load.
 
-NASA and INSPIRE have direct public CORS fallback; unsupported groups reload the published snapshot with an explicit status. The worker has exact host allowlists, bounded bytes/time/redirects, fixed topics, ten-minute per-topic caching, upstream retry-time handling and rate limiting. It is not a general proxy. See [ARCHITECTURE.md](ARCHITECTURE.md).
+Public refresh loads one same-origin weekly snapshot. Live refresh uses the local worker only. The worker has exact host allowlists, bounded bytes/time/redirects, fixed topics, ten-minute per-topic caching, upstream retry-time handling and rate limiting. It is not a general proxy. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 To review an update, use `.agents/skills/scientific-source-review/SKILL.md`, inspect `data/pending-reports.json`, and record accepted claim changes and rationale in `data/pending-review.json`. Retrieval and scientific review dates are independent. Publication metadata is not proof of peer review.
 
 ## Evidence and release
 [TEST_RESULTS.md](TEST_RESULTS.md) records actual checks. Screenshots and audits are in `artifacts/`. Local fonts and original quantitative SVGs avoid remote visual dependencies. Third-party notices are in `licenses/`; the build generates `dist/asset-credits.json`.
 
-Published on GitHub Pages with owner authorization on 2026-12-07. [DEPLOYMENT.md](DEPLOYMENT.md) describes deployment, the daily/manual collector and the current snapshot/direct-CORS refresh mode. No Cloudflare service has been provisioned. No original Kurzweil files, database or personal inputs are part of this project.
+Published on GitHub Pages with owner authorization on 2026-12-07. [DEPLOYMENT.md](DEPLOYMENT.md) describes deployment, the weekly/manual collector and public snapshot refresh. No Cloudflare service has been provisioned. No original Kurzweil files, database or personal inputs are part of this project.

@@ -83,7 +83,7 @@ export default function App() {
     [messages, setMessages] = useState<Record<string, string>>({}),
     [online, setOnline] = useState(navigator.onLine),
     [upcoming, setUpcoming] = useState(false);
-  const directChecks = useRef<Record<string, number>>({});
+
   useEffect(() => {
     try {
       localStorage.setItem(snapshotKey, JSON.stringify(snapshot));
@@ -94,10 +94,7 @@ export default function App() {
   const heading = useRef<HTMLHeadingElement>(null);
   const busyRef = useRef(new Set<string>());
   const events = [...curated.events, ...Auger.parse(augerData).events];
-  const api =
-    location.hostname === '127.0.0.1'
-      ? 'http://127.0.0.1:8787'
-      : import.meta.env.VITE_REFRESH_API_BASE || '';
+  const api = location.hostname === '127.0.0.1' ? 'http://127.0.0.1:8787' : '';
   useEffect(() => {
     function focusClock() {
       if (location.hash !== '#/precision/clocks') return false;
@@ -130,71 +127,51 @@ export default function App() {
         /* Core snapshot remains bundled if browser storage is unavailable. */
       });
   }, []);
+  async function reloadSnapshot() {
+    if (busyRef.current.size) return;
+    busyRef.current = new Set(topics);
+    setBusy([...topics]);
+    setMessages({ Snapshot: 'Checking the published weekly snapshot…' });
+    try {
+      const response = await fetch(import.meta.env.BASE_URL + 'data/snapshot.json', {
+        cache: 'no-cache',
+        redirect: 'error',
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!response.ok) throw Error('HTTP ' + response.status);
+      const data = Snapshot.parse(await response.json());
+      if (
+        !data.checkedAt ||
+        (snapshot.checkedAt && Date.parse(data.checkedAt) < Date.parse(snapshot.checkedAt))
+      ) {
+        setMessages({ Snapshot: 'No newer snapshot available. Kept the current data.' });
+        return;
+      }
+      setSnapshot(data);
+      setMessages({
+        Snapshot:
+          'Weekly data loaded · Source check ' +
+          prettyDate(data.checkedAt) +
+          ' UTC · ' +
+          data.checks.filter((c) => c.ok).length +
+          '/' +
+          data.checks.length +
+          ' sources succeeded. No live queries.',
+      });
+    } catch {
+      setMessages({ Snapshot: 'Published snapshot unavailable. Kept the current data.' });
+    } finally {
+      busyRef.current.clear();
+      setBusy([]);
+    }
+  }
   async function refresh(topic: Topic) {
+    if (!api) return reloadSnapshot();
     if (busyRef.current.has(topic)) return;
     busyRef.current.add(topic);
     setBusy([...busyRef.current]);
     setMessages((m) => ({ ...m, [topic]: 'Checking ' + topic + ' sources…' }));
     try {
-      if (!api) {
-        let directFailure = '';
-        if (directChecks.current[topic] && Date.now() - directChecks.current[topic] < 600000) {
-          setMessages((m) => ({
-            ...m,
-            [topic]:
-              'Direct source cooldown: last-good data retained; checked ' +
-              Math.round((Date.now() - directChecks.current[topic]) / 1000) +
-              's ago. Retry after 10 minutes.',
-          }));
-          return;
-        }
-        if (['precision', 'telescopes', 'upcoming-space'].includes(topic)) {
-          const { collectTopic } = await import('../shared/adapters');
-          const direct = await collectTopic(topic, snapshot.reports);
-          directChecks.current[topic] = Date.now();
-          directFailure = direct.checks
-            .filter((c) => !c.ok)
-            .map((c) => c.sourceId + ': ' + c.error)
-            .join(' · ');
-          if (direct.checks.every((c) => c.ok)) {
-            setSnapshot((s) => ({
-              ...s,
-              checkedAt: direct.checkedAt,
-              reports: mergeReports(s.reports, direct.reports),
-              checks: [
-                ...s.checks.filter((c) => !direct.checks.some((n) => n.sourceId === c.sourceId)),
-                ...direct.checks,
-              ],
-            }));
-            setMessages((m) => ({
-              ...m,
-              [topic]:
-                'Direct public CORS query · ' +
-                direct.checks
-                  .map((c) => c.sourceId + ': OK (' + c.count + ' returned)')
-                  .join(' · ') +
-                '. Curated scientific values unchanged.',
-            }));
-            return;
-          }
-        }
-        const r = await fetch(import.meta.env.BASE_URL + 'data/snapshot.json', {
-          cache: 'no-store',
-          signal: AbortSignal.timeout(20000),
-        });
-        if (!r.ok) throw new Error('Snapshot HTTP ' + r.status);
-        const data = Snapshot.parse(await r.json());
-        setSnapshot((s) => ({ ...data, reports: mergeReports(s.reports, data.reports) }));
-        setMessages((m) => ({
-          ...m,
-          [topic]:
-            'Snapshot mode — live search not configured. Reloaded published snapshot.' +
-            (directFailure
-              ? ' Direct-source failure: ' + directFailure
-              : ' No internet search performed for this topic.'),
-        }));
-        return;
-      }
       const response = await fetch(api + '/api/refresh?topic=' + topic, {
         signal: AbortSignal.timeout(25000),
       });
@@ -258,6 +235,7 @@ export default function App() {
     }
   }
   async function refreshAll() {
+    if (!api) return reloadSnapshot();
     for (let i = 0; i < topics.length; i += 2)
       await Promise.all(topics.slice(i, i + 2).map(refresh));
   }
@@ -286,7 +264,7 @@ export default function App() {
         </a>
         <div className="header-context">
           <span className="small-label">
-            A LIVE INTELLIGENCE DASHBOARD FOR THE EXPERIMENTAL FRONTIER
+            AN INTELLIGENCE DASHBOARD FOR THE EXPERIMENTAL FRONTIER
           </span>
           <span className="meta">
             Curated review {curated.reviewedAt} · {success}/{sources.length} source URLs retrieved
@@ -297,7 +275,7 @@ export default function App() {
           disabled={busy.length > 0}
           onClick={() => void refreshAll()}
         >
-          <span aria-hidden="true">↻</span> {busy.length ? 'Checking sources…' : 'Refresh all'}
+          <span aria-hidden="true">↻</span> {busy.length ? 'Checking…' : 'Refresh all'}
         </button>
       </header>
       <nav aria-label="Primary navigation">
@@ -319,10 +297,8 @@ export default function App() {
           <span className={'dot ' + (!online ? 'offline' : '')} />
           {online
             ? api
-              ? location.hostname === '127.0.0.1'
-                ? 'LOCAL / LIVE SOURCE QUERIES'
-                : 'LIVE SOURCE QUERIES'
-              : 'SNAPSHOT MODE'
+              ? 'LOCAL / LIVE SOURCE QUERIES'
+              : 'WEEKLY SNAPSHOT'
             : 'OFFLINE / BUNDLED EVIDENCE'}
         </span>
         <span>
@@ -692,8 +668,11 @@ export default function App() {
                   {refreshButton('upcoming-space', 'Update upcoming space telescopes')}
                 </div>
                 <p className="muted">
-                  The update queries only upcoming-space reports. Use the roster filter to separate
-                  ground and space facilities. Forecast dates do not imply operations.
+                  {api
+                    ? 'The update queries only upcoming-space reports.'
+                    : 'Refresh loads the weekly snapshot for all topics.'}{' '}
+                  Use the roster filter to separate ground and space facilities. Forecast dates do
+                  not imply operations.
                 </p>
                 <FacilityCards topic="telescopes" upcomingOnly />
                 <News topic="upcoming-space" reports={snapshot.reports} />

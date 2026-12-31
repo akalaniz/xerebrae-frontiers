@@ -3,6 +3,7 @@ import { Snapshot, mergeReports } from '../shared/schema';
 import { boundedFetch } from '../shared/adapters';
 const base = process.env.PAGES_BASE_URL;
 if (!base) {
+  if (process.env.REQUIRE_SNAPSHOT === 'true') throw Error('Missing snapshot origin');
   console.log('No published endpoint; using version-controlled seed.');
   process.exit(0);
 }
@@ -28,6 +29,7 @@ try {
   );
   console.log('Restored validated last-good published snapshot.');
 } catch (e) {
+  if (process.env.REQUIRE_SNAPSHOT === 'true') throw e;
   console.log(
     'Published snapshot unavailable; retaining committed seed. ' +
       (e instanceof Error ? e.message : 'Failure'),

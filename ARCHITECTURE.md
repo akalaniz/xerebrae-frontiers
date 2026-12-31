@@ -17,7 +17,7 @@ Browser localStorage contains only public validated scientific metadata. Quota/p
 
 `shared/schema.ts`: canonical URL/DOI/arXiv/event identity, revision retention, explicit retractions and stable sorting. Alternate links are retained on merged records. Publication status distinguishes preprints, journal-linked metadata and unknown; it is not a scientific endorsement. A feed can only detect retractions it actually supplies; the full transient alert stream is not ingested.
 
-Refresh All runs at most two topic requests concurrently. Buttons show request progress, source outcomes, cache age and new/updated counts. Failures retain old data. Without a worker, NASA/INSPIRE direct CORS queries are attempted, with ten-minute browser cooldown; unsupported/failed topics reload a static snapshot and identify the limitation.
+Public Refresh All and every topic button load one same-origin snapshot with schema validation and a shared in-flight guard. Only the desktop at 127.0.0.1 connects to the loopback worker. Local Refresh All runs at most two topic requests concurrently.
 
 ## Worker
 Cloudflare Worker exposes GET `/api/refresh?topic=...` and `/api/status`. No arbitrary URLs. Origins are exact configured values. CORS is not authentication. Cloudflare rate limiting is required (30 requests/60 seconds per IP per location, approximate). Edge caching is ten minutes; a longer upstream Retry-After extends the query cooldown while the cache entry persists. Cache eviction, regional isolation and the 24-hour cache retention limit mean this is not a global durable quota guarantee. No telemetry binding is configured.
@@ -25,7 +25,7 @@ Cloudflare Worker exposes GET `/api/refresh?topic=...` and `/api/status`. No arb
 No public worker has been deployed. Live Cloudflare CPU-budget behavior, global abuse/cost behavior, account quotas and deployed CORS require post-approval verification. Local Miniflare is not a substitute for those checks.
 
 ## Scheduled collection and durable recovery
-The GitHub workflow runs daily at 11:23 UTC and by owner dispatch. It validates and atomically writes a new snapshot; failed sources retain previous reports and last-success times. Before collection it downloads the previous published snapshot from the configured Pages base URL, validates/bounds it and merges it with the committed seed. Thus successful published results survive disposable runners without granting bot repository-write permissions. If restoration is unavailable, the committed seed remains; the log states fallback. A failed deployment cannot supersede the prior published snapshot.
+The GitHub workflow collects weekly on Mondays at 11:23 UTC and by owner dispatch. It validates and atomically writes a new snapshot; failed sources retain previous reports and last-success times. Before collection it downloads the previous published snapshot from the configured Pages base URL, validates/bounds it and merges it with the committed seed. Thus successful published results survive disposable runners without granting bot repository-write permissions. If restoration is unavailable, the committed seed remains; the log states fallback. A failed deployment cannot supersede the prior published snapshot.
 
 The collector emits `data/pending-reports.json` for review. Human decisions belong in `data/pending-review.json`; no automated workflow changes central values or lifecycle stages.
 

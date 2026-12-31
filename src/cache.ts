@@ -1,5 +1,8 @@
 import { Snapshot, mergeReports } from '../shared/schema';
-export const snapshotKey = 'xerebrae-evidence-v1';
+export const snapshotKey =
+  typeof location === 'undefined' || location.hostname === '127.0.0.1'
+    ? 'xerebrae-evidence-v1'
+    : 'xerebrae-weekly-v1';
 export function restoreBrowserSnapshot(seed: unknown): Snapshot {
   const initial = Snapshot.parse(seed);
   try {

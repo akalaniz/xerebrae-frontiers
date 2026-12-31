@@ -1,5 +1,9 @@
 # Xerebrae build status
 
+## 2026-12-30 — Weekly snapshots and desktop live research
+Owner superseded the daily and public direct-source refresh requirements. Mondays 11:23 UTC plus owner dispatch collect reports. Push releases require the prior validated Pages snapshot. All six public controls use one same-origin snapshot request per click. Public storage is isolated from earlier mixed live caches. Only 127.0.0.1 uses the live worker. Launcher restarted and left running.
+Run #28 failed npm audit. Updated minimatch and pinned ws 8.23.4 via npm override for Miniflare. Review override when upgrading Wrangler. Audit now clean, no security threshold changes. TypeScript, worker, lint, format, data, asset scan, 44 units and 11 browser tests passed. Inspected weekly status screenshot. Desktop GWOSC timed out, other four feeds succeeded and fallback test passed. Existing bundle size warning remains. Check GitHub Actions for release status.
+
 ## 2026-12-28 — Thorium-229 nuclear clocks
 Briefing and Precision Physics include a direct #/precision/clocks link, ratio schematic, stability fits at 100 and 1000 s, experimental comparison and conditional scalar limits. Reviewed three v2 manuscripts in data/pending-review.json. Sr is the 2024 electronic reference. No evidence of a new discrepancy. No exclusion curve or projected performance drawn.
 Production typecheck/build, lint, formatting, source checks (177 records, 11 pre-existing retrieval failures), asset scan, 44 unit tests and 10 Playwright tests passed. All five refresh endpoints responded. Inspected desktop and mobile screenshots of panel and clock section. Existing Vite chunk warning persists. Preview and worker started with local launcher. Approved publication via main. Check the release workflow for the live result.

@@ -549,11 +549,10 @@ export function Methodology() {
           <div>
             <h3>Refresh & privacy</h3>
             <p>
-              Local development uses a loopback refresh worker. A static build without a worker
-              tries verified public CORS sources for NASA and INSPIRE, then reloads its snapshot for
-              unsupported or failed sources and says so. Topic feeds are bounded and allowlisted;
-              zero matches is a valid outcome. No accounts, analytics, personal records or browser
-              secrets are used.
+              Public refresh buttons reload the latest published snapshot for all topics. GitHub
+              checks the scientific feeds weekly on Mondays. Only the local desktop version can
+              request live updates through its loopback worker. A result of zero matches is a valid
+              outcome. No accounts, analytics, personal records or browser secrets are used.
             </p>
             <h3>Corrections & ownership</h3>
             <p>
